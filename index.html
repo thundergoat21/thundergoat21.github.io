@@ -606,7 +606,20 @@
     toggle.setAttribute('aria-pressed', light);
     toggle.title = toggle.ariaLabel = light ? 'Switch to dark mode' : 'Switch to light mode';
   }
-  const asked = new URLSearchParams(location.search).get('theme');
+  // A visitor who arrived on a tagged link (racetracker.run/?utm_source=instagram&...) keeps that source on the way
+  // to Play, so Play Console still credits the install to it; each button's utm_content still says which one.
+  const params = new URLSearchParams(location.search);
+  if (params.get('utm_source')) {
+    document.querySelectorAll('a.badge').forEach(a => {
+      const url = new URL(a.href), button = new URLSearchParams(url.searchParams.get('referrer') || '').get('utm_content');
+      const ref = new URLSearchParams();
+      for (const k of ['utm_source', 'utm_medium', 'utm_campaign']) if (params.get(k)) ref.set(k, params.get(k));
+      ref.set('utm_content', params.get('utm_content') || button);
+      url.searchParams.set('referrer', ref.toString());
+      a.href = url.toString();
+    });
+  }
+  const asked = params.get('theme');
   let saved = null;
   try { saved = localStorage.getItem('theme'); } catch (e) {}
   apply((asked || saved) === 'light');
