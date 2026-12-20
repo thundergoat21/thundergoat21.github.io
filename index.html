@@ -36,6 +36,7 @@
   nav .wrap { display: flex; align-items: center; gap: 28px; height: 68px; }
   .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 19px; text-decoration: none; }
   .brand img { width: 34px; height: 34px; border-radius: 9px; }
+  .brand .tagline { font-weight: 500; color: var(--muted); white-space: nowrap; }
   nav .links { display: flex; gap: 22px; margin-left: auto; font-size: 15px; color: var(--muted); }
   nav .links a { text-decoration: none; }
   nav .links a:hover { color: var(--text); }
@@ -194,6 +195,8 @@
     .stage .p1 { left: 0; top: 50px; } .stage .p2 { left: 29%; width: 43%; } .stage .p3 { left: 60%; top: 60px; }
     nav .links { display: none; }
     .theme-toggle { margin-left: auto; }
+    .brand { font-size: 15px; line-height: 1.2; gap: 8px; }
+    .brand img { width: 30px; height: 30px; }
     nav .wrap { gap: 10px; padding: 0 16px; }
     .badge.small img { height: 46px; margin: -7px; }
     .hero .wrap, .feature, .themes, .pro-box { grid-template-columns: 1fr; }
@@ -214,7 +217,7 @@
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#"><img src="assets/icon.png" alt="">RaceTracker</a>
+    <a class="brand" href="#"><img src="assets/icon.png" alt=""><span>Race Tracker: <span class="tagline">Race Calendar</span></span></a>
     <div class="links">
       <a href="#plan">Plan</a><a href="#results">Results</a><a href="#history">Race history</a><a href="#pro">Pro</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a>
     </div>
