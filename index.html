@@ -39,6 +39,15 @@
   nav .links { display: flex; gap: 22px; margin-left: auto; font-size: 15px; color: var(--muted); }
   nav .links a { text-decoration: none; }
   nav .links a:hover { color: var(--text); }
+  /* Light/dark switch: shows the sun in dark mode (to go light) and the moon in light mode. */
+  .theme-toggle { display: grid; place-items: center; width: 40px; height: 40px; flex: none; border-radius: 50%; cursor: pointer;
+    background: var(--surface); border: 1px solid var(--line); color: var(--text); transition: transform .15s; }
+  .theme-toggle:hover { transform: rotate(-15deg); }
+  .theme-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .theme-toggle svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .theme-toggle .moon { display: none; }
+  [data-theme="light"] .theme-toggle .sun { display: none; }
+  [data-theme="light"] .theme-toggle .moon { display: block; }
 
   /* Google's official badge (en_badge_web_generic.png); its transparent edge is the clear space the guidelines ask for. */
   .badge { display: inline-block; line-height: 0; transition: transform .15s; }
@@ -184,6 +193,9 @@
     .stage .phone { width: 40%; }
     .stage .p1 { left: 0; top: 50px; } .stage .p2 { left: 29%; width: 43%; } .stage .p3 { left: 60%; top: 60px; }
     nav .links { display: none; }
+    .theme-toggle { margin-left: auto; }
+    nav .wrap { gap: 10px; padding: 0 16px; }
+    .badge.small img { height: 46px; margin: -7px; }
     .hero .wrap, .feature, .themes, .pro-box { grid-template-columns: 1fr; }
     .feature.flip > .text { order: 0; }
     .hero h1 { font-size: 44px; }
@@ -206,6 +218,10 @@
     <div class="links">
       <a href="#plan">Plan</a><a href="#results">Results</a><a href="#history">Race history</a><a href="#pro">Pro</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a>
     </div>
+    <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+    </button>
     <a class="badge small" href="https://play.google.com/store/apps/details?id=com.thundergoat.racetracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_content%3Dnav"><img src="assets/google-play-badge.png" alt="Get it on Google Play"></a>
   </div>
 </nav>
@@ -571,15 +587,31 @@
 </footer>
 
 <script>
-  // ?theme=light shows the light brand-blue look with blue light screenshots; otherwise dark with green dark ones.
-  const light = new URLSearchParams(location.search).get('theme') === 'light';
-  if (light) document.documentElement.dataset.theme = 'light';
-  const mine = light ? 'blue-light' : 'green-dark', other = light ? 'green-dark' : 'blue-light';
-  document.querySelectorAll('img[data-shot]').forEach(img => {
-    const name = img.dataset.shot;
-    img.closest('.phone').dataset.name = name + ' (screenshot to come)';
-    img.onerror = () => img.closest('.phone').classList.add('missing');
-    img.src = `screens/${img.hasAttribute('data-other-theme') ? other : mine}/${name}.jpg`;
+  // Light is the brand-blue look with blue light screenshots; dark (the default) has green dark ones. The nav button
+  // switches between them and remembers the choice; ?theme=light or ?theme=dark in a link wins over it.
+  const toggle = document.querySelector('.theme-toggle');
+  function apply(light) {
+    if (light) document.documentElement.dataset.theme = 'light'; else delete document.documentElement.dataset.theme;
+    const mine = light ? 'blue-light' : 'green-dark', other = light ? 'green-dark' : 'blue-light';
+    document.querySelectorAll('img[data-shot]').forEach(img => {
+      const name = img.dataset.shot, phone = img.closest('.phone');
+      phone.dataset.name = name + ' (screenshot to come)';
+      phone.classList.remove('missing');
+      img.onerror = () => phone.classList.add('missing');
+      img.src = `screens/${img.hasAttribute('data-other-theme') ? other : mine}/${name}.jpg`;
+    });
+    toggle.setAttribute('aria-pressed', light);
+    toggle.title = toggle.ariaLabel = light ? 'Switch to dark mode' : 'Switch to light mode';
+  }
+  const asked = new URLSearchParams(location.search).get('theme');
+  let saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  apply((asked || saved) === 'light');
+  toggle.addEventListener('click', () => {
+    const light = !document.documentElement.dataset.theme;
+    apply(light);
+    try { localStorage.setItem('theme', light ? 'light' : 'dark'); } catch (e) {}
+    if (asked) history.replaceState(null, '', location.pathname + location.hash);   // drop ?theme, now out of date
   });
 </script>
 </body>
