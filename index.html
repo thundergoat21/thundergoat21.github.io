@@ -6,6 +6,18 @@
 <title>RaceTracker: the race log for runners</title>
 <meta name="description" content="Plan your race season, log every result and watch your PRs drop. No account, no ads, and your data stays on your phone. Free on Google Play for Android.">
 <link rel="icon" href="assets/icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "RaceTracker: a one-minute tour",
+  "description": "A tour of RaceTracker, the race log for runners: upcoming races, the race calendar, results with routes and splits, a race's history year over year, and top times.",
+  "thumbnailUrl": "https://racetracker.run/assets/tour-poster.jpg",
+  "contentUrl": "https://racetracker.run/assets/tour.mp4",
+  "uploadDate": "2026-12-22",
+  "duration": "PT1M6S"
+}
+</script>
 <style>
   /* Two looks for the same page: dark with a green accent (default) and light in the brand blue.
      ?theme=light picks the second; the screenshots switch with it (see the script at the end). */
@@ -72,6 +84,10 @@
   .cta .note { font-size: 14px; color: rgba(255,255,255,0.8); }
   .pills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 34px; }
   .pills span { font-size: 14px; background: rgba(0,0,0,0.18); border: 1px solid rgba(255,255,255,0.16); border-radius: 99px; padding: 6px 13px; }
+  .watch { display: inline-flex; align-items: center; gap: 10px; margin-top: 22px; font-size: 15px; font-weight: 600; text-decoration: none; color: #fff; }
+  .watch .play { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.3); transition: background .15s; }
+  .watch .play svg { width: 12px; height: 12px; margin-left: 2px; fill: currentColor; }
+  .watch:hover .play { background: rgba(255,255,255,0.26); }
   .stage { position: relative; height: 600px; }
   .stage .phone { position: absolute; width: 250px; }
   .stage .p1 { left: 0; top: 70px; transform: rotate(-8deg); }
@@ -114,6 +130,11 @@
   [data-theme="light"] .tag.pro { color: #9A6A00; border-color: #E0A400; }
   .caption { text-align: center; font-size: 14px; color: var(--faint); margin-top: 10px; }
   .fig { display: flex; flex-direction: column; align-items: center; }
+
+  /* Video tour: the video has its own frame and captions, so it's a plain rounded card, not a .phone */
+  .tour { display: flex; justify-content: center; }
+  .tour video { display: block; width: 100%; max-width: 340px; aspect-ratio: 9 / 16; border-radius: 28px; background: #0A2C1B; box-shadow: var(--shadow); }
+  .tour-note { margin-top: 28px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; color: var(--faint); font-size: 14px; }
 
   /* Highlight band for race history */
   .spotlight { background: linear-gradient(135deg, var(--hero-a), var(--hero-b)); color: #fff; position: relative; overflow: hidden; }
@@ -219,7 +240,7 @@
   <div class="wrap">
     <a class="brand" href="#"><img src="assets/icon.png" alt=""><span>Race Tracker: <span class="tagline">Race Calendar</span></span></a>
     <div class="links">
-      <a href="#plan">Plan</a><a href="#results">Results</a><a href="#history">Race history</a><a href="#pro">Pro</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a>
+      <a href="#tour">Tour</a><a href="#plan">Plan</a><a href="#results">Results</a><a href="#history">Race history</a><a href="#pro">Pro</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a>
     </div>
     <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">
       <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
@@ -244,6 +265,7 @@
         <a class="badge" href="https://play.google.com/store/apps/details?id=com.thundergoat.racetracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_content%3Dhero"><img src="assets/google-play-badge.png" alt="Get it on Google Play"></a>
         <span class="note">Free for Android 7.0 and up</span>
       </div>
+      <a class="watch" href="#tour"><span class="play"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 0.5v11l10-5.5z"/></svg></span>Watch the 1-minute tour</a>
       <div class="pills"><span>No account</span><span>No ads</span><span>No tracking</span><span>Your data stays on your phone</span></div>
     </div>
     <div class="stage">
@@ -253,6 +275,29 @@
     </div>
   </div>
 </header>
+
+<!-- Video tour -->
+<section class="alt" id="tour">
+  <div class="wrap feature">
+    <div class="text">
+      <div class="kicker">See it in action</div>
+      <h2>A one-minute tour</h2>
+      <p class="sub">Your upcoming races, the calendar, a result with its route and splits, a race's history and your top times, filmed in the app on a phone.</p>
+      <ul class="ticks">
+        <li><span class="tick">✓</span><span><b>No sound needed:</b> the captions tell you what you're looking at.</span></li>
+        <li><span class="tick">✓</span><span><b>Sample races,</b> the same ones as in the screenshots.</span></li>
+      </ul>
+      <div class="tour-note">
+        <a class="badge small" href="https://play.google.com/store/apps/details?id=com.thundergoat.racetracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_content%3Dtour"><img src="assets/google-play-badge.png" alt="Get it on Google Play"></a>
+        <span>Free for Android 7.0 and up</span>
+      </div>
+    </div>
+    <div class="tour">
+      <video src="assets/tour.mp4" poster="assets/tour-poster.jpg" controls muted playsinline loop preload="none"
+             aria-label="A one-minute tour of RaceTracker: upcoming races, the race calendar, a result with its route and splits, one race's history year over year, and top times"></video>
+    </div>
+  </div>
+</section>
 
 <!-- 1. Plan -->
 <section id="plan">
@@ -629,6 +674,18 @@
     try { localStorage.setItem('theme', light ? 'light' : 'dark'); } catch (e) {}
     if (asked) history.replaceState(null, '', location.pathname + location.hash);   // drop ?theme, now out of date
   });
+  // The tour plays (muted) while it's on screen and pauses when it scrolls away, unless the visitor paused it, or
+  // asks for reduced motion: then it waits for the play button. preload="none" keeps it from downloading until then.
+  const tour = document.querySelector('.tour video');
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    let ours = false, stopped = false;
+    tour.addEventListener('pause', () => { if (!ours) stopped = true; ours = false; });
+    tour.addEventListener('play', () => { stopped = false; });
+    new IntersectionObserver(([e]) => {
+      if (e.isIntersecting) { if (!stopped) tour.play().catch(() => {}); }
+      else if (!tour.paused) { ours = true; tour.pause(); }
+    }, { threshold: 0.5 }).observe(tour);
+  }
 </script>
 </body>
 </html>
