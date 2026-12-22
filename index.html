@@ -133,7 +133,8 @@
 
   /* Video tour: the video has its own frame and captions, so it's a plain rounded card, not a .phone */
   .tour { display: flex; justify-content: center; }
-  .tour video { display: block; width: 100%; max-width: 340px; aspect-ratio: 9 / 16; border-radius: 28px; background: #0A2C1B; box-shadow: var(--shadow); }
+  .tour video { display: block; width: 100%; max-width: 340px; aspect-ratio: 9 / 16; border-radius: 28px; background: #0A2C1B; box-shadow: var(--shadow);
+    scroll-margin-top: 88px; } /* the hero's link lands on the video, clear of the sticky nav */
   .tour-note { margin-top: 28px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; color: var(--faint); font-size: 14px; }
 
   /* Highlight band for race history */
@@ -265,7 +266,7 @@
         <a class="badge" href="https://play.google.com/store/apps/details?id=com.thundergoat.racetracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_content%3Dhero"><img src="assets/google-play-badge.png" alt="Get it on Google Play"></a>
         <span class="note">Free for Android 7.0 and up</span>
       </div>
-      <a class="watch" href="#tour"><span class="play"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 0.5v11l10-5.5z"/></svg></span>Watch the 1-minute tour</a>
+      <a class="watch" href="#tour-video"><span class="play"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 0.5v11l10-5.5z"/></svg></span>Watch the 1-minute tour</a>
       <div class="pills"><span>No account</span><span>No ads</span><span>No tracking</span><span>Your data stays on your phone</span></div>
     </div>
     <div class="stage">
@@ -293,7 +294,7 @@
       </div>
     </div>
     <div class="tour">
-      <video src="assets/tour.mp4" poster="assets/tour-poster.jpg" controls muted playsinline loop preload="none"
+      <video id="tour-video" src="assets/tour.mp4" poster="assets/tour-poster.jpg" controls muted playsinline loop preload="none"
              aria-label="A one-minute tour of RaceTracker: upcoming races, the race calendar, a result with its route and splits, one race's history year over year, and top times"></video>
     </div>
   </div>
