@@ -90,6 +90,7 @@
   .eyebrow { display: inline-flex; gap: 8px; align-items: center; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.2); border-radius: 99px; padding: 6px 14px; font-size: 14px; font-weight: 600; }
   .eyebrow .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
   .hero h1 { font-size: 64px; line-height: 1.02; margin: 22px 0 18px; letter-spacing: -0.02em; }
+  .hero h1 .what { display: block; text-wrap: balance; font-size: 24px; line-height: 1.3; letter-spacing: 0; font-weight: 600; margin-bottom: 14px; }
   .hero h1 em { font-style: normal; color: var(--gold); }
   .hero p.lead { font-size: 20px; color: rgba(255,255,255,0.86); margin: 0 0 30px; max-width: 540px; }
   .cta { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
@@ -236,6 +237,7 @@
     .hero .wrap, .feature, .themes, .pro-box { grid-template-columns: 1fr; }
     .feature.flip > .text { order: 0; }
     .hero h1 { font-size: 44px; }
+    .hero h1 .what { font-size: 19px; }
     h2 { font-size: 32px; }
     .gallery { grid-template-columns: repeat(2, 1fr); }
     .cards { grid-template-columns: 1fr; }
@@ -272,7 +274,7 @@
   <div class="wrap">
     <div>
       <span class="eyebrow"><span class="dot"></span>New in 1.8: race history</span>
-      <h1>Every race.<br>Every result.<br><em>Every PR.</em></h1>
+      <h1><span class="what">Race calendar and race log app for runners</span>Every race.<br>Every result.<br><em>Every PR.</em></h1>
       <p class="lead">RaceTracker is the race log for runners. Plan your season, never miss race day, log how every race went, and watch yourself get faster, year after year.</p>
       <div class="cta">
         <a class="badge" href="https://play.google.com/store/apps/details?id=com.thundergoat.racetracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_content%3Dhero"><img src="assets/google-play-badge.png" alt="Get it on Google Play"></a>
@@ -329,8 +331,8 @@
       <p style="margin:24px 0 0"><a href="/plan-your-race-season/" style="color:var(--accent)">Read the guide: how to plan your 2027 race season</a></p>
     </div>
     <div class="shots">
-      <div class="phone"><img data-shot="considering" alt="The Considering tab: races on your wish list"></div>
-      <div class="phone"><img data-shot="search" alt="Search with distance and year filters"></div>
+      <div class="phone"><img loading="lazy" data-shot="considering" alt="The Considering tab: races on your wish list"></div>
+      <div class="phone"><img loading="lazy" data-shot="search" alt="Search with distance and year filters"></div>
     </div>
   </div>
 </section>
@@ -351,8 +353,8 @@
       </ul>
     </div>
     <div class="shots">
-      <div class="phone"><img data-shot="calendar-month" alt="The month calendar"></div>
-      <div class="phone"><img data-shot="calendar-year" alt="The year calendar"></div>
+      <div class="phone"><img loading="lazy" data-shot="calendar-month" alt="The month calendar"></div>
+      <div class="phone"><img loading="lazy" data-shot="calendar-year" alt="The year calendar"></div>
     </div>
   </div>
 </section>
@@ -373,9 +375,9 @@
       </ul>
     </div>
     <div class="shots three">
-      <div class="phone"><img data-shot="race-forecast" alt="A race's forecast card with conditions at the start time"></div>
-      <div class="phone"><img data-shot="race-day" alt="Race day mode with the forecast and what to wear"></div>
-      <div class="phone"><img data-shot="settings-reminders" alt="Reminder settings"></div>
+      <div class="phone"><img loading="lazy" data-shot="race-forecast" alt="A race's forecast card with conditions at the start time"></div>
+      <div class="phone"><img loading="lazy" data-shot="race-day" alt="Race day mode with the forecast and what to wear"></div>
+      <div class="phone"><img loading="lazy" data-shot="settings-reminders" alt="Reminder settings"></div>
     </div>
   </div>
 </section>
@@ -395,8 +397,8 @@
       </ul>
     </div>
     <div class="shots">
-      <div class="phone"><img data-shot="result" alt="A result with finish time, pace, speed, a PR badge and places"></div>
-      <div class="phone"><img data-shot="add-race" alt="The add race form"></div>
+      <div class="phone"><img loading="lazy" data-shot="result" alt="A result with finish time, pace, speed, a PR badge and places"></div>
+      <div class="phone"><img loading="lazy" data-shot="add-race" alt="The add race form"></div>
     </div>
   </div>
 </section>
@@ -417,8 +419,8 @@
       </ul>
     </div>
     <div class="shots">
-      <div class="phone"><img data-shot="result-route" alt="A race route on a street map"></div>
-      <div class="phone"><img data-shot="result-splits" alt="Elevation profile and per-mile splits"></div>
+      <div class="phone"><img loading="lazy" data-shot="result-route" alt="A race route on a street map"></div>
+      <div class="phone"><img loading="lazy" data-shot="result-splits" alt="Elevation profile and per-mile splits"></div>
     </div>
   </div>
 </section>
@@ -432,9 +434,9 @@
       <p class="sub">Top times at every distance, a chart of every finish, and a year in review that adds it all up.</p>
     </div>
     <div class="shots three" style="margin-top:50px">
-      <div class="fig"><div class="phone"><img data-shot="top-times" alt="Top times by year with gold, silver and bronze trophies"></div><div class="caption">Top times, all time or by year</div></div>
-      <div class="fig"><div class="phone"><img data-shot="progress" alt="A progress chart of 5K finish times"></div><div class="caption">Progress at every distance</div></div>
-      <div class="fig"><div class="phone"><img data-shot="year-in-review" alt="Year in review: races, distance, time on course and PRs set"></div><div class="caption">Your year in review</div></div>
+      <div class="fig"><div class="phone"><img loading="lazy" data-shot="top-times" alt="Top times by year with gold, silver and bronze trophies"></div><div class="caption">Top times, all time or by year</div></div>
+      <div class="fig"><div class="phone"><img loading="lazy" data-shot="progress" alt="A progress chart of 5K finish times"></div><div class="caption">Progress at every distance</div></div>
+      <div class="fig"><div class="phone"><img loading="lazy" data-shot="year-in-review" alt="Year in review: races, distance, time on course and PRs set"></div><div class="caption">Your year in review</div></div>
     </div>
   </div>
 </section>
@@ -456,15 +458,15 @@
         </ul>
       </div>
       <div class="shots">
-        <div class="phone"><img data-shot="past-years-card" alt="A race card with its past three years and the best marked"></div>
-        <div class="phone"><img data-shot="race-history-one" alt="One race's history with a chart"></div>
+        <div class="phone"><img loading="lazy" data-shot="past-years-card" alt="A race card with its past three years and the best marked"></div>
+        <div class="phone"><img loading="lazy" data-shot="race-history-one" alt="One race's history with a chart"></div>
       </div>
     </div>
     <div class="gallery">
-      <div class="fig"><div class="phone"><img data-shot="race-history" alt="The Race History list"></div><div class="caption">Every race you've run again</div></div>
-      <div class="fig"><div class="phone"><img data-shot="race-history-routes" alt="Routes from four years on one map, and splits compared"></div><div class="caption">Routes and splits, year over year</div></div>
-      <div class="fig"><div class="phone"><img data-shot="race-history-years" alt="Every year of one race listed with the course best"></div><div class="caption">Every year, with your course best</div></div>
-      <div class="fig"><div class="phone"><img data-shot="top-times-all" alt="All-time top times"></div><div class="caption">Your all-time bests</div></div>
+      <div class="fig"><div class="phone"><img loading="lazy" data-shot="race-history" alt="The Race History list"></div><div class="caption">Every race you've run again</div></div>
+      <div class="fig"><div class="phone"><img loading="lazy" data-shot="race-history-routes" alt="Routes from four years on one map, and splits compared"></div><div class="caption">Routes and splits, year over year</div></div>
+      <div class="fig"><div class="phone"><img loading="lazy" data-shot="race-history-years" alt="Every year of one race listed with the course best"></div><div class="caption">Every year, with your course best</div></div>
+      <div class="fig"><div class="phone"><img loading="lazy" data-shot="top-times-all" alt="All-time top times"></div><div class="caption">Your all-time bests</div></div>
     </div>
   </div>
 </section>
@@ -476,9 +478,9 @@
     <h2>Post your race in style</h2>
     <p class="sub">Turn any result into an image for your story or your group chat: your time, pace, PR badge, the weather and your route, in three looks.</p>
     <div class="share-row">
-      <div class="fig"><div class="phone"><img data-shot="share-frosted" alt="Share image, frosted style"></div><div class="caption">Frosted</div></div>
-      <div class="fig"><div class="phone"><img data-shot="share-dark" alt="Share image, dark style"></div><div class="caption">Dark</div></div>
-      <div class="fig"><div class="phone"><img data-shot="share-bib" alt="Share image, race bib style"></div><div class="caption">Race bib</div></div>
+      <div class="fig"><div class="phone"><img loading="lazy" data-shot="share-frosted" alt="Share image, frosted style"></div><div class="caption">Frosted</div></div>
+      <div class="fig"><div class="phone"><img loading="lazy" data-shot="share-dark" alt="Share image, dark style"></div><div class="caption">Dark</div></div>
+      <div class="fig"><div class="phone"><img loading="lazy" data-shot="share-bib" alt="Share image, race bib style"></div><div class="caption">Race bib</div></div>
     </div>
   </div>
 </section>
@@ -497,7 +499,7 @@
       </ul>
     </div>
     <div class="shots">
-      <div class="phone" style="width:300px"><img data-shot="widgets" alt="The countdown and month calendar widgets on a home screen"></div>
+      <div class="phone" style="width:300px"><img loading="lazy" data-shot="widgets" alt="The countdown and month calendar widgets on a home screen"></div>
     </div>
   </div>
 </section>
@@ -524,8 +526,8 @@
       </ul>
     </div>
     <div class="duo">
-      <div class="phone"><img data-shot="settings" alt="Appearance settings: theme, style and color theme"></div>
-      <div class="phone"><img data-shot="upcoming" data-other-theme alt="The app in the other color theme"></div>
+      <div class="phone"><img loading="lazy" data-shot="settings" alt="Appearance settings: theme, style and color theme"></div>
+      <div class="phone"><img loading="lazy" data-shot="upcoming" data-other-theme alt="The app in the other color theme"></div>
     </div>
   </div>
 </section>
@@ -564,7 +566,7 @@
         </div>
         <p class="sub" style="font-size:14px;margin-top:16px">Prices are shown in Google Play for your country. Everything you've saved stays yours, even without Pro.</p>
       </div>
-      <div class="shots"><div class="phone" style="width:260px"><img data-shot="pro" alt="The RaceTracker Pro screen"></div></div>
+      <div class="shots"><div class="phone" style="width:260px"><img loading="lazy" data-shot="pro" alt="The RaceTracker Pro screen"></div></div>
     </div>
   </div>
 </section>
