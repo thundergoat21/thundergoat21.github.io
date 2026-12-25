@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/icon.png">
 <script type="application/ld+json">
-{
+[{
   "@context": "https://schema.org",
   "@type": "VideoObject",
   "name": "RaceTracker: a one-minute tour",
@@ -28,7 +28,16 @@
   "contentUrl": "https://racetracker.run/assets/tour.mp4",
   "uploadDate": "2026-12-22",
   "duration": "PT1M6S"
-}
+}, {
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "RaceTracker pace plans: a target for every mile",
+  "description": "Pace plans, new in RaceTracker 1.9: a goal time turned into a target for every mile, adjusted for the course's hills, three ways to run it, and the plan in race day mode.",
+  "thumbnailUrl": "https://racetracker.run/assets/pace-plans-poster.jpg",
+  "contentUrl": "https://racetracker.run/assets/pace-plans.mp4",
+  "uploadDate": "2026-12-24",
+  "duration": "PT45S"
+}]
 </script>
 <style>
   /* Two looks for the same page: dark with a green accent (default) and light in the brand blue.
@@ -151,6 +160,21 @@
   .tour video { display: block; width: 100%; max-width: 340px; aspect-ratio: 9 / 16; border-radius: 28px; background: #0A2C1B; box-shadow: var(--shadow);
     scroll-margin-top: 88px; } /* the hero's link lands on the video, clear of the sticky nav */
   .tour-note { margin-top: 28px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; color: var(--faint); font-size: 14px; }
+  /* The pace plans video takes a screenshot's place in a row of phones; like the tour, it carries its own frame and captions */
+  .shots .reel { flex: none; width: 250px; }
+  .reel video { display: block; width: 100%; aspect-ratio: 9 / 16; border-radius: 28px; background: #0B1A11; box-shadow: var(--shadow); }
+
+  /* What's new: a bar under the nav and a link in the hero, both to the newest feature's section. Take them out, or
+     point them at the next feature, when it's no longer new. */
+  .announce { background: var(--gold); color: var(--gold-ink); font-size: 15px; font-weight: 600; }
+  .announce .wrap { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; justify-content: center; padding-top: 11px; padding-bottom: 11px; }
+  .announce .chip { background: var(--gold-ink); color: var(--gold); font-size: 12px; font-weight: 800; letter-spacing: .06em; border-radius: 6px; padding: 2px 8px; }
+  .announce a { font-weight: 700; text-decoration: none; display: inline-flex; gap: 6px; align-items: center; }
+  .announce a:hover { text-decoration: underline; }
+  .announce a svg { width: 10px; height: 10px; fill: currentColor; }
+  a.eyebrow { text-decoration: none; color: #fff; }
+  a.eyebrow:hover { background: rgba(255,255,255,0.2); }
+  a.eyebrow b { color: var(--gold); }
 
   /* Highlight band for race history */
   .spotlight { background: linear-gradient(135deg, var(--hero-a), var(--hero-b)); color: #fff; position: relative; overflow: hidden; }
@@ -227,6 +251,11 @@
     .shots.three .fig .phone { width: 100%; margin-top: 0; }
     .shots.three .fig:nth-child(3) { display: none; }
     .share-row .phone { width: 44vw; max-width: 230px; }
+    /* On a phone the video stands alone, larger, instead of beside a screenshot */
+    .shots .reel { width: 72%; max-width: 300px; }
+    .shots:has(.reel) .phone { display: none; }
+    .reel video { border-radius: 22px; }
+    .announce .what { display: none; }
     .stage { height: 440px; transform: none; }
     .stage .phone { width: 40%; }
     .stage .p1 { left: 0; top: 50px; } .stage .p2 { left: 29%; width: 43%; } .stage .p3 { left: 60%; top: 60px; }
@@ -257,7 +286,7 @@
   <div class="wrap">
     <a class="brand" href="#"><img src="assets/icon.png" alt=""><span>Race Tracker: <span class="tagline">Race Calendar</span></span></a>
     <div class="links">
-      <a href="#tour">Tour</a><a href="#plan">Plan</a><a href="#pace">Pace plans</a><a href="#results">Results</a><a href="#history">Race history</a><a href="#pro">Pro</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a>
+      <a href="#pace">Pace plans</a><a href="#tour">Tour</a><a href="#plan">Plan</a><a href="#results">Results</a><a href="#history">Race history</a><a href="#pro">Pro</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a>
     </div>
     <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">
       <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
@@ -267,6 +296,13 @@
   </div>
 </nav>
 
+<div class="announce">
+  <div class="wrap">
+    <span class="chip">NEW IN 1.9</span><span class="what">Pace plans: a target for every mile, adjusted for the hills</span>
+    <a href="#pace"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 0.5v11l10-5.5z"/></svg>Watch the 45-second video</a>
+  </div>
+</div>
+
 <header class="hero">
   <svg class="lanes" viewBox="0 0 1440 760" preserveAspectRatio="none">
     <g fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="18">
@@ -275,6 +311,7 @@
   </svg>
   <div class="wrap">
     <div>
+      <a class="eyebrow" href="#pace"><span class="dot"></span><span><b>New in 1.9:</b> pace plans. Watch the video</span></a>
       <h1><span class="what">Race calendar and race log app for runners</span>Every race.<br>Every result.<br><em>Every PR.</em></h1>
       <p class="lead">Plan your season, never miss race day, log how every race went, and watch yourself get faster, year after year.</p>
       <div class="cta">
@@ -291,6 +328,34 @@
     </div>
   </div>
 </header>
+
+<!-- Pace plans (new in 1.9): straight under the hero while it's the newest feature, with its video in the middle.
+     When something newer comes, move it back down after race day and give the middle back to the pace-plan screenshot. -->
+<section class="spotlight" id="pace">
+  <div class="wrap feature flip">
+    <div class="text">
+      <div class="kicker">New in 1.9 <span class="tag new">NEW</span></div>
+      <h2>Know your pace for every mile</h2>
+      <p class="sub">Set a goal time for a race and RaceTracker turns it into a target for every mile or kilometer, with the time your watch should read as you pass each one.</p>
+      <ul class="ticks">
+        <li><span class="tick">✓</span><span><b>Ready for the hills:</b> add the course as a GPX file and each target slows for the climbs and speeds up on the way down.</span></li>
+        <li><span class="tick">✓</span><span><b>Run it your way:</b> even pace, even effort over the hills, or a strong finish that eases in and speeds up in the second half.</span></li>
+        <li><span class="tick">✓</span><span><b>A wristband to print:</b> cut it out, wrap it round your wrist, and check your splits without stopping. <span class="tag pro">PRO</span></span></li>
+        <li><span class="tick">✓</span><span><b>Big and clear on race day:</b> race day mode shows what your watch should read at every mile.</span></li>
+        <li><span class="tick">✓</span><span><b>Plan against result:</b> after the race, see each mile beside its target. <span class="tag pro">PRO</span></span></li>
+      </ul>
+      <p class="sub" style="font-size:14px;margin-top:18px">The first 3 miles or km of any plan are free; Pro shows the rest.</p>
+    </div>
+    <div class="shots three">
+      <div class="phone"><img loading="lazy" data-shot="pace-plan-form" alt="Making a pace plan: a goal time, a course with its elevation, and how to run it"></div>
+      <div class="reel">
+        <video id="pace-video" src="assets/pace-plans.mp4" poster="assets/pace-plans-poster.jpg" controls muted playsinline loop preload="none"
+               aria-label="A 45-second video of pace plans: a half marathon plan with a target for every mile, adjusted for the course's hills; choosing how to run it; and the plan in race day mode"></video>
+      </div>
+      <div class="phone"><img loading="lazy" data-shot="pace-plan-race-day" alt="Race day mode showing what your watch should read at each mile"></div>
+    </div>
+  </div>
+</section>
 
 <!-- Video tour -->
 <section class="alt" id="tour">
@@ -379,30 +444,6 @@
       <div class="phone"><img loading="lazy" data-shot="race-forecast" alt="A race's forecast card with conditions at the start time"></div>
       <div class="phone"><img loading="lazy" data-shot="race-day" alt="Race day mode with the forecast and what to wear"></div>
       <div class="phone"><img loading="lazy" data-shot="settings-reminders" alt="Reminder settings"></div>
-    </div>
-  </div>
-</section>
-
-<!-- 3b. Pace plans (new) -->
-<section class="spotlight" id="pace">
-  <div class="wrap feature flip">
-    <div class="text">
-      <div class="kicker">New in 1.9 <span class="tag new">NEW</span></div>
-      <h2>Know your pace for every mile</h2>
-      <p class="sub">Set a goal time for a race and RaceTracker turns it into a target for every mile or kilometer, with the time your watch should read as you pass each one.</p>
-      <ul class="ticks">
-        <li><span class="tick">✓</span><span><b>Ready for the hills:</b> add the course as a GPX file and each target slows for the climbs and speeds up on the way down.</span></li>
-        <li><span class="tick">✓</span><span><b>Run it your way:</b> even pace, even effort over the hills, or a strong finish that eases in and speeds up in the second half.</span></li>
-        <li><span class="tick">✓</span><span><b>A wristband to print:</b> cut it out, wrap it round your wrist, and check your splits without stopping. <span class="tag pro">PRO</span></span></li>
-        <li><span class="tick">✓</span><span><b>Big and clear on race day:</b> race day mode shows what your watch should read at every mile.</span></li>
-        <li><span class="tick">✓</span><span><b>Plan against result:</b> after the race, see each mile beside its target. <span class="tag pro">PRO</span></span></li>
-      </ul>
-      <p class="sub" style="font-size:14px;margin-top:18px">The first 3 miles or km of any plan are free; Pro shows the rest.</p>
-    </div>
-    <div class="shots three">
-      <div class="phone"><img loading="lazy" data-shot="pace-plan-form" alt="Making a pace plan: a goal time, a course with its elevation, and how to run it"></div>
-      <div class="phone"><img loading="lazy" data-shot="pace-plan" alt="A half marathon pace plan: a target pace and watch time for every mile, slower up the hills"></div>
-      <div class="phone"><img loading="lazy" data-shot="pace-plan-race-day" alt="Race day mode showing what your watch should read at each mile"></div>
     </div>
   </div>
 </section>
@@ -721,17 +762,19 @@
     try { localStorage.setItem('theme', light ? 'light' : 'dark'); } catch (e) {}
     if (asked) history.replaceState(null, '', location.pathname + location.hash);   // drop ?theme, now out of date
   });
-  // The tour plays (muted) while it's on screen and pauses when it scrolls away, unless the visitor paused it, or
-  // asks for reduced motion: then it waits for the play button. preload="none" keeps it from downloading until then.
-  const tour = document.querySelector('.tour video');
+  // Each video (the tour, pace plans) plays (muted) while it's on screen and pauses when it scrolls away, unless the
+  // visitor paused it, or asks for reduced motion: then it waits for the play button. preload="none" keeps it from
+  // downloading until then.
   if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    let ours = false, stopped = false;
-    tour.addEventListener('pause', () => { if (!ours) stopped = true; ours = false; });
-    tour.addEventListener('play', () => { stopped = false; });
-    new IntersectionObserver(([e]) => {
-      if (e.isIntersecting) { if (!stopped) tour.play().catch(() => {}); }
-      else if (!tour.paused) { ours = true; tour.pause(); }
-    }, { threshold: 0.5 }).observe(tour);
+    document.querySelectorAll('video').forEach(video => {
+      let ours = false, stopped = false;
+      video.addEventListener('pause', () => { if (!ours) stopped = true; ours = false; });
+      video.addEventListener('play', () => { stopped = false; });
+      new IntersectionObserver(([e]) => {
+        if (e.isIntersecting) { if (!stopped) video.play().catch(() => {}); }
+        else if (!video.paused) { ours = true; video.pause(); }
+      }, { threshold: 0.5 }).observe(video);
+    });
   }
 </script>
 <!-- Cloudflare Web Analytics: counts visits without cookies or personal data; the site's DNS stays grey-cloud for GitHub Pages -->
