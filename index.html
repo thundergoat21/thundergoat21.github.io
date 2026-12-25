@@ -141,6 +141,8 @@
   .tag.new { background: var(--gold); color: var(--gold-ink); }
   .tag.pro { border: 1.5px solid var(--gold); color: var(--gold); }
   [data-theme="light"] .tag.pro { color: #9A6A00; border-color: #E0A400; }
+  /* On the blue spotlight band the light look's darker gold disappears; use the bright one there. */
+  [data-theme="light"] .spotlight .tag.pro { color: var(--gold); border-color: var(--gold); }
   .caption { text-align: center; font-size: 14px; color: var(--faint); margin-top: 10px; }
   .fig { display: flex; flex-direction: column; align-items: center; }
 
@@ -255,7 +257,7 @@
   <div class="wrap">
     <a class="brand" href="#"><img src="assets/icon.png" alt=""><span>Race Tracker: <span class="tagline">Race Calendar</span></span></a>
     <div class="links">
-      <a href="#tour">Tour</a><a href="#plan">Plan</a><a href="#results">Results</a><a href="#history">Race history</a><a href="#pro">Pro</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a>
+      <a href="#tour">Tour</a><a href="#plan">Plan</a><a href="#pace">Pace plans</a><a href="#results">Results</a><a href="#history">Race history</a><a href="#pro">Pro</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a>
     </div>
     <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">
       <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
@@ -381,6 +383,30 @@
   </div>
 </section>
 
+<!-- 3b. Pace plans (new) -->
+<section class="spotlight" id="pace">
+  <div class="wrap feature flip">
+    <div class="text">
+      <div class="kicker">New in 1.9 <span class="tag new">NEW</span></div>
+      <h2>Know your pace for every mile</h2>
+      <p class="sub">Set a goal time for a race and RaceTracker turns it into a target for every mile or kilometer, with the time your watch should read as you pass each one.</p>
+      <ul class="ticks">
+        <li><span class="tick">✓</span><span><b>Ready for the hills:</b> add the course as a GPX file and each target slows for the climbs and speeds up on the way down.</span></li>
+        <li><span class="tick">✓</span><span><b>Run it your way:</b> even pace, even effort over the hills, or a strong finish that eases in and speeds up in the second half.</span></li>
+        <li><span class="tick">✓</span><span><b>A wristband to print:</b> cut it out, wrap it round your wrist, and check your splits without stopping. <span class="tag pro">PRO</span></span></li>
+        <li><span class="tick">✓</span><span><b>Big and clear on race day:</b> race day mode shows what your watch should read at every mile.</span></li>
+        <li><span class="tick">✓</span><span><b>Plan against result:</b> after the race, see each mile beside its target. <span class="tag pro">PRO</span></span></li>
+      </ul>
+      <p class="sub" style="font-size:14px;margin-top:18px">The first 3 miles or km of any plan are free; Pro shows the rest.</p>
+    </div>
+    <div class="shots three">
+      <div class="phone"><img loading="lazy" data-shot="pace-plan-form" alt="Making a pace plan: a goal time, a course with its elevation, and how to run it"></div>
+      <div class="phone"><img loading="lazy" data-shot="pace-plan" alt="A half marathon pace plan: a target pace and watch time for every mile, slower up the hills"></div>
+      <div class="phone"><img loading="lazy" data-shot="pace-plan-race-day" alt="Race day mode showing what your watch should read at each mile"></div>
+    </div>
+  </div>
+</section>
+
 <!-- 4. Results -->
 <section class="alt" id="results">
   <div class="wrap feature flip">
@@ -445,7 +471,7 @@
   <div class="wrap">
     <div class="feature">
       <div class="text">
-        <div class="kicker">New in 1.8 <span class="tag new">NEW</span></div>
+        <div class="kicker">Race history</div>
         <h2>Run it again. See how far you've come.</h2>
         <p class="sub">RaceTracker recognizes the races you run every year, even when the name changes a little, and shows you every year side by side.</p>
         <ul class="ticks">
@@ -552,11 +578,12 @@
       <div>
         <div class="kicker">RaceTracker Pro</div>
         <h2>Go further with Pro</h2>
-        <p class="sub">RaceTracker is free to download and use. Pro adds the weather and your routes.</p>
+        <p class="sub">RaceTracker is free to download and use. Pro adds the weather, your routes and full pace plans.</p>
         <ul class="ticks" style="list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px">
           <li style="display:grid;grid-template-columns:26px 1fr;gap:10px;color:var(--muted)"><span class="tick">✓</span><span><b style="color:var(--text)">Race day weather</b> for upcoming races, a forecast alert the day before, and the weather in race morning alerts</span></li>
           <li style="display:grid;grid-template-columns:26px 1fr;gap:10px;color:var(--muted)"><span class="tick">✓</span><span><b style="color:var(--text)">GPX import:</b> route maps, splits, elevation and heart rate</span></li>
           <li style="display:grid;grid-template-columns:26px 1fr;gap:10px;color:var(--muted)"><span class="tick">✓</span><span><b style="color:var(--text)">Routes and splits across years</b> of the same race</span></li>
+          <li style="display:grid;grid-template-columns:26px 1fr;gap:10px;color:var(--muted)"><span class="tick">✓</span><span><b style="color:var(--text)">Full pace plans:</b> every mile's target, a wristband to print, and the plan beside your result</span></li>
         </ul>
         <div class="plans">
           <div class="plan hl"><b>14 days free</b><span>Try every Pro feature. No card needed.</span></div>
@@ -600,8 +627,13 @@
         <li>Use the activity's time, or keep yours</li><li>Offline route view</li></ul></div>
       <div><h3>Stats</h3><ul>
         <li>Top times by distance, all time or by year</li><li>Progress charts</li><li>Year in review</li>
-        <li>Race history <span class="tag new">NEW</span></li><li>Past years on race cards <span class="tag new">NEW</span></li>
+        <li>Race history</li><li>Past years on race cards</li>
         <li>Routes and splits across years <span class="tag pro">PRO</span></li></ul></div>
+      <div><h3>Pace plans <span class="tag new">NEW</span></h3><ul>
+        <li>A target for every mile or km from your goal time</li><li>Adjusted for the hills of a course GPX file</li>
+        <li>Even pace, even effort or a strong finish</li><li>In large type in race day mode</li>
+        <li>Printable wristband <span class="tag pro">PRO</span></li><li>Plan beside your result <span class="tag pro">PRO</span></li>
+        <li>First 3 miles or km free</li></ul></div>
       <div><h3>Look and feel</h3><ul>
         <li>Light, dark or system theme</li><li>Glass or Standard style, with higher contrast</li>
         <li>Blue, green, purple, orange or red, or wallpaper colors</li><li>Miles or kilometers</li>
@@ -620,11 +652,11 @@
   <div class="wrap">
     <div class="center"><div class="kicker">Questions</div><h2>Frequently asked</h2></div>
     <div class="faq">
-      <details open><summary>Is RaceTracker free?</summary><p>Yes. Planning, results, PRs, charts, race history, widgets and reminders are all free. RaceTracker Pro adds race day weather and GPX routes, with a 14-day free trial and no card needed.</p></details>
+      <details open><summary>Is RaceTracker free?</summary><p>Yes. Planning, results, PRs, charts, race history, widgets and reminders are all free, and so are the first 3 miles or km of a pace plan. RaceTracker Pro adds race day weather, GPX routes and full pace plans, with a 14-day free trial and no card needed.</p></details>
       <details><summary>Do I need an account?</summary><p>No. There's nothing to sign up for. Your races are stored on your phone, and backups are a file you keep.</p></details>
       <details><summary>Is it on iPhone?</summary><p>Not yet. RaceTracker is for Android phones and tablets, Android 7.0 and up.</p></details>
       <details><summary>Does it work with Garmin or Strava?</summary><p>RaceTracker reads the GPX file your watch or app exports, so routes from Garmin Connect, Strava and others work. It isn't affiliated with Garmin or Strava.</p></details>
-      <details><summary>What happens to my routes if Pro ends?</summary><p>Everything you saved stays viewable, including routes and recorded weather.</p></details>
+      <details><summary>What happens to my routes if Pro ends?</summary><p>Everything you saved stays viewable, including routes, recorded weather, and pace plans you made or opened with Pro.</p></details>
       <details><summary>Can I use kilometers?</summary><p>Yes. Choose miles or kilometers in Settings; new installs outside the US start in kilometers.</p></details>
     </div>
   </div>
