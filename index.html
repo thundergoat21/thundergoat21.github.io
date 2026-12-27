@@ -295,8 +295,8 @@
 
 <div class="announce">
   <div class="wrap">
-    <span class="chip">NEW IN 1.9</span><span class="what">Pace plans: a target for every mile, adjusted for the hills</span>
-    <a href="#pace"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 0.5v11l10-5.5z"/></svg>Watch the 45-second video</a>
+    <span class="chip">NEW IN 1.10</span><span class="what">Two redesigned widgets, and a chart of your pace against your plan</span>
+    <a href="#widgets">See the new widgets <span aria-hidden="true">&rarr;</span></a>
   </div>
 </div>
 
@@ -325,12 +325,12 @@
   </div>
 </header>
 
-<!-- Pace plans (new in 1.9): straight under the hero while it's the newest feature, with its video in the middle.
-     When something newer comes, move it back down after race day and give the middle back to the pace-plan screenshot. -->
+<!-- Pace plans (new in 1.9), straight under the hero, with its video in the middle. The second row, plan against result,
+     is new in 1.10. To move the section back down after race day, give the middle back to the pace-plan screenshot. -->
 <section class="spotlight" id="pace">
   <div class="wrap feature flip">
     <div class="text">
-      <div class="kicker">New in 1.9 <span class="tag new">NEW</span></div>
+      <div class="kicker">Pace plans</div>
       <h2>Know your pace for every mile</h2>
       <p class="sub">Set a goal time for a race and RaceTracker turns it into a target for every mile or kilometer, with the time your watch should read as you pass each one.</p>
       <ul class="ticks">
@@ -338,7 +338,6 @@
         <li><span class="tick">✓</span><span><b>Run it your way:</b> even pace, even effort over the hills, or a strong finish that eases in and speeds up in the second half.</span></li>
         <li><span class="tick">✓</span><span><b>A wristband to print:</b> cut it out, wrap it round your wrist, and check your splits without stopping. <span class="tag pro">PRO</span></span></li>
         <li><span class="tick">✓</span><span><b>Big and clear on race day:</b> race day mode shows what your watch should read at every mile.</span></li>
-        <li><span class="tick">✓</span><span><b>Plan against result:</b> after the race, see each mile beside its target. <span class="tag pro">PRO</span></span></li>
       </ul>
       <p class="sub" style="font-size:14px;margin-top:18px">The first 3 miles or km of any plan are free; Pro shows the rest.</p>
     </div>
@@ -349,6 +348,23 @@
                aria-label="A 45-second video of pace plans: a half marathon plan with a target for every mile, adjusted for the course's hills; choosing how to run it; and the plan in race day mode"></video>
       </div>
       <div class="phone"><img loading="lazy" data-shot="pace-plan-race-day" alt="Race day mode showing what your watch should read at each mile"></div>
+    </div>
+  </div>
+  <div class="wrap feature" id="plan-result" style="margin-top:90px">
+    <div class="text">
+      <div class="kicker">New in 1.10 <span class="tag new">NEW</span></div>
+      <h2>Then see how it went</h2>
+      <p class="sub">After the race, add your run as a GPX file and see your actual pace against the target, mile by mile. <span class="tag pro">PRO</span></p>
+      <ul class="ticks">
+        <li><span class="tick">✓</span><span><b>Your race at a glance:</b> a chart shows which miles were faster or slower than planned.</span></li>
+        <li><span class="tick">✓</span><span><b>The miles that mattered:</b> your fastest and slowest against target, and how many you ran on or under it.</span></li>
+        <li><span class="tick">✓</span><span><b>Every mile when you want it:</b> open the full table for each target, your time and the running difference.</span></li>
+        <li><span class="tick">✓</span><span><b>A fair comparison:</b> if your watch measured the course a little long or short, the targets adjust to match.</span></li>
+      </ul>
+    </div>
+    <div class="shots">
+      <div class="phone"><img loading="lazy" data-shot="plan-result" alt="Plan and result: a goal of 50:00, a finish of 50:37, and a chart of each mile's pace against its target"></div>
+      <div class="phone"><img loading="lazy" data-shot="plan-result-table" alt="The full table: target, actual pace and difference for every mile"></div>
     </div>
   </div>
 </section>
@@ -548,15 +564,16 @@
 </section>
 
 <!-- 9. Widgets -->
-<section class="alt">
+<section class="alt" id="widgets">
   <div class="wrap feature flip">
     <div class="text">
-      <div class="kicker">On your home screen</div>
+      <div class="kicker">On your home screen <span class="tag new">NEW LOOK</span></div>
       <h2>Two widgets, always in view</h2>
-      <p class="sub">See your next race without opening the app.</p>
+      <p class="sub">See your next race and your whole month without opening the app.</p>
       <ul class="ticks">
-        <li><span class="tick">✓</span><span><b>Countdown:</b> your next race and the days to go, with its forecast when it's close. <span class="tag pro">PRO</span> for the forecast</span></li>
-        <li><span class="tick">✓</span><span><b>Month calendar:</b> this month's races on a calendar, right on your home screen.</span></li>
+        <li><span class="tick">✓</span><span><b>Countdown:</b> the days to go, and a line that fills as race day gets closer.</span></li>
+        <li><span class="tick">✓</span><span><b>Your goal in sight:</b> with a pace plan, the countdown shows your goal time and pace. The forecast joins them when it's close. <span class="tag pro">PRO</span> for the forecast</span></li>
+        <li><span class="tick">✓</span><span><b>Month calendar:</b> race days stand out in their status color, with your next races and their distances below.</span></li>
         <li><span class="tick">✓</span><span><b>Matches the app:</b> the widgets follow your theme and update on their own.</span></li>
       </ul>
     </div>
@@ -620,7 +637,7 @@
           <li style="display:grid;grid-template-columns:26px 1fr;gap:10px;color:var(--muted)"><span class="tick">✓</span><span><b style="color:var(--text)">Race day weather</b> for upcoming races, a forecast alert the day before, and the weather in race morning alerts</span></li>
           <li style="display:grid;grid-template-columns:26px 1fr;gap:10px;color:var(--muted)"><span class="tick">✓</span><span><b style="color:var(--text)">GPX import:</b> route maps, splits, elevation and heart rate</span></li>
           <li style="display:grid;grid-template-columns:26px 1fr;gap:10px;color:var(--muted)"><span class="tick">✓</span><span><b style="color:var(--text)">Routes and splits across years</b> of the same race</span></li>
-          <li style="display:grid;grid-template-columns:26px 1fr;gap:10px;color:var(--muted)"><span class="tick">✓</span><span><b style="color:var(--text)">Full pace plans:</b> every mile's target, a wristband to print, and the plan beside your result</span></li>
+          <li style="display:grid;grid-template-columns:26px 1fr;gap:10px;color:var(--muted)"><span class="tick">✓</span><span><b style="color:var(--text)">Full pace plans:</b> every mile's target, a wristband to print, and a chart of your result against the plan</span></li>
         </ul>
         <div class="plans">
           <div class="plan hl"><b>14 days free</b><span>Try every Pro feature. No card needed.</span></div>
@@ -666,17 +683,17 @@
         <li>Top times by distance, all time or by year</li><li>Progress charts</li><li>Year in review</li>
         <li>Race history</li><li>Past years on race cards</li>
         <li>Routes and splits across years <span class="tag pro">PRO</span></li></ul></div>
-      <div><h3>Pace plans <span class="tag new">NEW</span></h3><ul>
+      <div><h3>Pace plans</h3><ul>
         <li>A target for every mile or km from your goal time</li><li>Adjusted for the hills of a course GPX file</li>
         <li>Even pace, even effort or a strong finish</li><li>In large type in race day mode</li>
-        <li>Printable wristband <span class="tag pro">PRO</span></li><li>Plan beside your result <span class="tag pro">PRO</span></li>
+        <li>Printable wristband <span class="tag pro">PRO</span></li><li>Your pace charted against the plan <span class="tag pro">PRO</span></li>
         <li>First 3 miles or km free</li></ul></div>
       <div><h3>Look and feel</h3><ul>
         <li>Light, dark or system theme</li><li>Glass or Standard style, with higher contrast</li>
         <li>Blue, green, purple, orange or red, or wallpaper colors</li><li>Miles or kilometers</li>
         <li>Week starts like it does where you live</li><li>Two-pane layout on tablets and foldables</li></ul></div>
-      <div><h3>Home screen</h3><ul>
-        <li>Next race countdown widget</li><li>Month calendar widget</li></ul></div>
+      <div><h3>Home screen <span class="tag new">NEW</span></h3><ul>
+        <li>Next race countdown widget, with your goal time and pace</li><li>Month calendar widget, with your next races</li></ul></div>
       <div><h3>Your data</h3><ul>
         <li>No account, no ads, no analytics</li><li>Stored on your phone</li>
         <li>Back up to a file, share to Drive or email</li><li>Restore: merge or replace</li><li>Privacy and terms summaries in the app</li></ul></div>
