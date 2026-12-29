@@ -172,6 +172,7 @@
   .announce .chip { background: var(--gold-ink); color: var(--gold); font-size: 12px; font-weight: 800; letter-spacing: .06em; border-radius: 6px; padding: 2px 8px; }
   .announce a { font-weight: 700; text-decoration: none; display: inline-flex; gap: 6px; align-items: center; }
   .announce a:hover { text-decoration: underline; }
+  .announce .narrow { display: none; } /* the short wording for phones */
   .announce a svg { width: 10px; height: 10px; fill: currentColor; }
 
   /* Highlight band for race history */
@@ -253,7 +254,7 @@
     .shots .reel { width: 72%; max-width: 300px; }
     .shots:has(.reel) .phone { display: none; }
     .reel video { border-radius: 22px; }
-    .announce .what { display: none; }
+    .announce .wide { display: none; } .announce .narrow { display: inline; }
     .stage { height: 440px; transform: none; }
     .stage .phone { width: 40%; }
     .stage .p1 { left: 0; top: 50px; } .stage .p2 { left: 29%; width: 43%; } .stage .p3 { left: 60%; top: 60px; }
@@ -276,6 +277,17 @@
     section { padding: 70px 0; }
     .pro-box { padding: 32px; }
   }
+  /* Phones: the Play button comes first, then the screenshots straight under it, then the tour link and pills */
+  @media (max-width: 640px) {
+    .hero .wrap { display: flex; flex-direction: column; align-items: stretch; gap: 0; padding-top: 36px; padding-bottom: 44px; }
+    .hero .wrap > div:first-child { display: contents; }
+    .hero h1 { font-size: 40px; margin: 0 0 12px; }
+    .hero h1 .what { font-size: 16px; margin-bottom: 8px; }
+    .hero p.lead { font-size: 16.5px; margin-bottom: 22px; }
+    .stage { order: 2; height: 380px; margin-top: 30px; }
+    .watch { order: 3; }
+    .pills { order: 4; margin-top: 20px; }
+  }
 </style>
 </head>
 <body>
@@ -296,8 +308,8 @@
 
 <div class="announce">
   <div class="wrap">
-    <span class="chip">NEW IN 1.11</span><span class="what">Import past races: add years of results in one go</span>
-    <a href="#import">See how it works <span aria-hidden="true">&rarr;</span></a>
+    <span class="chip">NEW<span class="wide"> IN 1.11</span></span><span class="wide">Import past races: add years of results in one go</span>
+    <a href="#import"><span class="wide">See how it works</span><span class="narrow">Import your past races</span> <span aria-hidden="true">&rarr;</span></a>
   </div>
 </div>
 
