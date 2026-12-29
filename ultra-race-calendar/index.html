@@ -156,6 +156,11 @@
   .state th { background: var(--accent-soft); color: var(--text); text-transform: none; letter-spacing: 0; font-size: 16px; }
   .note { display: block; color: var(--muted); font-size: 14px; font-weight: 400; }
   .guide .small { font-size: 14.5px; }
+  /* The app prompt after the race dates. The picture is the next-race card cut out of the "upcoming" screenshot. */
+  .save { display: grid; grid-template-columns: 1fr 300px; gap: 28px; align-items: center; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 18px; padding: 26px 28px; margin: 34px 0 0; }
+  .guide .save h3 { font-size: 22px; margin: 0 0 6px; }
+  .guide .save p { margin: 0 0 20px; }
+  .save .shot { display: block; width: 100%; aspect-ratio: 540 / 212; object-fit: cover; object-position: 0 20.3%; clip-path: inset(3% 3.7% 3% 3.7% round 12px); transform: scale(1.07); }
   .app { padding: 90px 0 96px; }
   @media (max-width: 880px) {
     nav .links { display: none; }
@@ -173,6 +178,7 @@
     .shots .phone img { border-radius: 19px; }
     .shots .phone:nth-child(2) { margin-top: 36px; }
     .final h2 { font-size: 34px; }
+    .save { grid-template-columns: 1fr; gap: 20px; padding: 22px 20px; } .save .shot { order: -1; }
     .city { display: block; margin: 0; }
     table { font-size: 14.5px; } th, td { padding: 10px 8px; overflow-wrap: anywhere; } th { font-size: 12px; letter-spacing: 0; }
     th, td { width: 28%; } th:first-child, td:first-child { width: 44%; }
@@ -209,7 +215,7 @@
  <div class="guide">
   <section id="dates">
     <h2>2027 ultra race dates by state</h2>
-    <p>An ultra is any race longer than a marathon. Timed races, where you cover as much ground as you can in a set number of hours, are here too.</p>
+    <p>An ultra is any race longer than a marathon. Timed races, where you cover as much ground as you can in a set number of hours, are here too. Save the ones you like in <a class="play" href="https://play.google.com/store/apps/details?id=com.thundergoat.racetracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_content%3Dultra-top">RaceTracker, our free Android app</a>.</p>
     <div class="table"><table>
       <thead><tr><th>Race</th><th>2027 date</th><th>Ultra distances</th></tr></thead>
       <tbody>
@@ -252,6 +258,14 @@
         <tr><td><a href="https://ultrasignup.com/register.aspx?dtid=69691">Rim to River 100</a> <span class="city">New River Gorge</span><span class="note">Entry drawing closed</span></td><td>October 23</td><td>100 miles</td></tr>
       </tbody></table></div>
     <p class="small">Dates are from each race's own sign-up page, checked December 24, 2026. Dates and open places can change, so check with the race before you book travel. For shorter races, see the <a href="/plan-your-race-season/">2027 race calendar for marathons and half marathons</a>.</p>
+    <div class="save">
+      <div>
+        <h3>Found your next ultra?</h3>
+        <p>Save your ultra in RaceTracker. You get a countdown, plus reminders for packet pickup and race morning. It's free, with no account to make.</p>
+        <a class="badge" href="https://play.google.com/store/apps/details?id=com.thundergoat.racetracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_content%3Dultra-dates"><img src="/assets/google-play-badge.png" alt="Get it on Google Play"></a>
+      </div>
+      <img class="shot" loading="lazy" data-shot="upcoming" alt="The next race in RaceTracker, with its date, place and a 7-day countdown">
+    </div>
   </section>
 
   <section id="distances">
@@ -321,9 +335,9 @@
     const mine = light ? 'blue-light' : 'green-dark', other = light ? 'green-dark' : 'blue-light';
     document.querySelectorAll('img[data-shot]').forEach(img => {
       const name = img.dataset.shot, phone = img.closest('.phone');
-      phone.dataset.name = name + ' (screenshot to come)';
-      phone.classList.remove('missing');
-      img.onerror = () => phone.classList.add('missing');
+      if (phone) phone.dataset.name = name + ' (screenshot to come)';
+      if (phone) phone.classList.remove('missing');
+      img.onerror = () => phone && phone.classList.add('missing');
       img.src = `/screens/${img.hasAttribute('data-other-theme') ? other : mine}/${name}.jpg`;
     });
     toggle.setAttribute('aria-pressed', light);
@@ -333,7 +347,7 @@
   // to Play, so Play Console still credits the install to it; each button's utm_content still says which one.
   const params = new URLSearchParams(location.search);
   if (params.get('utm_source')) {
-    document.querySelectorAll('a.badge').forEach(a => {
+    document.querySelectorAll('a.badge, a.play').forEach(a => {
       const url = new URL(a.href), button = new URLSearchParams(url.searchParams.get('referrer') || '').get('utm_content');
       const ref = new URLSearchParams();
       for (const k of ['utm_source', 'utm_medium', 'utm_campaign']) if (params.get(k)) ref.set(k, params.get(k));

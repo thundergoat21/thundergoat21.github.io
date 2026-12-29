@@ -155,6 +155,11 @@
   .city { color: var(--faint); font-weight: 400; margin-left: 8px; }
   .state th { background: var(--accent-soft); color: var(--text); text-transform: none; letter-spacing: 0; font-size: 16px; }
   .guide .small { font-size: 14.5px; }
+  /* The app prompt after the race dates. The picture is the next-race card cut out of the "upcoming" screenshot. */
+  .save { display: grid; grid-template-columns: 1fr 300px; gap: 28px; align-items: center; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 18px; padding: 26px 28px; margin: 34px 0 0; }
+  .guide .save h3 { font-size: 22px; margin: 0 0 6px; }
+  .guide .save p { margin: 0 0 20px; }
+  .save .shot { display: block; width: 100%; aspect-ratio: 540 / 212; object-fit: cover; object-position: 0 20.3%; clip-path: inset(3% 3.7% 3% 3.7% round 12px); transform: scale(1.07); }
   .app { padding: 90px 0 96px; }
   @media (max-width: 880px) {
     nav .links { display: none; }
@@ -172,6 +177,7 @@
     .shots .phone img { border-radius: 19px; }
     .shots .phone:nth-child(2) { margin-top: 36px; }
     .final h2 { font-size: 34px; }
+    .save { grid-template-columns: 1fr; gap: 20px; padding: 22px 20px; } .save .shot { order: -1; }
     .city { display: block; margin: 0; }
     table { font-size: 15px; } th, td { padding: 10px 12px; }
   }
@@ -208,7 +214,7 @@
   <section id="dates">
     <h2>2027 race dates</h2>
     <h3>Marathons and half marathons by state</h3>
-    <p>RaceTracker is made in Ohio, so here are some of the bigger races close to home, by state. Most of the marathons have a half marathon or a shorter race on the same weekend.</p>
+    <p>RaceTracker is made in Ohio, so here are some of the bigger races close to home, by state. Most of the marathons have a half marathon or a shorter race on the same weekend. Save the ones you like in <a class="play" href="https://play.google.com/store/apps/details?id=com.thundergoat.racetracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_content%3Dseason-top">RaceTracker, our free Android app</a>.</p>
     <div class="table"><table>
       <thead><tr><th>Race</th><th>2027 date</th></tr></thead>
       <tbody>
@@ -244,6 +250,14 @@
         <tr><td><a href="https://runsignup.com/Race/WV/Parkersburg/ParkersburgNewsAndSentinelHalfMarathonAndTwoMileRace">News and Sentinel Half Marathon</a> <span class="city">Parkersburg</span></td><td>August 21</td></tr>
       </tbody></table></div>
     <p class="small">Checked December 24, 2026. Dates can change, so check the race's own site before you book travel. Looking for something longer? See the <a href="/ultra-race-calendar/">2027 ultra race calendar</a>.</p>
+    <div class="save">
+      <div>
+        <h3>Found a race you like?</h3>
+        <p>Save your races in RaceTracker. You get a countdown, plus reminders for packet pickup and race morning. It's free, with no account to make.</p>
+        <a class="badge" href="https://play.google.com/store/apps/details?id=com.thundergoat.racetracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_content%3Dseason-dates"><img src="/assets/google-play-badge.png" alt="Get it on Google Play"></a>
+      </div>
+      <img class="shot" loading="lazy" data-shot="upcoming" alt="The next race in RaceTracker, with its date, place and a 7-day countdown">
+    </div>
     <h3>World Marathon Majors</h3>
     <p>Most of the main entry windows for 2027 have closed. New York is the one still to come, and other races often have charity places.</p>
     <div class="table"><table>
@@ -370,9 +384,9 @@
     const mine = light ? 'blue-light' : 'green-dark', other = light ? 'green-dark' : 'blue-light';
     document.querySelectorAll('img[data-shot]').forEach(img => {
       const name = img.dataset.shot, phone = img.closest('.phone');
-      phone.dataset.name = name + ' (screenshot to come)';
-      phone.classList.remove('missing');
-      img.onerror = () => phone.classList.add('missing');
+      if (phone) phone.dataset.name = name + ' (screenshot to come)';
+      if (phone) phone.classList.remove('missing');
+      img.onerror = () => phone && phone.classList.add('missing');
       img.src = `/screens/${img.hasAttribute('data-other-theme') ? other : mine}/${name}.jpg`;
     });
     toggle.setAttribute('aria-pressed', light);
@@ -382,7 +396,7 @@
   // to Play, so Play Console still credits the install to it; each button's utm_content still says which one.
   const params = new URLSearchParams(location.search);
   if (params.get('utm_source')) {
-    document.querySelectorAll('a.badge').forEach(a => {
+    document.querySelectorAll('a.badge, a.play').forEach(a => {
       const url = new URL(a.href), button = new URLSearchParams(url.searchParams.get('referrer') || '').get('utm_content');
       const ref = new URLSearchParams();
       for (const k of ['utm_source', 'utm_medium', 'utm_campaign']) if (params.get(k)) ref.set(k, params.get(k));
