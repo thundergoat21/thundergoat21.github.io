@@ -105,6 +105,9 @@
   .hero p.lead { font-size: 20px; color: rgba(255,255,255,0.86); margin: 0 0 30px; max-width: 540px; }
   .cta { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
   .cta .note { font-size: 14px; color: rgba(255,255,255,0.8); }
+  /* Product Hunt's badge, put in by the script at the end: beside the Play button on launch day, then in the footer */
+  .ph { display: inline-block; line-height: 0; flex: none; transition: transform .15s; }
+  .ph:hover { transform: translateY(-2px); }
   .pills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 34px; }
   .pills span { font-size: 14px; background: rgba(0,0,0,0.18); border: 1px solid rgba(255,255,255,0.16); border-radius: 99px; padding: 6px 13px; }
   .watch { display: inline-flex; align-items: center; gap: 10px; margin-top: 22px; font-size: 15px; font-weight: 600; text-decoration: none; color: #fff; }
@@ -279,6 +282,7 @@
   }
   /* Phones: the Play button comes first, then the screenshots straight under it, then the tour link and pills */
   @media (max-width: 640px) {
+    .cta .ph { order: 1; } /* under the "Free for Android" note */
     .hero .wrap { display: flex; flex-direction: column; align-items: stretch; gap: 0; padding-top: 36px; padding-bottom: 44px; }
     .hero .wrap > div:first-child { display: contents; }
     .hero h1 { font-size: 40px; margin: 0 0 12px; }
@@ -815,6 +819,25 @@
     try { localStorage.setItem('theme', light ? 'light' : 'dark'); } catch (e) {}
     if (asked) history.replaceState(null, '', location.pathname + location.hash);   // drop ?theme, now out of date
   });
+  // Product Hunt launch: nothing before it starts (Jan 7, 2027, 12:01 AM Pacific), the badge beside the Play button for
+  // 24 hours, then in the footer. It's added here, not in the page, so Product Hunt is only contacted once it shows.
+  const launch = Date.parse('2027-01-07T08:01:00Z'), now = Date.now();
+  if (now >= launch) {
+    const ph = document.createElement('a');
+    ph.className = 'ph'; ph.target = '_blank'; ph.rel = 'noopener noreferrer';
+    ph.href = 'https://www.producthunt.com/products/racetracker?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-racetracker';
+    const img = new Image(250, 54);
+    img.alt = 'RaceTracker - The private Race Calendar & Race Log App for Runners | Product Hunt';
+    if (now < launch + 24 * 60 * 60 * 1000) document.querySelector('.hero .cta .badge').after(ph);
+    else {
+      img.loading = 'lazy';
+      const row = document.createElement('div');
+      row.style.flexBasis = '100%'; row.append(ph);
+      document.querySelector('footer .wrap').append(row);
+    }
+    ph.append(img);
+    img.src = 'https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1392613&theme=dark&t=1798662967020';
+  }
   // Each video (the tour, pace plans) plays (muted) while it's on screen and pauses when it scrolls away, unless the
   // visitor paused it, or asks for reduced motion: then it waits for the play button. preload="none" keeps it from
   // downloading until then.
