@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>2027 Indiana Race Calendar: 5K to Marathon | RaceTracker</title>
-<meta name="description" content="2027 Indiana race calendar: dates, distances and sign-up links for 19 races, from 5Ks to marathons, in Indianapolis, Carmel, South Bend, Fort Wayne and more.">
+<meta name="description" content="2027 Indiana race calendar: dates, distances and sign-up links for 20 races, from 5Ks to marathons, in Indianapolis, Carmel, South Bend, Fort Wayne and more.">
 <link rel="canonical" href="https://racetracker.run/indiana-race-calendar/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="RaceTracker">
 <meta property="og:url" content="https://racetracker.run/indiana-race-calendar/">
 <meta property="og:title" content="2027 Indiana Race Calendar: 5K to Marathon">
-<meta property="og:description" content="2027 Indiana race calendar: dates, distances and sign-up links for 19 races, from 5Ks to marathons, in Indianapolis, Carmel, South Bend, Fort Wayne and more.">
+<meta property="og:description" content="2027 Indiana race calendar: dates, distances and sign-up links for 20 races, from 5Ks to marathons, in Indianapolis, Carmel, South Bend, Fort Wayne and more.">
 <meta property="og:image" content="https://racetracker.run/assets/link-preview-indiana.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -22,10 +22,10 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "2027 Indiana Race Calendar: 5K to Marathon",
-  "description": "2027 Indiana race calendar: dates, distances and sign-up links for 19 races, from 5Ks to marathons, in Indianapolis, Carmel, South Bend, Fort Wayne and more.",
+  "description": "2027 Indiana race calendar: dates, distances and sign-up links for 20 races, from 5Ks to marathons, in Indianapolis, Carmel, South Bend, Fort Wayne and more.",
   "image": "https://racetracker.run/assets/link-preview-indiana.jpg",
   "datePublished": "2026-12-29",
-  "dateModified": "2026-12-29",
+  "dateModified": "2027-01-01",
   "author": { "@type": "Organization", "name": "RaceTracker", "url": "https://racetracker.run/" },
   "mainEntityOfPage": "https://racetracker.run/indiana-race-calendar/"
 }
@@ -183,7 +183,7 @@
     table { font-size: 14.5px; } th, td { padding: 10px 8px; overflow-wrap: anywhere; } #marathons td + td { overflow-wrap: normal; } th { font-size: 12px; letter-spacing: 0; }
     th, td { width: 28%; } th:first-child, td:first-child { width: 44%; }
   }
-  /* Short header on phones, so the dates start higher up. */
+  /* Short header on phones, so the map and the dates start higher up. */
   @media (max-width: 620px) {
     .hero .wrap { padding-top: 20px; padding-bottom: 18px; }
     .hero .eyebrow { display: none; }
@@ -191,9 +191,45 @@
     .hero p.lead { font-size: 15.5px; line-height: 1.4; }
     .toc { gap: 6px; margin-top: 12px; }
     .toc a { font-size: 13px; padding: 8px 10px; white-space: nowrap; }
-    .guide section:first-child { padding-top: 24px; }
+    .toc a[href="#areas"] { display: none; }
     .hero .date { font-size: 12.5px; margin-top: 10px; }
+    .racemap { padding-top: 24px; }
+    .racemap .sub { font-size: 16px; }
+    .mapgrid { margin-top: 14px; }
   }
+  /* Race map */
+  .racemap { padding: 56px 0 0; scroll-margin-top: 60px; }
+  .racemap h2 { font-size: 34px; }
+  .mapgrid { display: grid; grid-template-columns: 1fr 460px 1fr; gap: 26px; align-items: start; margin-top: 28px; }
+  .mapgrid figure { margin: 0; position: sticky; top: 88px; text-align: center; }
+  .mapgrid svg { display: block; width: 100%; height: auto; }
+  .mapgrid .land { fill: #2E9A5B; stroke: #BFEBD0; stroke-width: 2.5; stroke-linejoin: round; }
+  .mapgrid .county { fill: none; stroke: #06180F; stroke-opacity: .22; stroke-width: .8; }
+  [data-theme="light"] .mapgrid .land { fill: #5B9BEA; stroke: #1F5FBF; }
+  .mapgrid circle { fill: var(--gold); stroke: #06120C; stroke-width: 1.6; }
+  .mapgrid svg a:hover circle, .mapgrid svg a:focus-visible circle { fill: #fff; }
+  .mapgrid svg text { font: 800 13px "Segoe UI", Roboto, system-ui, sans-serif; fill: #2A1E00; text-anchor: middle; }
+  .mapgrid figcaption { font-size: 14.5px; line-height: 1.9; color: var(--muted); margin-top: 14px; }
+  .mapgrid figcaption a { color: var(--accent); }
+  .mapgrid b { font-size: 12.5px; font-weight: 800; line-height: 1.5; border-radius: 6px; padding: 0 5px; background: #BFEBD0; color: #04200D; }
+  .mapgrid b.full { background: var(--gold); color: var(--gold-ink); }
+  .stops { display: grid; gap: 12px; }
+  .stop { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; scroll-margin-top: 84px; }
+  .stop:target { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+  .stop h3 { display: flex; align-items: center; gap: 9px; font-size: 17px; margin: 0; color: var(--accent); }
+  .stop h3 i { font: 800 13px/24px "Segoe UI", Roboto, system-ui, sans-serif; width: 24px; text-align: center; border-radius: 50%; background: var(--gold); color: var(--gold-ink); }
+  .stop ul { list-style: none; margin: 0; padding: 0; }
+  .stop li { margin-top: 8px; line-height: 1.35; }
+  .stop li a { font-weight: 600; font-size: 15.5px; text-decoration: none; }
+  .stop li a:hover { text-decoration: underline; }
+  .stop li span { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; font-size: 14px; color: var(--muted); }
+  .stop time { color: var(--text); white-space: nowrap; }
+  .stop small { font-size: 13px; }
+  @media (max-width: 1100px) {
+    .mapgrid { grid-template-columns: 1fr 1fr; }
+    .mapgrid figure { grid-column: 1 / -1; order: -1; position: static; width: 100%; max-width: 480px; margin: 0 auto; }
+  }
+  @media (max-width: 620px) { .racemap h2 { font-size: 29px; } .mapgrid { grid-template-columns: 1fr; gap: 12px; } }
 </style>
 </head>
 <body>
@@ -216,13 +252,47 @@
   <div class="wrap">
     <span class="eyebrow"><span class="dot"></span>5K to marathon</span>
     <h1><em>2027 Indiana race calendar</em></h1>
-    <p class="lead">Dates, distances and sign-up links for 19 races across Indiana, month by month.</p>
-    <div class="toc"><a href="#dates">Races by month</a><a href="#marathons">Marathons</a><a href="#areas">Races near you</a></div>
-    <p class="date">Updated December 29, 2026</p>
+    <p class="lead">Dates, distances and sign-up links for 20 races across Indiana, month by month.</p>
+    <div class="toc"><a href="#map">Race map</a><a href="#dates">Races by month</a><a href="#marathons">Marathons</a><a href="#areas">Races near you</a></div>
+    <p class="date">Updated January 1, 2027</p>
   </div>
 </header>
 
 <main class="wrap">
+ <!-- race map: made by webmap.js from the month table below -->
+ <section id="map" class="racemap">
+    <h2>2027 Indiana race map</h2>
+    <p class="sub">All 20 races on this page, city by city. Tap a number to see that city's races.</p>
+    <div class="mapgrid">
+      <div class="stops">
+      <div class="stop" id="city-la-porte"><h3><i>1</i>La Porte</h3><ul><li><a href="https://runsignup.com/Race/IN/LaPorte/TourdeLaPorte">Tour de La Porte</a><span><time>Aug 28</time><small>5K</small><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-indianapolis"><h3><i>2</i>Indianapolis</h3><ul><li><a href="https://runsignup.com/Race/IN/Indianapolis/WinterNightTrailRun">Winter Night Trail Run (sold out)</a><span><time>Jan 9</time><small>quarter marathon</small><b>13.1</b></span></li><li><a href="https://runsignup.com/Race/IN/Indianapolis/WinterTrailFrosty">Winter Trail Frosty</a><span><time>Feb 20</time><small>quarter marathon</small><b>13.1</b></span></li><li><a href="https://runsignup.com/Race/IN/Indianapolis/TimeToPaddyKKLuckyIndianapolis">Time to Paddy</a><span><time>Mar 14</time><small>10K, 5K, 1 mile</small><b>13.1</b></span></li><li><a href="https://runsignup.com/Race/IN/Indianapolis/DonotStopIndianapolis">DoNot Stop Half</a><span><time>Apr 4</time><small>10K, 5K, 1 mile</small><b>13.1</b></span></li><li><a href="https://raceroster.com/events/2027/118159/2027-500-festival-running-events">500 Festival Mini-Marathon</a><span><time>May 8</time><small>5K</small><b>13.1</b></span></li><li><a href="https://runsignup.com/Race/IN/Indianapolis/HometownHalfMarathon5k10kIndianapolis">Hometown Half</a><span><time>May 22</time><small>10K, 5K, 1 mile</small><b>13.1</b></span></li><li><a href="https://runsignup.com/Race/IN/Indianapolis/HeatwaveHalfMarathonIndianapolis">Heatwave Half</a><span><time>Jul 18</time><small>10K, 5K, 1 mile</small><b>13.1</b></span></li><li><a href="https://runsignup.com/Race/IN/Indianapolis/GoldenHarvestHalfMarathon5k10kIndianapolis">Golden Harvest Half</a><span><time>Sep 4</time><small>10K, 5K, 1 mile</small><b>13.1</b></span></li><li><a href="https://indyhalfmarathon.com/">Indy Half at Fort Ben</a><span><time>Oct 2</time><small>10K, 5K</small><b>13.1</b></span></li><li><a href="https://monumentalmarathon.com/">Indianapolis Monumental Marathon</a><span><time>Nov 6</time><small>5K</small><b class="full">26.2</b><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-nashville"><h3><i>3</i>Nashville</h3><ul><li><a href="https://browncountyhillyhalf.com/">Brown County Hilly Half</a><span><time>Nov 20</time><small>10K, 5K</small><b>13.1</b></span></li></ul></div>
+      </div>
+      <figure>
+      <svg viewBox="0 0 480 595" role="group" aria-label="Map of Indiana with 8 numbered race cities">
+        <path class="land" d="M106.1 385.2L113.7 376.4L110.5 370.4L109.7 367.2L113.3 358.7L118.5 357.6L118.5 338.9L118.5 319.9L118.1 280.1L118.5 241.5L118.9 193.8L118.9 191.8L118.9 156.2L118.9 116.4L118.9 93.9L118.9 74.7L118.9 49.8L119.3 15.2L125.3 20.4L130.1 17.9L132.9 19.7L130.5 24.7L141.3 27.6L152.9 27.5L164.1 24.3L185.3 14.9L197.3 7.6L230.5 7.8L263.7 7.8L282.1 7.6L312.5 7.9L326.9 7.9L368.1 7.8L378.5 7.8L420.1 7.8L422.1 7.6L422.1 17L422.1 41L422.5 56.1L422.5 78.7L422.5 81.3L422.5 119.6L422.5 129.1L422.5 157.4L422.5 180L422.5 211.9L422.5 218L421.7 244.3L421.7 262.2L421.3 275.1L421.3 302.7L421.3 325.8L420.9 332.4L420.5 363.8L420.5 392.8L412.9 398.4L414.1 403.7L419.3 413.6L414.9 418.4L414.9 422.5L422.9 423.9L423.3 428.8L419.3 432.7L421.7 438.2L412.9 437.8L397.7 442.5L381.3 453.4L378.1 452.9L371.7 446.2L363.3 446.4L354.9 446.2L350.1 450.3L352.9 468.1L354.1 474.7L352.1 477.1L347.7 479.7L344.9 485.2L332.9 489.4L329.3 498L325.3 509.5L317.7 514.3L312.5 511.3L308.1 513L305.7 520.8L300.1 527L299.7 540.6L297.7 549.3L295.3 552L289.3 553.2L285.3 554.6L283.7 559.1L278.5 551.8L269.7 551.7L259.3 544.9L258.9 533.1L252.1 526.9L247.3 525L247.7 529.3L252.9 530.8L252.5 533.9L247.3 534.1L244.1 537.8L237.7 535.5L240.9 540.6L238.5 545.9L234.5 546.5L230.5 549.1L230.5 558.7L232.5 563.4L223.3 564.5L222.5 572.4L216.1 576L217.3 566.7L213.3 565.4L209.3 568.5L205.3 565.8L200.5 554.7L198.1 553.3L193.7 555L188.1 561.4L180.1 563.3L172.5 568.5L170.5 580.6L167.7 584L163.3 584.4L160.1 576.6L152.9 575L147.7 570.8L144.1 567.9L135.3 562.4L127.3 561.7L121.7 566.3L116.1 563.9L113.7 557.8L110.5 557.1L107.7 565.3L112.1 573.3L106.9 578.3L102.5 577.9L103.7 568.5L99.7 568L84.9 571L80.5 564.5L74.5 567.4L72.9 571.9L76.9 580.4L72.1 586.2L62.9 582.2L58.5 582L56.9 577.8L61.7 578.9L56.1 568.9L64.9 568.4L58.9 564.8L64.9 556.4L65.3 549L62.1 545.7L69.7 543.4L70.5 538.6L65.7 541L74.5 531.9L68.9 524.4L67.7 519.8L67.7 515.9L70.9 518.3L74.5 509.8L76.5 514.2L79.3 509.1L82.5 513.2L87.7 500.5L90.9 499.4L94.5 493L95.3 484.2L104.9 478.9L104.9 470.7L108.5 460.4L111.3 456.4L116.9 454.9L122.5 445.4L122.1 440.2L118.1 429.5L116.1 428.5L118.9 421.5L120.5 414.6L113.3 409.7L113.7 399.8L107.3 393L106.1 385.2Z"/><path class="county" d="M422.5 218L376.1 218.5L376.1 208L377.3 208L378.1 180.7L392.9 180.6L422.5 180M421.3 302.7L396.5 302.4L396.5 304.4L379.7 304.4L380.1 293.8L375.7 293.8L376.1 281.4L378.1 281.3L378.1 262.4L421.7 262.2M294.5 315.4L294.5 307L330.1 306.7L330.5 342.4L330.1 357.3L324.1 357.3L294.5 357.7M295.3 111.7L324.1 111.2L324.5 117.7L328.9 117.7L329.3 168.3L304.1 168.5L295.7 168.6L294.9 118.1M379.3 79.7L422.5 78.7M422.5 129.1L392.1 129.9L362.9 130L363.3 117.2L362.9 92L366.1 92L366.1 79.7M211.7 274.2L252.9 274.1L252.5 303.7L252.9 316.4L237.3 316.7L237.3 320.9L215.7 320.8L217.7 316.7L212.5 316.7L212.5 282.7L211.7 282.7L211.7 274.2L211.7 237.1L249.7 237.2L262.1 236.8L262.5 273.7L252.9 274.1M304.1 168.5L304.1 181L270.5 181.4L270.1 131M211.7 237.1L211.7 232L211.7 200.3L247.3 200.4L254.5 200.4L254.5 206.7L262.1 208.8L262.1 231.7L262.1 236.8M422.1 41L378.9 41.7M327.7 42L378.9 41.7L379.3 79.7L366.1 79.7L340.5 79.3L340.9 75.2L327.7 75.2L327.7 54.6L327.7 42L326.9 7.9M420.5 363.8L393.3 363.5L376.1 363.3L367.3 369.2L367.3 342.4L367.3 331.9L396.5 331.8L420.9 332.4M118.9 156.2L147.7 156.2L166.5 156.2L166.9 181.4L167.3 194.1L118.9 193.8M375.7 293.8L366.9 293.9L334.1 294L334.1 281.4L336.1 281.4L336.5 271L336.5 251.9L376.5 251.9L378.1 262.4M236.9 55.1L236.9 48.9L282.5 48.5L282.5 54.8L282.9 92.9L280.5 92.9M212.9 421.9L212.9 409.2L253.7 409.4L257.7 409.4L258.5 442.3L254.5 446.8L254.5 453.4L212.9 453.5L212.9 421.9L188.5 422L166.5 422L150.9 421.5L150.9 383.1L171.7 383.7L212.9 384L212.9 409.2M236.9 131L224.1 130.9L185.3 130.6L185.3 93M328.9 117.7L363.3 117.2M362.9 130L363.3 168.2L350.5 168.3L329.3 168.3M330.5 342.4L367.3 342.4M367.3 369.2L351.3 379.7M324.1 389.1L337.3 388.8L351.3 379.7L350.9 420.7L340.5 420.9L340.5 425.1L336.5 425.1L336.5 429.3L332.5 429.3L332.5 433.6L324.5 434.8L318.9 432.5L311.7 436.1L311.3 398.2L311.3 389.3L324.1 389.1L324.1 357.3M67.7 519.8L88.5 519.9L88.5 523.8L100.9 524L100.9 528.7L100.1 535L99.7 568M350.5 168.3L350.9 180.7L350.9 208L336.1 208L304.5 208.2L304.5 204L304.1 181M324.5 434.8L324.5 446.3L328.5 450.4L332.5 450.5L332.9 454.6L336.9 454.8L336.9 465.2L312.1 465.4L306.1 471.7L301.7 469.7L301.7 446.7L306.9 445.7L311.7 436.1M237.7 535.5L237.7 523.2L225.3 523.1L225.7 514.5L213.3 515L213.3 495.9L254.5 496L254.5 491.8L260.5 491.8L261.7 502.5L257.7 502.2L260.9 510.8L258.5 512.6L256.9 523.8L252.1 526.9M300.1 527L293.7 526.2L294.1 515.3L290.1 513.2L285.3 505.2L285.3 492.5L289.7 492.5L292.9 494.6L310.5 494.5L315.7 502.4L311.7 504.9L312.5 511.3M414.9 422.5L384.9 422.1L385.3 418.2L385.7 415.6L389.7 417.5L394.1 415.5L400.9 408.5L405.7 408.8L414.1 403.7M198.1 553.3L202.9 553.5L201.7 546.1L203.7 539.5L199.3 532.4L200.9 523.4L200.9 517.1L213.3 517.2L213.3 515M118.9 421.5L119.3 422.2L150.9 422.4L150.9 421.5M166.5 422L162.9 424.7L160.9 431.6L158.5 430.3L153.7 435.9L150.9 434.3L150.5 444.3L146.5 452.9L150.9 461.5L149.3 461.5L150.5 474.1L144.1 479.2L138.1 474.3L131.7 476.8L126.1 475.7L122.5 481.2L113.7 481.9L110.9 487.8L94.5 493M327.7 54.6L282.5 54.8M282.5 48.5L282.1 7.6M110.5 370.4L150.9 370.5L150.9 383.1M130.9 270L167.3 269.8L167.3 282.3L176.5 282.4L176.1 320.3L155.3 320.1L134.9 319.9L133.7 313.3L135.3 307.3L135.7 293.1L134.5 287.2L138.1 283L136.5 278.9L129.3 273L130.9 270L129.3 259.2L131.3 254.5L132.5 244.5L128.9 239.2L130.9 235.2L137.7 232.5L150.1 218.2L162.9 213.6L167.3 209.9L167.3 231.8L167.3 269.8M152.9 27.5L153.3 82.9L146.9 86.3L141.3 91L131.3 94.4L128.5 92.8L118.9 93.9M166.9 181.4L203.3 181.5L211.7 181.5L211.7 200.3M211.7 232L167.3 231.8M167.3 209.9L167.3 194.1M327.7 75.2L327.7 92.1L324.1 92.1L324.1 111.2M254.5 453.4L254.5 491.8M213.3 495.9L212.9 476.8L212.9 453.5M150.5 474.1L158.1 474.2L160.9 478.3L165.7 475.2L169.7 478.4L169.3 519.4L144.5 519.6L142.5 517.4L142.5 497.8L132.1 498.6L132.1 489.9L128.1 489.9L126.1 485.5L126.1 475.7M393.3 363.5L390.9 378.1L385.7 415.6M385.3 418.2L378.1 418.5L377.7 420.6L350.9 420.7M171.7 383.7L171.7 358.4L184.1 358.4L184.5 339.4L212.5 339.9L218.5 339.9L218.9 357.8L212.5 359.3L212.9 384M169.7 478.4L178.5 478.7L184.1 481.7L186.1 479.8L191.3 481.3L195.7 476.8L212.9 476.8M200.9 523.4L175.7 523.7L169.3 523.5L169.3 519.4M336.5 271L304.5 271.2L304.5 231.3L304.5 208.2M336.1 208L336.5 251.9M186.1 479.8L186.1 434.6L188.5 434.6L188.5 422M224.1 130.9L224.1 156.3L205.3 156.3L204.1 161.8L206.5 164.2L202.9 166.7L203.3 181.5M166.5 156.2L166.5 141.5L179.3 141.5L178.9 130.8L185.3 130.6M253.7 409.4L253.7 401.1L280.1 400.8L280.1 402.9L304.5 402.2L311.3 398.2M301.7 446.7L290.9 441.7L286.1 443.4L278.9 439.4L274.1 442.5L268.5 439.4L258.5 442.3M253.7 401.1L247.7 401.1L247.7 371.6L246.5 358.8L260.9 358.6M279.7 358.2L280.1 400.8M304.5 231.3L262.1 231.7M262.1 208.8L262.1 204.5L304.5 204M142.5 517.4L142.5 523.9L125.7 523.9L125.7 529.2L100.9 528.7M175.7 523.7L175.7 536L169.7 536L167.7 546L160.5 545.4L160.5 549.7L157.3 551.6L147.7 564L147.7 570.8M127.3 561.7L127.3 548.1L124.9 548.1L125.7 529.2M289.7 492.5L289.7 482.3L293.7 480.3L302.1 480.1L306.1 471.7M336.9 465.2L345.3 465.1L347.3 468.1L352.9 468.1M118.5 319.9L134.9 319.9M155.3 320.1L155.3 332.6L150.9 332.5L150.9 370.5M378.1 452.9L377.7 420.6M304.5 271.2L304.5 273.3L296.1 273.6L262.5 273.7M247.3 200.4L247.3 181.6L270.5 181.4M296.1 273.6L296.1 281.9L294.1 283.9L294.5 307M261.3 316.2L294.5 315.4L294.1 352.5L294.5 357.7L279.7 358.2L260.9 358.6L261.3 316.2L252.9 316.4M211.7 282.7L176.5 282.4M246.5 358.8L218.9 358.7L218.9 357.8M212.5 339.9L212.5 332.4L216.9 326L215.7 320.8M260.5 491.8L285.3 492.5M118.5 241.5L122.9 244.5L132.5 244.5M350.9 180.7L378.1 180.7M376.1 208L350.9 208M392.1 129.9L392.9 180.6M376.1 218.5L376.5 251.9M230.5 55.1L230.5 42.5L232.9 42.7L234.9 35.2L234.9 23.7L230.5 23.6L230.5 7.8M334.1 294L330.1 294L330.1 306.7M146.9 86.3L146.9 130.8L147.7 130.8L147.7 156.2M366.9 293.9L367.3 331.9M184.5 339.4L176.1 339.4L176.1 320.3M185.3 14.9L185.3 83.7L192.1 79.6L201.7 76.6L206.5 71.3L210.9 59.6L217.3 55.3L230.5 55.1L236.9 55.1L236.9 93.1L280.5 92.9L280.5 105.7L286.9 105.5L286.9 111.9L295.3 111.7L294.9 118.1L270.5 118.6L270.1 131L236.9 131L236.9 93.1L185.3 93L185.3 83.7L181.3 86.2L170.9 78.9L162.9 76.4L156.1 79.4L153.3 82.9M247.3 181.6L247.3 162.5L230.5 162.5L230.5 156.3L224.1 156.3M396.5 304.4L396.5 331.8M378.5 7.8L378.9 41.7"/>
+        <a href="#city-la-porte"><title>La Porte</title><circle cx="208.6" cy="29.3" r="12.5"/><text x="208.6" y="33.9">1</text></a>
+        <a href="#city-indianapolis"><title>Indianapolis</title><circle cx="271.4" cy="296.7" r="12.5"/><text x="271.4" y="301.3">2</text></a>
+        <a href="#city-nashville"><title>Nashville</title><circle cx="261.2" cy="378.1" r="12.5"/><text x="261.2" y="382.7">3</text></a>
+        <a href="#city-south-bend"><title>South Bend</title><circle cx="261" cy="19.9" r="12.5"/><text x="261" y="24.5">4</text></a>
+        <a href="#city-fort-wayne"><title>Fort Wayne</title><circle cx="385" cy="106.5" r="12.5"/><text x="385" y="111.1">5</text></a>
+        <a href="#city-carmel"><title>Carmel</title><circle cx="269.2" cy="264.5" r="12.5"/><text x="269.2" y="269.1">6</text></a>
+        <a href="#city-fishers"><title>Fishers</title><circle cx="294.3" cy="271" r="12.5"/><text x="294.3" y="275.6">7</text></a>
+        <a href="#city-columbus"><title>Columbus</title><circle cx="297.8" cy="378.9" r="12.5"/><text x="297.8" y="383.5">8</text></a>
+      </svg>
+      <figcaption><b class="full">26.2</b> marathon <b>13.1</b> half<br><a href="/assets/indiana-marathon-map-2027.jpg">See the big marathons and halfs as a picture to save or share</a></figcaption>
+      </figure>
+      <div class="stops">
+      <div class="stop" id="city-south-bend"><h3><i>4</i>South Bend</h3><ul><li><a href="https://sunburst.beaconhealthsystem.org/">Sunburst Races</a><span><time>Jun 5</time><small>10K, 5K</small><b>13.1</b></span></li><li><a href="https://runsignup.com/Race/IN/SouthBend/StJoeValleyHappyTrailRun">St. Joe Valley Happy Trail Run</a><span><time>Nov 13</time><small>10K, 5K, 1 mile</small><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-fort-wayne"><h3><i>5</i>Fort Wayne</h3><ul><li><a href="https://fort4fitness.org/fall-festival">Fort4Fitness Fall Festival</a><span><time>Sep 25</time><small>10K, 4 miles</small><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-carmel"><h3><i>6</i>Carmel</h3><ul><li><a href="https://samcosta.com/">Sam Costa Half</a><span><time>Mar 20</time><small>quarter marathon</small><b>13.1</b></span></li><li><a href="https://runsignup.com/carmelmarathon">Carmel Marathon</a><span><time>Apr 17</time><small>10K, 5K</small><b class="full">26.2</b><b>13.1</b></span></li><li><a href="https://womensrunningfestival.com/">Indiana Women's Running Festival</a><span><time>Oct 16</time><small>10K, 5K</small><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-fishers"><h3><i>7</i>Fishers</h3><ul><li><a href="https://runsignup.com/Race/IN/Fishers/GeistHalfMarathon">Geist Half Marathon</a><span><time>Sep 11</time><small>10K, 5K, 1 mile</small><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-columbus"><h3><i>8</i>Columbus</h3><ul><li><a href="https://millracemarathon.com/">Mill Race Marathon</a><span><time>Sep 25</time><small>5K</small><b class="full">26.2</b><b>13.1</b></span></li></ul></div>
+      </div>
+    </div>
+ </section>
+ <!-- end race map -->
  <div class="guide">
   <section id="dates">
     <h2>2027 Indiana races by month</h2>
@@ -251,17 +321,18 @@
         <tr><td><a href="https://runsignup.com/Race/IN/LaPorte/TourdeLaPorte">Tour de La Porte</a> <span class="city">La Porte</span></td><td>August 28</td><td>Half, 5K</td></tr>
         <tr class="state"><th colspan="3" scope="rowgroup">September</th></tr>
         <tr><td><a href="https://runsignup.com/Race/IN/Indianapolis/GoldenHarvestHalfMarathon5k10kIndianapolis">Golden Harvest Half</a> <span class="city">Indianapolis</span></td><td>September 4</td><td>Half, 10K, 5K, 1 mile</td></tr>
+        <tr><td><a href="https://runsignup.com/Race/IN/Fishers/GeistHalfMarathon">Geist Half Marathon</a> <span class="city">Fishers</span></td><td>September 11</td><td>Half, 10K, 5K, 1 mile</td></tr>
         <tr><td><a href="https://millracemarathon.com/">Mill Race Marathon</a> <span class="city">Columbus</span></td><td>September 25</td><td>Marathon, half, 5K</td></tr>
         <tr><td><a href="https://fort4fitness.org/fall-festival">Fort4Fitness Fall Festival</a> <span class="city">Fort Wayne</span></td><td>September 25</td><td>Half, 10K, 4 miles</td></tr>
         <tr class="state"><th colspan="3" scope="rowgroup">October</th></tr>
-        <tr><td><a href="https://indyhalfmarathon.com/">Monumental Half at Fort Ben</a> <span class="city">Indianapolis</span></td><td>October 2</td><td>Half, 10K, 5K</td></tr>
+        <tr><td><a href="https://indyhalfmarathon.com/">Indy Half at Fort Ben</a> <span class="city">Indianapolis</span></td><td>October 2</td><td>Half, 10K, 5K</td></tr>
         <tr><td><a href="https://womensrunningfestival.com/">Indiana Women's Running Festival</a> <span class="city">Carmel</span></td><td>October 16</td><td>Half, 10K, 5K</td></tr>
         <tr class="state"><th colspan="3" scope="rowgroup">November</th></tr>
         <tr><td><a href="https://monumentalmarathon.com/">Indianapolis Monumental Marathon</a> <span class="city">Indianapolis</span></td><td>November 6</td><td>Marathon, half, 5K</td></tr>
         <tr><td><a href="https://runsignup.com/Race/IN/SouthBend/StJoeValleyHappyTrailRun">St. Joe Valley Happy Trail Run</a> <span class="city">South Bend</span></td><td>November 13</td><td>Half, 10K, 5K, 1 mile</td></tr>
         <tr><td><a href="https://browncountyhillyhalf.com/">Brown County Hilly Half</a> <span class="city">Nashville</span></td><td>November 20</td><td>Half, 10K, 5K</td></tr>
       </tbody></table></div>
-    <p class="small">Dates are from each race's own site or sign-up page, checked in December 2026. Dates can change, so check with the race before you book travel.</p>
+    <p class="small">Dates are from each race's own site or sign-up page, checked December 2026 and January 2027. Dates can change, so check with the race before you book travel.</p>
     <div class="save">
       <div>
         <h3>Found a race you like?</h3>
@@ -288,7 +359,7 @@
   <section id="areas">
     <h2>Find races near you</h2>
     <h3>Indianapolis and central Indiana</h3>
-    <p>Winter Night Trail Run (sold out) (Jan. 9), Winter Trail Frosty (Feb. 20), Time to Paddy (March 14), Sam Costa Half (March 20), DoNot Stop Half (April 4), Carmel Marathon (April 17), 500 Festival Mini-Marathon (May 8), Hometown Half (May 22), Heatwave Half (July 18), Golden Harvest Half (Sept. 4), Monumental Half at Fort Ben (Oct. 2), Indiana Women's Running Festival (Oct. 16), Indianapolis Monumental Marathon (Nov. 6).</p>
+    <p>Winter Night Trail Run (sold out) (Jan. 9), Winter Trail Frosty (Feb. 20), Time to Paddy (March 14), Sam Costa Half (March 20), DoNot Stop Half (April 4), Carmel Marathon (April 17), 500 Festival Mini-Marathon (May 8), Hometown Half (May 22), Heatwave Half (July 18), Golden Harvest Half (Sept. 4), Geist Half Marathon (Sept. 11), Indy Half at Fort Ben (Oct. 2), Indiana Women's Running Festival (Oct. 16), Indianapolis Monumental Marathon (Nov. 6).</p>
     <h3>South Bend, Fort Wayne and northern Indiana</h3>
     <p>Sunburst Races (June 5), Tour de La Porte (Aug. 28), Fort4Fitness Fall Festival (Sept. 25), St. Joe Valley Happy Trail Run (Nov. 13).</p>
     <h3>Columbus, Brown County and southern Indiana</h3>
