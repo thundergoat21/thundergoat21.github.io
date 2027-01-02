@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 Minnesota Race Calendar: 5K to Marathon | RaceTracker</title>
+<meta name="description" content="2027 Minnesota race calendar: dates, distances and sign-up links for 18 races, from 5Ks to marathons, in Minneapolis, Duluth, Rochester, Stillwater, Mankato and more.">
+<link rel="canonical" href="https://racetracker.run/minnesota-race-calendar/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RaceTracker">
+<meta property="og:url" content="https://racetracker.run/minnesota-race-calendar/">
+<meta property="og:title" content="2027 Minnesota Race Calendar: 5K to Marathon">
+<meta property="og:description" content="2027 Minnesota race calendar: dates, distances and sign-up links for 18 races, from 5Ks to marathons, in Minneapolis, Duluth, Rochester, Stillwater, Mankato and more.">
+<meta property="og:image" content="https://racetracker.run/assets/link-preview-minnesota.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="2027 Minnesota race calendar, with RaceTracker on two phones showing upcoming races and a year calendar.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "2027 Minnesota Race Calendar: 5K to Marathon",
+  "description": "2027 Minnesota race calendar: dates, distances and sign-up links for 18 races, from 5Ks to marathons, in Minneapolis, Duluth, Rochester, Stillwater, Mankato and more.",
+  "image": "https://racetracker.run/assets/link-preview-minnesota.jpg",
+  "datePublished": "2027-01-01",
+  "dateModified": "2027-01-01",
+  "author": { "@type": "Organization", "name": "RaceTracker", "url": "https://racetracker.run/" },
+  "mainEntityOfPage": "https://racetracker.run/minnesota-race-calendar/"
+}
+</script>
+<style>
+  /* Two looks for the same page: dark with a green accent (default) and light in the brand blue.
+     ?theme=light picks the second; the screenshots switch with it (see the script at the end; same look as the home page). */
+  :root {
+    --bg: #06120C; --bg2: #0B1F15; --surface: rgba(24, 52, 38, 0.72); --line: rgba(255,255,255,0.09);
+    --text: #E8F1EB; --muted: #A9C2B2; --faint: #6F8C7A;
+    --accent: #35CD67; --accent-ink: #04200D; --accent-soft: rgba(53,205,103,0.14);
+    --gold: #FFC93C; --gold-ink: #2A1E00;
+    --hero-a: #0A2C1B; --hero-b: #1C6B3F; --glow: rgba(53,205,103,0.35);
+    --phone: #0D1A13; --shadow: 0 30px 70px rgba(0,0,0,0.55);
+  }
+  [data-theme="light"] {
+    --bg: #F3F7FD; --bg2: #E8F0FB; --surface: rgba(255,255,255,0.85); --line: rgba(11,47,108,0.10);
+    --text: #0B1D3A; --muted: #42597C; --faint: #7A8DAB;
+    --accent: #1F5FBF; --accent-ink: #FFFFFF; --accent-soft: rgba(31,95,191,0.10);
+    --gold: #FFC93C; --gold-ink: #2A1E00;
+    --hero-a: #0B2F6C; --hero-b: #2A7DE7; --glow: rgba(255,201,60,0.35);
+    --phone: #F7F9FC; --shadow: 0 30px 70px rgba(11,47,108,0.28);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: "Segoe UI", Roboto, system-ui, sans-serif; line-height: 1.55; }
+  a { color: inherit; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+
+  /* Nav */
+  nav { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(14px); background: color-mix(in srgb, var(--bg) 78%, transparent); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; align-items: center; gap: 28px; height: 68px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 19px; text-decoration: none; }
+  .brand img { width: 34px; height: 34px; border-radius: 9px; }
+  .brand .tagline { font-weight: 500; color: var(--muted); white-space: nowrap; }
+  nav .links { display: flex; gap: 22px; margin-left: auto; font-size: 15px; color: var(--muted); }
+  nav .links a { text-decoration: none; }
+  nav .links a:hover { color: var(--text); }
+  /* Light/dark switch: shows the sun in dark mode (to go light) and the moon in light mode. */
+  .theme-toggle { display: grid; place-items: center; width: 40px; height: 40px; flex: none; border-radius: 50%; cursor: pointer;
+    background: var(--surface); border: 1px solid var(--line); color: var(--text); transition: transform .15s; }
+  .theme-toggle:hover { transform: rotate(-15deg); }
+  .theme-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .theme-toggle svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .theme-toggle .moon { display: none; }
+  [data-theme="light"] .theme-toggle .sun { display: none; }
+  [data-theme="light"] .theme-toggle .moon { display: block; }
+
+  /* Google's official badge (en_badge_web_generic.png); its transparent edge is the clear space the guidelines ask for. */
+  .badge { display: inline-block; line-height: 0; transition: transform .15s; }
+  .badge:hover { transform: translateY(-2px); }
+  .badge img { height: 78px; width: auto; margin: -12px; }
+  .badge.small img { height: 54px; margin: -8px; }
+
+  /* Hero */
+  .hero { position: relative; overflow: hidden; background: linear-gradient(135deg, var(--hero-a), var(--hero-b)); color: #fff; }
+  .hero::before { content: ""; position: absolute; inset: 0; background:
+      radial-gradient(circle at 80% 20%, var(--glow), transparent 45%),
+      radial-gradient(circle at 10% 90%, rgba(255,255,255,0.08), transparent 40%); }
+  .eyebrow { display: inline-flex; gap: 8px; align-items: center; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.2); border-radius: 99px; padding: 6px 14px; font-size: 14px; font-weight: 600; }
+  .eyebrow .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
+  .hero h1 { font-size: 64px; line-height: 1.02; margin: 22px 0 18px; letter-spacing: -0.02em; }
+  .hero h1 em { font-style: normal; color: var(--gold); }
+  .hero p.lead { font-size: 20px; color: rgba(255,255,255,0.86); margin: 0 0 30px; max-width: 540px; }
+  /* Phone frame */
+  .phone { background: var(--phone); border-radius: 34px; padding: 9px; box-shadow: var(--shadow), 0 0 0 1px rgba(255,255,255,0.08); }
+  .phone img { display: block; width: 100%; border-radius: 26px; aspect-ratio: 540 / 1127; object-fit: cover; object-position: top; background: #111; }
+  .phone.missing img { visibility: hidden; }
+  .phone.missing { position: relative; }
+  .phone.missing::after { content: attr(data-name); position: absolute; inset: 9px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px;
+    border: 2px dashed var(--faint); border-radius: 26px; color: var(--faint); font-size: 14px; }
+
+  /* Sections */
+  section { padding: 96px 0; }
+  section.alt { background: var(--bg2); }
+  .kicker { color: var(--accent); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 13px; }
+  h2 { font-size: 42px; line-height: 1.1; margin: 10px 0 16px; letter-spacing: -0.015em; }
+  h3 { font-size: 20px; margin: 0 0 6px; }
+  .sub { font-size: 18px; color: var(--muted); max-width: 640px; margin: 0; }
+  .center { text-align: center; }
+  .center .sub { margin: 0 auto; }
+
+  .feature { display: grid; grid-template-columns: 1fr 1.1fr; gap: 70px; align-items: center; }
+  .feature.flip > .text { order: 2; }
+  .feature ul.ticks { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 14px; }
+  .feature ul.ticks li { display: grid; grid-template-columns: 26px 1fr; gap: 10px; color: var(--muted); }
+  .feature ul.ticks li b { color: var(--text); font-weight: 600; }
+  .tick { width: 22px; height: 22px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; font-size: 13px; font-weight: 800; margin-top: 2px; }
+  .shots { display: flex; gap: 22px; justify-content: center; align-items: flex-start; }
+  .shots .phone { width: 250px; }
+  .shots .phone:nth-child(2) { margin-top: 60px; }
+  .caption { text-align: center; font-size: 14px; color: var(--faint); margin-top: 10px; }
+  /* Final CTA and footer */
+  .final { text-align: center; background: linear-gradient(135deg, var(--hero-a), var(--hero-b)); color: #fff; border-radius: 32px; padding: 70px 30px; position: relative; overflow: hidden; }
+  .final h2 { font-size: 48px; }
+  .final p { color: rgba(255,255,255,0.86); font-size: 19px; margin: 0 0 30px; }
+  .final img.icon { width: 84px; height: 84px; border-radius: 22px; box-shadow: 0 12px 30px rgba(0,0,0,0.35); margin-bottom: 18px; }
+  footer { padding: 50px 0 60px; color: var(--faint); font-size: 14px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; }
+  footer a { color: var(--muted); }
+
+
+  /* Guide */
+  .hero .wrap { position: relative; padding-top: 64px; padding-bottom: 64px; }
+  .hero h1 { font-size: 60px; line-height: 1.04; margin: 20px 0 16px; letter-spacing: -0.02em; max-width: 820px; }
+  .hero h1 em { font-style: normal; color: var(--gold); }
+  .hero p.lead { font-size: 20px; color: rgba(255,255,255,0.88); margin: 0; max-width: 680px; }
+  .hero .date { font-size: 14px; color: rgba(255,255,255,0.75); margin: 20px 0 0; }
+  .guide { max-width: 820px; margin: 0 auto; }
+  .guide section { padding: 56px 0 0; scroll-margin-top: 60px; }
+  .guide p, .guide li { font-size: 17.5px; color: var(--muted); }
+  .guide b { color: var(--text); font-weight: 600; }
+  .guide h2 { font-size: 34px; }
+  .guide h3 { margin: 30px 0 8px; }
+  .guide li { margin-bottom: 10px; }
+  .guide section > h3:first-child { font-size: 24px; margin-top: 0; }
+  .guide h2 + h3 { font-size: 24px; margin-top: 18px; }
+  .guide a:not(.badge), .more a { color: var(--accent); }
+  .toc { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+  .toc a { font-size: 14px; text-decoration: none; background: rgba(0,0,0,0.18); border: 1px solid rgba(255,255,255,0.2); border-radius: 99px; padding: 7px 14px; }
+  .table { overflow-x: auto; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); margin: 22px 0 12px; }
+  table { border-collapse: collapse; width: 100%; font-size: 16px; }
+  th, td { text-align: left; padding: 12px 18px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tr:last-child td { border-bottom: 0; }
+  th { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
+  td { color: var(--muted); } td:first-child { color: var(--text); font-weight: 600; }
+  .city { color: var(--faint); font-weight: 400; margin-left: 8px; }
+  .state th { background: var(--accent-soft); color: var(--text); text-transform: none; letter-spacing: 0; font-size: 16px; }
+  .note { display: block; color: var(--muted); font-size: 14px; font-weight: 400; }
+  .guide .small { font-size: 14.5px; }
+  /* The app prompt after the race dates. The picture is the next-race card cut out of the "upcoming" screenshot. */
+  .save { display: grid; grid-template-columns: 1fr 300px; gap: 28px; align-items: center; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 18px; padding: 26px 28px; margin: 34px 0 0; }
+  .guide .save h3 { font-size: 22px; margin: 0 0 6px; }
+  .guide .save p { margin: 0 0 20px; }
+  .save .shot { display: block; width: 100%; aspect-ratio: 540 / 212; object-fit: cover; object-position: 0 20.3%; clip-path: inset(3% 3.7% 3% 3.7% round 12px); transform: scale(1.07); }
+  .app { padding: 90px 0 96px; }
+  @media (max-width: 880px) {
+    nav .links { display: none; }
+    .theme-toggle { margin-left: auto; }
+    .brand { font-size: 15px; line-height: 1.2; gap: 8px; }
+    .brand img { width: 30px; height: 30px; }
+    nav .wrap { gap: 10px; padding: 0 16px; }
+    .badge.small img { height: 46px; margin: -7px; }
+    .hero h1 { font-size: 42px; }
+    .guide h2, h2 { font-size: 29px; }
+    .feature { grid-template-columns: 1fr; gap: 44px; }
+    .feature > * { min-width: 0; }
+    .shots { gap: 14px; }
+    .shots .phone { width: 47%; max-width: 250px; border-radius: 24px; padding: 6px; }
+    .shots .phone img { border-radius: 19px; }
+    .shots .phone:nth-child(2) { margin-top: 36px; }
+    .final h2 { font-size: 34px; }
+    .save { grid-template-columns: 1fr; gap: 20px; padding: 22px 20px; } .save .shot { order: -1; }
+    .city { display: block; margin: 0; }
+    table { font-size: 14.5px; } th, td { padding: 10px 8px; overflow-wrap: anywhere; } #marathons td + td { overflow-wrap: normal; } th { font-size: 12px; letter-spacing: 0; }
+    th, td { width: 28%; } th:first-child, td:first-child { width: 44%; }
+  }
+  /* Short header on phones, so the dates start higher up. */
+  @media (max-width: 620px) {
+    .hero .wrap { padding-top: 20px; padding-bottom: 18px; }
+    .hero .eyebrow { display: none; }
+    .hero h1 { font-size: 28px; margin: 0 0 6px; }
+    .hero p.lead { font-size: 15.5px; line-height: 1.4; }
+    .toc { gap: 6px; margin-top: 12px; }
+    .toc a { font-size: 13px; padding: 8px 10px; white-space: nowrap; }
+    .guide section:first-child { padding-top: 24px; }
+    .hero .date { font-size: 12.5px; margin-top: 10px; }
+  }
+  /* Race map */
+  .racemap { padding: 56px 0 0; scroll-margin-top: 60px; }
+  .racemap h2 { font-size: 34px; }
+  .mapgrid { display: grid; grid-template-columns: 1fr 460px 1fr; gap: 26px; align-items: start; margin-top: 28px; }
+  .mapgrid figure { margin: 0; position: sticky; top: 88px; text-align: center; }
+  .mapgrid svg { display: block; width: 100%; height: auto; }
+  .mapgrid .land { fill: #2E9A5B; stroke: #BFEBD0; stroke-width: 2.5; stroke-linejoin: round; }
+  .mapgrid .county { fill: none; stroke: #06180F; stroke-opacity: .22; stroke-width: .8; }
+  [data-theme="light"] .mapgrid .land { fill: #5B9BEA; stroke: #1F5FBF; }
+  .mapgrid circle { fill: var(--gold); stroke: #06120C; stroke-width: 1.6; }
+  .mapgrid svg a:hover circle, .mapgrid svg a:focus-visible circle { fill: #fff; }
+  .mapgrid svg text { font: 800 13px "Segoe UI", Roboto, system-ui, sans-serif; fill: #2A1E00; text-anchor: middle; }
+  .mapgrid figcaption { font-size: 14.5px; line-height: 1.9; color: var(--muted); margin-top: 14px; }
+  .mapgrid figcaption a { color: var(--accent); }
+  .mapgrid b { font-size: 12.5px; font-weight: 800; line-height: 1.5; border-radius: 6px; padding: 0 5px; background: #BFEBD0; color: #04200D; }
+  .mapgrid b.full { background: var(--gold); color: var(--gold-ink); }
+  .stops { display: grid; gap: 12px; }
+  .stop { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; scroll-margin-top: 84px; }
+  .stop:target { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+  .stop h3 { display: flex; align-items: center; gap: 9px; font-size: 17px; margin: 0; color: var(--accent); }
+  .stop h3 i { font: 800 13px/24px "Segoe UI", Roboto, system-ui, sans-serif; width: 24px; text-align: center; border-radius: 50%; background: var(--gold); color: var(--gold-ink); }
+  .stop ul { list-style: none; margin: 0; padding: 0; }
+  .stop li { margin-top: 8px; line-height: 1.35; }
+  .stop li a { font-weight: 600; font-size: 15.5px; text-decoration: none; }
+  .stop li a:hover { text-decoration: underline; }
+  .stop li span { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; font-size: 14px; color: var(--muted); }
+  .stop time { color: var(--text); white-space: nowrap; }
+  .stop small { font-size: 13px; }
+  /* A wide state: the map across the top, the cities in three columns below. */
+  .mapgrid.wide { grid-template-columns: 1fr 1fr 1fr; }
+  .mapgrid.wide figure { grid-column: 1 / -1; position: static; width: 100%; max-width: 680px; margin: 0 auto; }
+  @media (max-width: 1100px) {
+    .mapgrid:not(.wide) { grid-template-columns: 1fr 1fr; }
+    .mapgrid:not(.wide) figure { grid-column: 1 / -1; order: -1; position: static; width: 100%; max-width: 480px; margin: 0 auto; }
+  }
+  @media (max-width: 820px) { .mapgrid.wide { grid-template-columns: 1fr; gap: 12px; } }
+  @media (max-width: 620px) { .racemap h2 { font-size: 29px; } .mapgrid:not(.wide) { grid-template-columns: 1fr; gap: 12px; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/icon.png" alt=""><span>RaceTracker: <span class="tagline">Race Calendar</span></span></a>
+    <div class="links">
+      <a href="/race-calendars/">Race calendars</a><a href="/#plan">Plan</a><a href="/#results">Results</a><a href="/#history">Race history</a><a href="/#pro">Pro</a><a href="/#faq">FAQ</a>
+    </div>
+    <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+    </button>
+    <a class="badge small" href="https://play.google.com/store/apps/details?id=com.thundergoat.racetracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_content%3Dminnesota-nav"><img src="/assets/google-play-badge.png" alt="Get it on Google Play"></a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow"><span class="dot"></span>5K to marathon</span>
+    <h1><em>2027 Minnesota race calendar</em></h1>
+    <p class="lead">Dates, distances and sign-up links for 18 races across Minnesota, month by month.</p>
+    <div class="toc"><a href="#map">Race map</a><a href="#dates">Races by month</a><a href="#marathons">Marathons</a><a href="#areas">Races near you</a></div>
+    <p class="date">Updated January 1, 2027</p>
+  </div>
+</header>
+
+<main class="wrap">
+ <!-- race map: made by webmap.js from the month table below -->
+ <section id="map" class="racemap">
+    <h2>2027 Minnesota race map</h2>
+    <p class="sub">All 18 races on this page, city by city. Tap a number to see that city's races.</p>
+    <div class="mapgrid">
+      <div class="stops">
+      <div class="stop" id="city-bemidji"><h3><i>1</i>Bemidji</h3><ul><li><a href="https://www.bemidjiblueoxmarathon.com/marathon.html">Blue Ox Marathon</a><span><time>Oct 9</time><small>26K, 10K, 5K</small><b class="full">26.2</b><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-nisswa"><h3><i>2</i>Nisswa</h3><ul><li><a href="https://runforthelakes.itsyourrace.com/">Run for the Lakes Marathon</a><span><time>Apr 30–May 1</time><small>10K, 5K</small><b class="full">26.2</b><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-st.-cloud"><h3><i>3</i>St. Cloud</h3><ul><li><a href="https://runsignup.com/Race/MN/StCloud/EarthDayRun">Earth Day Run</a><span><time>Apr 16–17</time><small>half relay, 5K</small><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-minneapolis"><h3><i>4</i>Minneapolis</h3><ul><li><a href="https://www.tcmevents.org/">Get in Gear</a><span><time>Apr 24</time><small>10K, 5K</small><b>13.1</b></span></li><li><a href="https://raceroster.com/events/2027/167208/city-of-lakes-half-marathon">City of Lakes Half Marathon</a><span><time>Sep 12</time><b>13.1</b></span></li><li><a href="https://www.tcmevents.org/">Twin Cities Marathon</a><span><time>Oct 15–17</time><small>10 miles, 10K, 5K</small><b class="full">26.2</b><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-waconia"><h3><i>5</i>Waconia</h3><ul><li><a href="https://raceroster.com/events/2027/141867/lolas-lake-waconia">Lola's Lake Waconia</a><span><time>May 1</time><small>10 miles, 5K</small><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-mankato"><h3><i>6</i>Mankato</h3><ul><li><a href="https://raceroster.com/events/2027/141912/mankato-marathon">Mankato Marathon</a><span><time>Oct 15–16</time><small>relay, 10K, 5K</small><b class="full">26.2</b><b>13.1</b></span></li></ul></div>
+      </div>
+      <figure>
+      <svg viewBox="0 0 480 530" role="group" aria-label="Map of Minnesota with 11 numbered race cities">
+        <path class="land" d="M11.5 81.3L13 75.3L15 73.5L15.6 68.8L12.4 62.8L10.7 53.5L9.4 51.7L7 44.4L7.6 41.4L25.6 41.5L57.1 41.5L122.5 41.5L132.4 41.5L132.4 7.9L138.2 10.6L144.3 9.1L150.5 13.1L152.3 15.7L155.3 30.9L156.8 32.8L160.7 51.6L159.4 56.8L160.2 60.8L163.3 64L169.5 67.4L176 67.6L178.8 66.6L185.9 67.7L188.3 72.1L201.5 72.6L211.8 74.2L213.6 79.1L212.9 82.8L214.2 83.7L223.3 83.5L224.4 82.4L229.1 82.5L234.1 81L233.8 77.4L241 74L249.4 72.7L251.3 74.3L256.7 73.9L264.9 73.7L266.2 75.7L278.3 81.6L283.9 81.3L284.1 85L280 85.5L279.2 88.3L282.6 90.6L291.5 89.7L294.7 93.7L293.4 96.3L294.7 99.9L299.9 109.5L305.3 107.4L303.6 101.1L306.4 97.8L309.6 98.6L318.7 97.4L322.1 100.7L321.7 105.6L325.4 108.6L328.4 108L330.3 110.7L334.2 111L339.2 111.3L340.3 116.4L339.4 118.7L343.7 120.3L348.7 119.3L348 124.9L352.8 122.8L355.8 124.5L359.9 122.7L367.2 121.4L377.2 112.9L380.4 112.2L383.6 109.5L389 107.3L392.1 108.3L392.1 113.3L395.7 114.6L394.4 116.5L396.6 120.1L400 120.3L407.6 118.2L408.9 120.3L414.3 119.2L419.9 120.6L424 119.6L434.4 119L440.6 121.1L442.6 126L449.9 130L453.1 127.4L457.5 126.7L460.3 128.2L465.2 127.8L467.6 129.1L473 127.5L467.2 131.7L465 130.2L464.2 132.7L460.5 133.8L454.9 138.2L446.9 140.7L443.9 143.5L432.6 146.8L422.3 150.8L419 151.3L410 154.7L409.1 155.7L398.1 161.5L390.1 167.4L380.8 175.4L374.6 181.1L370.9 186.3L359 199.7L353.4 205.1L347.8 208.1L342.2 214.7L339.8 215.6L334.4 221.2L331.6 222.5L318.5 232.6L316.5 234.4L318.2 238.2L321.3 241.6L316.7 237.9L313.7 238.7L313.1 240.9L309.6 241.9L311.6 243.4L309.2 246.6L304.4 245.4L304.4 266.8L304.4 289.6L304.4 296.7L302.3 297.5L301 301.9L295.8 301.4L293.6 305.6L290.6 304.6L288.9 307.5L283.5 309.2L279.2 312.7L274.9 323.8L271.4 326.8L270.1 327.5L268.8 334.3L268.8 340L273.3 341.6L275.5 340.9L278.5 343.3L278.3 345.6L283.3 352L283.1 355.8L279.8 359.3L280 361.5L277.2 364.8L276.4 365.1L276.6 372.2L275.9 374.3L277.2 381.2L273.8 385.5L276.2 388.1L275.7 392.9L277 396L275.5 399.2L275.9 402.6L276.2 404.8L273.6 410.8L273.8 412.7L278.1 415.5L284.8 422L284.6 423.8L287.6 425L289.5 428.3L296 428.5L301.8 429.5L303.1 430.6L303.8 433.9L307.5 438.2L309.2 439.6L316.9 442.3L323.6 445.7L326.7 448.7L326.7 452.7L328.4 453.8L328.6 457.6L330.5 460.9L333.1 463.5L339 466.6L339.6 468.7L346.5 475.1L348.7 475.6L355.8 477.7L356.7 479.2L359 481.8L365.1 491.2L367.5 497.6L366.8 501.7L365.7 506.1L366.2 511.4L368.3 514.2L367.5 517.5L369.2 521.4L345.4 521.4L338.3 521.4L317.4 521.4L295.1 521.4L288.9 521.4L260.4 521.5L258.9 521.5L232.1 521.5L223.1 521.5L203.6 521.5L187 521.4L175.1 521.4L150.5 521.4L146.9 521.4L118.4 521.4L114.3 521.4L89.9 521.4L78.4 521.4L54.3 521.4L54.3 490.9L54.3 460.6L54.3 430.4L54.5 422.7L54.5 407.5L54.3 392.5L54.3 367.1L53.2 362.1L50.2 357.8L44.3 354.9L40.5 354.6L37.4 350.5L35.5 345L31.4 339.4L29.9 337.7L31 334.2L36.4 329.6L41.1 326.7L43.7 321.9L46.7 318.5L47.6 308.9L46.9 301.4L48 298.2L45.6 284.1L45.4 274.4L42.6 272.4L38.3 265L37.2 261.4L36.4 252.4L34.4 248.3L34 248L33.5 245.2L34.6 240.1L33.3 231.7L34.4 230.5L35.7 221.7L34.4 222.5L32 218.7L32.3 205.9L31.6 202.9L31.4 195.2L30.7 190.4L31.4 186.7L29.7 179.9L30.3 172.4L30.1 162.7L29 162.5L27.9 157.4L26.4 154.7L25.1 148.9L23.4 147.6L21 140.1L20.4 135.7L18 133.2L16.9 124.1L15.2 122.4L12.6 113.6L12.8 111.8L12.8 108.3L14.3 104.3L12.6 97.3L13.3 93.4L13 85.4L11.7 81.3L11.5 81.3Z"/><path class="county" d="M12.6 113.6L51.5 113.5L51.5 126.9L52.5 126.9L52.5 131.9L52.5 142L60.3 142.1L60.3 149.6L91.4 149.6L91.4 142L98.9 141.9L98.9 134.4L106.7 134.5L106.9 157.2L108.4 157.2L108.4 172.4L77.6 172.4L30.3 172.4M52.5 131.9L98.9 131.8L98.9 134.4M156.1 400L126.8 400.1L126.8 377.3L126.4 369.7L126.4 354.6L133.7 354.6L155.9 354.5L155.9 362.1L178.8 362.1L178.8 365.9L186.1 365.8L186.4 392.3L171.7 392.3L171.7 399.9L156.1 400L155.9 362.1M236 289.9L236 304.9L230.8 304.8L231 326.4L253.5 326.8L253.5 341.8L260.6 341.9L260.8 354.6L256.3 354.4L231.3 354.3L231.3 341.8L231 326.4M54.3 490.9L77.6 491L78.4 491L78.4 521.4M77.6 491L77.8 460.6L106.1 460.8L113.8 460.7L135.2 460.8L135.6 468.4L150.1 468.4L150.1 491.1L114.5 491.1L113.8 491.1L113.8 460.7M223.1 521.5L223.1 491.1L237.5 491.1L258.9 491.1L258.9 521.5M113.8 491.1L78.4 491M54.3 460.6L76.7 460.6L77.8 460.6M304.4 266.8L258.7 266.7L258.7 252.7L258 244.1L258.2 236.4L304 236.5L304.4 245.4M258.7 266.7L258.7 289.5L244.9 289.3L236 289.9L236 281.8L214 282.1L213.1 281.4L213.1 252.3L215.1 251.8L215.3 233.2L215.3 213.4L258.7 213.7L258.2 236.4M230.4 460.7L215.7 460.7L215.7 456.9L201 456.9L200.4 455.3L204.3 451L205.8 447.8L204.1 445.9L206 437.9L208.8 432.6L207.3 430.4L230.4 430.4L245.1 430.4L245.1 436.7L259.5 436.7L259.5 460.6L259.1 460.6L237.5 460.7L230.4 460.7L230.4 430.4M150.1 468.4L179.7 468.4L179.7 491.1L150.5 491.1L150.1 491.1M95.5 293.9L132.8 294L132.8 309.1L133.3 323.1L133.3 324.3L96.1 324.2L96.1 309L95.5 309L95.5 293.9L65.5 293.8L65.7 278.6L64.6 278.6L64.6 248.2L71.1 248.2L71.1 240.6L115.6 240.8L131.8 240.7L132.4 248.3L132.4 271.1L132.8 278.6L132.8 294M51.5 113.5L82.5 113.7L106.1 113.7L106.1 126.9L106.7 126.9L106.7 134.5M108.4 172.4L108.4 202.8L77.6 202.7L77.6 172.4M122.5 41.5L122.3 47.1L123.6 49.8L127.4 51.8L133.3 50.6L136.1 48.4L136.3 66.5L121 66.5L121.2 81.6L105.4 81.7L58.2 81.2L58.2 66.1L57.3 66.1L57.1 41.5M179.7 491.1L187 491.1L187 521.4M150.5 521.4L150.5 491.1M121.2 81.6L128.9 81.6L128.9 96.8L176 96.6L176.7 142.2L176.9 177.2L176.9 180.1L161.5 180.2L130.7 179.9L130 157.2L130 139.8L126.8 138.9L125.1 133.6L127.9 127L106.7 126.9M106.1 113.7L106.1 96.8L105.4 96.8L105.4 81.7M334.2 111L334.9 168.2L334.4 221.2M258.7 213.7L258 206.5L257.8 181.6L258.2 153.2L256.9 153.1L257.2 138.2L256.5 122.8L256.1 122.8L256.7 73.9M259.5 460.6L281.3 460.8L281.3 491L280.7 491L259.1 491.1L259.3 488.5L259.1 460.6M259.1 491.1L258.9 491.1M237.5 491.1L237.5 460.7M114.5 491.1L114.3 521.4M206 437.9L164.3 438L163.9 415.3L171.9 415.2L171.9 422.9L186.6 422.8L186.6 415.1L201.3 415.2M215.7 422L210.3 423.6L207.7 426.5L207.3 430.4M281.3 460.8L288.9 460.8L302.9 460.9L302.9 468.4L317.4 468.5L317.4 491.2L295.1 491.1L295.1 492.3L280.7 492.4L280.7 491M76.7 460.6L76.7 430.4L75.9 430.4L75.9 422.8L105.4 422.9L105.9 430.5L106.1 460.8M171.7 399.9L171.9 415.2M164.3 438L154.9 438L152.9 435.5L149.7 434.3L142.3 430.1L140.8 430.4L130.5 423.3L127 419.6L124.2 420.1L122.5 417.3L120.1 416.9L115.1 413L112.5 412.1L112.5 400.1L126.8 400.1M132.4 271.1L157.9 271.1L158.5 272.6L162.6 272.8L163.1 323L133.3 323.1M380.8 175.4L381.1 138.5L380.6 137.2L380.4 112.2M54.5 422.7L75.9 422.8M105.9 430.5L120.1 430.5L120.1 416.9M149.7 434.3L149.7 453.1L135.2 453.2L135.2 460.8M154.9 438L160 440.5L161.8 443.4L170.4 445.9L174.1 448.8L177.1 454L179.5 454.7L179.7 468.4M58.2 81.2L11.5 81.3M54.3 367.1L64.4 369L65.1 371.1L68.1 371.3L71.1 373.7L75.4 375.1L79.3 377.3L82.8 382.1L92 391.7L93.3 395L97.4 396.2L97.4 400L90.7 400L90.5 407.6L54.5 407.5M223.1 491.1L215.7 491.1L215.7 460.7M338.3 521.4L338.3 491.2L365.1 491.2M273.8 412.7L270.8 412.6L269 410.3L266.2 409.6L261.7 410.5L260.8 400.1L263 399.8L262.8 379.7L260.6 379.7L260.8 364.6L277.2 364.8M253.5 326.8L271.4 326.8M260.8 364.6L260.8 354.6M187 491.1L215.7 491.1M179.5 454.7L184.4 456.9L189 460.3L195 462L199.1 464.3L201.7 463L200.4 458.5L201 456.9M231.3 341.8L216.4 341.7M215.9 318.8L216.4 341.7L192.8 341.7L189.6 336.5L189.8 332.2L185.5 322.9L180.5 318.8L215.9 318.8L215.7 304.8L213.1 304.8L213.1 289.6L213.1 282.1L214 282.1M295.1 492.3L295.1 521.4M66.4 324.3L96.1 324.2L96.1 339.4L96.8 339.4L96.8 354.6L74.6 354.6L67 354.6L67 339.4L66.4 339.4L66.4 324.3L66.4 309L65.5 309L65.5 301.4L65.5 293.8M161.5 180.2L162.2 218L162.2 233.1L154.4 233.1L132 233L132 217.9L131.5 217.9L131.5 202.7L131.5 187.6L130.7 187.6L130.7 179.9M31.4 339.4L66.4 339.4M74.6 354.6L74.3 369.6L75.4 375.1M131.8 240.7L132 233M154.4 233.1L155.1 268.9L157.9 271.1M79.3 377.3L126.8 377.3M112.5 412.1L110 410.6L111.7 409.1L104.8 403.6L101.3 398.9L98.9 398.9L97.4 396.2M330.5 460.9L317.4 460.9L317.4 468.5M288.9 460.8L288.9 445.6L296.2 445.6L296.2 438.1L307.5 438.2M257.2 138.2L215.3 137.5L215.3 142.2L176.7 142.2M176 96.6L176 67.6M77.6 202.7L69.8 202.8L31.6 202.9M108.4 202.8L131.5 202.7M71.1 240.6L71.1 218L69.8 218L69.8 202.8M259.5 436.7L259.5 432.8L264.7 433.6L266.9 432.7L266.9 430.4L274.4 430.4L274.4 422.9L278.1 422.9L278.1 415.5M260.8 400.1L258.9 397.6L254.1 397.6L251.1 400.3L249.8 398.5L249.4 387.4L248.3 387.5L248.3 379.7L260.6 379.7M317.4 491.2L338.3 491.2M186.1 365.8L186.4 363.8L190.5 362.8L192 364.2L196.9 358.5L198.9 353.7L204.3 357.6L206.7 357L209.7 360.9L212 361.3L216.4 364.8L227.2 365.1L230.6 369L227.6 371.5L223.5 372.2L223.5 376.1L219.8 378.6L217.7 383.3L216.1 383.4L215.7 392.5M201 392.4L215.7 392.5L215.7 400.1L230.4 400L230.6 407.6L225.9 409.5L223.9 413.4L224.8 416L221.8 417.2L220 419.4L215.7 422L215.7 419L208.6 419L208.6 415.2L201.3 415.2L201 392.4L186.4 392.3M34.4 248.3L64.6 248.2M65.5 301.4L46.9 301.4M96.8 354.6L126.4 354.6M253.5 326.8L253.3 304.9L258.7 304.9L258.7 289.5M230.6 407.6L235.6 406.9L239 409.3L242.1 408.8L242.9 415.2L242.7 422.8L245.3 422.8L245.1 430.4M213.1 289.6L179.2 289.6L179.9 287.5L177.9 284.8L181.2 279.1L182 278L181.8 248.2L181 248.2L181.2 232.9L215.3 233.2M242.1 408.8L246.8 407L249.2 404.6L251.1 400.3M215.3 213.4L215.3 197.4L213.1 195.5L215.5 189.4L208.6 188.2L207.1 190L199.3 183.5L200.2 180.3L196.9 175.1L194.8 174L182 179.7L176.9 177.2M181.2 279.1L176.2 274.3L174.1 274.3L169.7 276.9L164.3 274.8L162.6 272.8M231.3 354.3L231 369.1L230.6 369M198.9 353.7L193.3 347.5L192.8 341.7M133.3 324.3L133.3 339.5L133.7 339.5L133.7 354.6M185.5 322.9L163.1 323M231 369.1L236.4 372.1L243.1 378L245.3 381.5L244.9 387.5L248.3 387.5"/>
+        <a href="#city-bemidji"><title>Bemidji</title><circle cx="151.3" cy="170.4" r="12.5"/><text x="151.3" y="175">1</text></a>
+        <a href="#city-nisswa"><title>Nisswa</title><circle cx="183.9" cy="260.3" r="12.5"/><text x="183.9" y="264.9">2</text></a>
+        <a href="#city-st.-cloud"><title>St. Cloud</title><circle cx="192.2" cy="341.7" r="12.5"/><text x="192.2" y="346.3">3</text></a>
+        <a href="#city-minneapolis"><title>Minneapolis</title><circle cx="236.7" cy="390.4" r="12.5"/><text x="236.7" y="395">4</text></a>
+        <a href="#city-waconia"><title>Waconia</title><circle cx="214.5" cy="403.9" r="12.5"/><text x="214.5" y="408.5">5</text></a>
+        <a href="#city-mankato"><title>Mankato</title><circle cx="200.5" cy="462.8" r="12.5"/><text x="200.5" y="467.4">6</text></a>
+        <a href="#city-duluth"><title>Duluth</title><circle cx="314.5" cy="234.6" r="12.5"/><text x="314.5" y="239.2">7</text></a>
+        <a href="#city-mora"><title>Mora</title><circle cx="244.3" cy="312.4" r="12.5"/><text x="244.3" y="317">8</text></a>
+        <a href="#city-stillwater"><title>Stillwater</title><circle cx="272.2" cy="380.3" r="12.5"/><text x="272.2" y="384.9">9</text></a>
+        <a href="#city-st.-paul"><title>St. Paul</title><circle cx="259.5" cy="402.9" r="12.5"/><text x="259.5" y="407.5">10</text></a>
+        <a href="#city-rochester"><title>Rochester</title><circle cx="294.2" cy="475.1" r="12.5"/><text x="294.2" y="479.7">11</text></a>
+      </svg>
+      <figcaption><b class="full">26.2</b> marathon <b>13.1</b> half<br><a href="/assets/minnesota-marathon-map-2027.jpg">See the big marathons and halfs as a picture to save or share</a></figcaption>
+      </figure>
+      <div class="stops">
+      <div class="stop" id="city-duluth"><h3><i>7</i>Duluth</h3><ul><li><a href="https://runsignup.com/Race/Events/MN/Duluth/PikeLakeRaces">Pike Lake Races</a><span><time>May 29</time><small>10K, 5K</small><b>13.1</b></span></li><li><a href="https://www.grandmasmarathon.com/">Grandma's Marathon</a><span><time>Jun 18–19</time><small>5K</small><b class="full">26.2</b><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-mora"><h3><i>8</i>Mora</h3><ul><li><a href="https://runscore.runsignup.com/Race/MN/Mora/MoraHalfMarathon5K">Mora Half Marathon</a><span><time>Aug 21</time><small>5K</small><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-stillwater"><h3><i>9</i>Stillwater</h3><ul><li><a href="https://www.runstillwater.com/stillwater-half-marathon/">Stillwater Half Marathon</a><span><time>May 29</time><b>13.1</b></span></li><li><a href="https://www.runstillwater.com/lift-bridge-road-race/">Lift Bridge Road Race</a><span><time>Jun 26</time><small>10 miles, 10K, 5K</small><b>13.1</b></span></li><li><a href="https://www.runstillwater.com/st-croix-crossing/">St. Croix Crossing Half Marathon</a><span><time>Jul 24</time><b>13.1</b></span></li><li><a href="https://www.runstillwater.com/gopher-to-badger-races/">Gopher to Badger Half Marathon</a><span><time>Aug 7</time><small>10K, 5K</small><b>13.1</b></span></li><li><a href="https://www.runstillwater.com/stillwater-log-run/">Log Run Half Marathon</a><span><time>Sep 18</time><small>10 miles, 10K, 5K</small><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-st.-paul"><h3><i>10</i>St. Paul</h3><ul><li><a href="https://runsignup.com/Race/HometownHalfMarathon5k10kStPaul/Page/Info">Hometown Half St. Paul</a><span><time>May 16</time><small>10K, 5K, 1 mile</small><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-rochester"><h3><i>11</i>Rochester</h3><ul><li><a href="https://runscore.runsignup.com/Race/Info/MN/Rochester/MedCityMarathon">Med City Marathon</a><span><time>May 15–16</time><small>20 miles, 5K</small><b class="full">26.2</b><b>13.1</b></span></li></ul></div>
+      </div>
+    </div>
+ </section>
+ <!-- end race map -->
+ <div class="guide">
+  <section id="dates">
+    <h2>2027 Minnesota races by month</h2>
+    <p>Road and trail races with a 2027 date, from 5Ks to marathons. Save the ones you like in <a class="play" href="https://play.google.com/store/apps/details?id=com.thundergoat.racetracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_content%3Dminnesota-top">RaceTracker, our free Android app</a>.</p>
+    <div class="table"><table>
+      <thead><tr><th>Race</th><th>2027 date</th><th>Distances</th></tr></thead>
+      <tbody>
+        <tr class="state"><th colspan="3" scope="rowgroup">April</th></tr>
+        <tr><td><a href="https://runsignup.com/Race/MN/StCloud/EarthDayRun">Earth Day Run</a> <span class="city">St. Cloud</span></td><td>April 16 and 17</td><td>Half, half relay, 5K</td></tr>
+        <tr><td><a href="https://www.tcmevents.org/">Get in Gear</a> <span class="city">Minneapolis</span></td><td>April 24</td><td>Half, 10K, 5K</td></tr>
+        <tr><td><a href="https://runforthelakes.itsyourrace.com/">Run for the Lakes Marathon</a> <span class="city">Nisswa</span></td><td>April 30 and May 1</td><td>Marathon, half, 10K, 5K</td></tr>
+        <tr class="state"><th colspan="3" scope="rowgroup">May</th></tr>
+        <tr><td><a href="https://raceroster.com/events/2027/141867/lolas-lake-waconia">Lola's Lake Waconia</a> <span class="city">Waconia</span></td><td>May 1</td><td>Half, 10 miles, 5K</td></tr>
+        <tr><td><a href="https://runscore.runsignup.com/Race/Info/MN/Rochester/MedCityMarathon">Med City Marathon</a> <span class="city">Rochester</span></td><td>May 15 and 16</td><td>Marathon, half, 20 miles, 5K</td></tr>
+        <tr><td><a href="https://runsignup.com/Race/HometownHalfMarathon5k10kStPaul/Page/Info">Hometown Half St. Paul</a> <span class="city">St. Paul</span></td><td>May 16</td><td>Half, 10K, 5K, 1 mile</td></tr>
+        <tr><td><a href="https://www.runstillwater.com/stillwater-half-marathon/">Stillwater Half Marathon</a> <span class="city">Stillwater</span></td><td>May 29</td><td>Half</td></tr>
+        <tr><td><a href="https://runsignup.com/Race/Events/MN/Duluth/PikeLakeRaces">Pike Lake Races</a> <span class="city">Duluth</span></td><td>May 29</td><td>Half, 10K, 5K</td></tr>
+        <tr class="state"><th colspan="3" scope="rowgroup">June</th></tr>
+        <tr><td><a href="https://www.grandmasmarathon.com/">Grandma's Marathon</a> <span class="city">Duluth</span></td><td>June 18 and 19</td><td>Marathon, half, 5K</td></tr>
+        <tr><td><a href="https://www.runstillwater.com/lift-bridge-road-race/">Lift Bridge Road Race</a> <span class="city">Stillwater</span></td><td>June 26</td><td>Half, 10 miles, 10K, 5K</td></tr>
+        <tr class="state"><th colspan="3" scope="rowgroup">July</th></tr>
+        <tr><td><a href="https://www.runstillwater.com/st-croix-crossing/">St. Croix Crossing Half Marathon</a> <span class="city">Stillwater</span></td><td>July 24</td><td>Half</td></tr>
+        <tr class="state"><th colspan="3" scope="rowgroup">August</th></tr>
+        <tr><td><a href="https://www.runstillwater.com/gopher-to-badger-races/">Gopher to Badger Half Marathon</a> <span class="city">Stillwater</span></td><td>August 7</td><td>Half, 10K, 5K</td></tr>
+        <tr><td><a href="https://runscore.runsignup.com/Race/MN/Mora/MoraHalfMarathon5K">Mora Half Marathon</a> <span class="city">Mora</span></td><td>August 21</td><td>Half, 5K</td></tr>
+        <tr class="state"><th colspan="3" scope="rowgroup">September</th></tr>
+        <tr><td><a href="https://raceroster.com/events/2027/167208/city-of-lakes-half-marathon">City of Lakes Half Marathon</a> <span class="city">Minneapolis</span></td><td>September 12</td><td>Half</td></tr>
+        <tr><td><a href="https://www.runstillwater.com/stillwater-log-run/">Log Run Half Marathon</a> <span class="city">Stillwater</span></td><td>September 18</td><td>Half, 10 miles, 10K, 5K</td></tr>
+        <tr class="state"><th colspan="3" scope="rowgroup">October</th></tr>
+        <tr><td><a href="https://www.bemidjiblueoxmarathon.com/marathon.html">Blue Ox Marathon</a> <span class="city">Bemidji</span></td><td>October 9</td><td>Marathon, half, 26K, 10K, 5K</td></tr>
+        <tr><td><a href="https://raceroster.com/events/2027/141912/mankato-marathon">Mankato Marathon</a> <span class="city">Mankato</span></td><td>October 15 and 16</td><td>Marathon, half, relay, 10K, 5K</td></tr>
+        <tr><td><a href="https://www.tcmevents.org/">Twin Cities Marathon</a> <span class="city">Minneapolis</span></td><td>October 15 to 17</td><td>Marathon, half, 10 miles, 10K, 5K</td></tr>
+      </tbody></table></div>
+    <p class="small">Dates are from each race's own site or sign-up page, checked in December 2026 and January 2027. Dates can change, so check with the race before you book travel.</p>
+    <div class="save">
+      <div>
+        <h3>Found a race you like?</h3>
+        <p>Save your races in RaceTracker. You get a countdown, plus reminders for packet pickup and race morning. It's free, with no account to make.</p>
+        <a class="badge" href="https://play.google.com/store/apps/details?id=com.thundergoat.racetracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_content%3Dminnesota-dates"><img src="/assets/google-play-badge.png" alt="Get it on Google Play"></a>
+      </div>
+      <img class="shot" loading="lazy" data-shot="upcoming" alt="The next race in RaceTracker, with its date, place and a 7-day countdown">
+    </div>
+  </section>
+
+  <section id="marathons">
+    <h2>Minnesota marathons in 2027</h2>
+    <p>These 6 races have a full marathon.</p>
+    <div class="table"><table>
+      <thead><tr><th>Marathon</th><th>2027 date</th><th>Where</th></tr></thead>
+      <tbody>
+        <tr><td>Run for the Lakes Marathon</td><td>April 30 and May 1</td><td>Nisswa</td></tr>
+        <tr><td>Med City Marathon</td><td>May 15 and 16</td><td>Rochester</td></tr>
+        <tr><td>Grandma's Marathon</td><td>June 18 and 19</td><td>Duluth</td></tr>
+        <tr><td>Blue Ox Marathon</td><td>October 9</td><td>Bemidji</td></tr>
+        <tr><td>Mankato Marathon</td><td>October 15 and 16</td><td>Mankato</td></tr>
+        <tr><td>Twin Cities Marathon</td><td>October 15 to 17</td><td>Minneapolis</td></tr>
+      </tbody></table></div>
+  </section>
+
+  <section id="areas">
+    <h2>Find races near you</h2>
+    <h3>Minneapolis, St. Paul and the west metro</h3>
+    <p>Get in Gear (April 24), Lola's Lake Waconia (May 1), Hometown Half St. Paul (May 16), City of Lakes Half Marathon (Sept. 12), Twin Cities Marathon (Oct. 15 to 17).</p>
+    <h3>Stillwater</h3>
+    <p>Stillwater Half Marathon (May 29), Lift Bridge Road Race (June 26), St. Croix Crossing Half Marathon (July 24), Gopher to Badger Half Marathon (Aug. 7), Log Run Half Marathon (Sept. 18).</p>
+    <h3>Duluth and the north</h3>
+    <p>Run for the Lakes Marathon (April 30 and May 1), Pike Lake Races (May 29), Grandma's Marathon (June 18 and 19), Blue Ox Marathon (Oct. 9).</p>
+    <h3>Central and southern Minnesota</h3>
+    <p>Earth Day Run (April 16 and 17), Med City Marathon (May 15 and 16), Mora Half Marathon (Aug. 21), Mankato Marathon (Oct. 15 and 16).</p>
+    <h3>Nearby states</h3>
+    <p>There is a 2027 race calendar for <a href="/wisconsin-race-calendar/">Wisconsin</a> too, or see <a href="/race-calendars/">all states</a>. The <a href="/plan-your-race-season/">2027 season page</a> has help planning your year.</p>
+  </section>
+ </div>
+</main>
+
+<section class="app">
+  <div class="wrap feature">
+    <div class="text">
+      <div class="kicker">Plan it in RaceTracker</div>
+      <h2>Keep your whole race season in one place</h2>
+      <p class="sub">RaceTracker is a free race calendar and race log for Android. There's no account to make, and your races stay on your phone.</p>
+      <ul class="ticks">
+        <li><span class="tick">✓</span><span><b>Any distance:</b> 5K, 10K, half, marathon, or type your own, such as 8K or 10 miles.</span></li>
+        <li><span class="tick">✓</span><span><b>Considering:</b> save the races you might run, apart from the ones you've entered.</span></li>
+        <li><span class="tick">✓</span><span><b>Month and year calendars:</b> see how your races fit together.</span></li>
+        <li><span class="tick">✓</span><span><b>Notes and reminders:</b> keep parking and gear in the race's notes, and get reminders for race day and packet pickup.</span></li>
+      </ul>
+      <div style="margin-top:34px"><a class="badge" href="https://play.google.com/store/apps/details?id=com.thundergoat.racetracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_content%3Dminnesota-page"><img src="/assets/google-play-badge.png" alt="Get it on Google Play"></a></div>
+      <p class="more" style="margin:26px 0 0"><a href="/">See everything RaceTracker does</a></p>
+    </div>
+    <div class="shots">
+      <div class="phone"><img loading="lazy" data-shot="considering" alt="The Considering tab with races for January, April and October 2027"></div>
+      <div class="phone"><img loading="lazy" data-shot="calendar-year" alt="The year calendar with a marker for every race"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© 2027 RaceTracker · Made in Ohio</div>
+    <div><a href="/race-calendars/">Race calendars by state</a> · <a href="/plan-your-race-season/">2027 race calendar</a> · <a href="/ultra-race-calendar/">2027 ultra race calendar</a> · <a href="/track-race-results-android/">Track race results on Android</a> · <a href="/printable-pace-band/">Printable pace band</a> · <a href="https://racetracker.run/racetracker-privacy/">Privacy policy</a> · <a href="https://racetracker.run/racetracker-privacy/TERMS">Terms of use</a> · <a href="mailto:racetracker03@gmail.com">racetracker03@gmail.com</a></div>
+    <div style="flex-basis:100%">RaceTracker is not affiliated with or endorsed by Garmin, Strava, any race or any race registration service. Google Play and the Google Play logo are trademarks of Google LLC.</div>
+  </div>
+</footer>
+
+<script>
+  // Light is the brand-blue look with blue light screenshots; dark (the default) has green dark ones. The nav button
+  // switches between them and remembers the choice; ?theme=light or ?theme=dark in a link wins over it.
+  const toggle = document.querySelector('.theme-toggle');
+  function apply(light) {
+    if (light) document.documentElement.dataset.theme = 'light'; else delete document.documentElement.dataset.theme;
+    const mine = light ? 'blue-light' : 'green-dark', other = light ? 'green-dark' : 'blue-light';
+    document.querySelectorAll('img[data-shot]').forEach(img => {
+      const name = img.dataset.shot, phone = img.closest('.phone');
+      if (phone) phone.dataset.name = name + ' (screenshot to come)';
+      if (phone) phone.classList.remove('missing');
+      img.onerror = () => phone && phone.classList.add('missing');
+      img.src = `/screens/${img.hasAttribute('data-other-theme') ? other : mine}/${name}.jpg`;
+    });
+    toggle.setAttribute('aria-pressed', light);
+    toggle.title = toggle.ariaLabel = light ? 'Switch to dark mode' : 'Switch to light mode';
+  }
+  // A visitor who arrived on a tagged link (racetracker.run/?utm_source=instagram&...) keeps that source on the way
+  // to Play, so Play Console still credits the install to it; each button's utm_content still says which one.
+  const params = new URLSearchParams(location.search);
+  if (params.get('utm_source')) {
+    document.querySelectorAll('a.badge, a.play').forEach(a => {
+      const url = new URL(a.href), button = new URLSearchParams(url.searchParams.get('referrer') || '').get('utm_content');
+      const ref = new URLSearchParams();
+      for (const k of ['utm_source', 'utm_medium', 'utm_campaign']) if (params.get(k)) ref.set(k, params.get(k));
+      ref.set('utm_content', params.get('utm_content') || button);
+      url.searchParams.set('referrer', ref.toString());
+      a.href = url.toString();
+    });
+  }
+  const asked = params.get('theme');
+  let saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  apply((asked || saved) === 'light');
+  toggle.addEventListener('click', () => {
+    const light = !document.documentElement.dataset.theme;
+    apply(light);
+    try { localStorage.setItem('theme', light ? 'light' : 'dark'); } catch (e) {}
+    if (asked) history.replaceState(null, '', location.pathname + location.hash);   // drop ?theme, now out of date
+  });
+</script>
+<!-- Cloudflare Web Analytics: counts visits without cookies or personal data; the site's DNS stays grey-cloud for GitHub Pages -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bbf7a8657eec4d408595b7e7a396d481"}'></script>
+</body>
+</html>

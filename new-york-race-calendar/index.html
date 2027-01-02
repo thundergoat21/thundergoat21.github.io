@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 New York Race Calendar: 5K to Marathon | RaceTracker</title>
+<meta name="description" content="2027 New York race calendar: dates, distances and sign-up links for 19 races, from 5Ks to marathons, in New York City, Buffalo, Rochester, Syracuse, Lake Placid and more.">
+<link rel="canonical" href="https://racetracker.run/new-york-race-calendar/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RaceTracker">
+<meta property="og:url" content="https://racetracker.run/new-york-race-calendar/">
+<meta property="og:title" content="2027 New York Race Calendar: 5K to Marathon">
+<meta property="og:description" content="2027 New York race calendar: dates, distances and sign-up links for 19 races, from 5Ks to marathons, in New York City, Buffalo, Rochester, Syracuse, Lake Placid and more.">
+<meta property="og:image" content="https://racetracker.run/assets/link-preview-new-york.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="2027 New York race calendar, with RaceTracker on two phones showing upcoming races and a year calendar.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "2027 New York Race Calendar: 5K to Marathon",
+  "description": "2027 New York race calendar: dates, distances and sign-up links for 19 races, from 5Ks to marathons, in New York City, Buffalo, Rochester, Syracuse, Lake Placid and more.",
+  "image": "https://racetracker.run/assets/link-preview-new-york.jpg",
+  "datePublished": "2027-01-01",
+  "dateModified": "2027-01-01",
+  "author": { "@type": "Organization", "name": "RaceTracker", "url": "https://racetracker.run/" },
+  "mainEntityOfPage": "https://racetracker.run/new-york-race-calendar/"
+}
+</script>
+<style>
+  /* Two looks for the same page: dark with a green accent (default) and light in the brand blue.
+     ?theme=light picks the second; the screenshots switch with it (see the script at the end; same look as the home page). */
+  :root {
+    --bg: #06120C; --bg2: #0B1F15; --surface: rgba(24, 52, 38, 0.72); --line: rgba(255,255,255,0.09);
+    --text: #E8F1EB; --muted: #A9C2B2; --faint: #6F8C7A;
+    --accent: #35CD67; --accent-ink: #04200D; --accent-soft: rgba(53,205,103,0.14);
+    --gold: #FFC93C; --gold-ink: #2A1E00;
+    --hero-a: #0A2C1B; --hero-b: #1C6B3F; --glow: rgba(53,205,103,0.35);
+    --phone: #0D1A13; --shadow: 0 30px 70px rgba(0,0,0,0.55);
+  }
+  [data-theme="light"] {
+    --bg: #F3F7FD; --bg2: #E8F0FB; --surface: rgba(255,255,255,0.85); --line: rgba(11,47,108,0.10);
+    --text: #0B1D3A; --muted: #42597C; --faint: #7A8DAB;
+    --accent: #1F5FBF; --accent-ink: #FFFFFF; --accent-soft: rgba(31,95,191,0.10);
+    --gold: #FFC93C; --gold-ink: #2A1E00;
+    --hero-a: #0B2F6C; --hero-b: #2A7DE7; --glow: rgba(255,201,60,0.35);
+    --phone: #F7F9FC; --shadow: 0 30px 70px rgba(11,47,108,0.28);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: "Segoe UI", Roboto, system-ui, sans-serif; line-height: 1.55; }
+  a { color: inherit; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+
+  /* Nav */
+  nav { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(14px); background: color-mix(in srgb, var(--bg) 78%, transparent); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; align-items: center; gap: 28px; height: 68px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 19px; text-decoration: none; }
+  .brand img { width: 34px; height: 34px; border-radius: 9px; }
+  .brand .tagline { font-weight: 500; color: var(--muted); white-space: nowrap; }
+  nav .links { display: flex; gap: 22px; margin-left: auto; font-size: 15px; color: var(--muted); }
+  nav .links a { text-decoration: none; }
+  nav .links a:hover { color: var(--text); }
+  /* Light/dark switch: shows the sun in dark mode (to go light) and the moon in light mode. */
+  .theme-toggle { display: grid; place-items: center; width: 40px; height: 40px; flex: none; border-radius: 50%; cursor: pointer;
+    background: var(--surface); border: 1px solid var(--line); color: var(--text); transition: transform .15s; }
+  .theme-toggle:hover { transform: rotate(-15deg); }
+  .theme-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .theme-toggle svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .theme-toggle .moon { display: none; }
+  [data-theme="light"] .theme-toggle .sun { display: none; }
+  [data-theme="light"] .theme-toggle .moon { display: block; }
+
+  /* Google's official badge (en_badge_web_generic.png); its transparent edge is the clear space the guidelines ask for. */
+  .badge { display: inline-block; line-height: 0; transition: transform .15s; }
+  .badge:hover { transform: translateY(-2px); }
+  .badge img { height: 78px; width: auto; margin: -12px; }
+  .badge.small img { height: 54px; margin: -8px; }
+
+  /* Hero */
+  .hero { position: relative; overflow: hidden; background: linear-gradient(135deg, var(--hero-a), var(--hero-b)); color: #fff; }
+  .hero::before { content: ""; position: absolute; inset: 0; background:
+      radial-gradient(circle at 80% 20%, var(--glow), transparent 45%),
+      radial-gradient(circle at 10% 90%, rgba(255,255,255,0.08), transparent 40%); }
+  .eyebrow { display: inline-flex; gap: 8px; align-items: center; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.2); border-radius: 99px; padding: 6px 14px; font-size: 14px; font-weight: 600; }
+  .eyebrow .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
+  .hero h1 { font-size: 64px; line-height: 1.02; margin: 22px 0 18px; letter-spacing: -0.02em; }
+  .hero h1 em { font-style: normal; color: var(--gold); }
+  .hero p.lead { font-size: 20px; color: rgba(255,255,255,0.86); margin: 0 0 30px; max-width: 540px; }
+  /* Phone frame */
+  .phone { background: var(--phone); border-radius: 34px; padding: 9px; box-shadow: var(--shadow), 0 0 0 1px rgba(255,255,255,0.08); }
+  .phone img { display: block; width: 100%; border-radius: 26px; aspect-ratio: 540 / 1127; object-fit: cover; object-position: top; background: #111; }
+  .phone.missing img { visibility: hidden; }
+  .phone.missing { position: relative; }
+  .phone.missing::after { content: attr(data-name); position: absolute; inset: 9px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px;
+    border: 2px dashed var(--faint); border-radius: 26px; color: var(--faint); font-size: 14px; }
+
+  /* Sections */
+  section { padding: 96px 0; }
+  section.alt { background: var(--bg2); }
+  .kicker { color: var(--accent); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 13px; }
+  h2 { font-size: 42px; line-height: 1.1; margin: 10px 0 16px; letter-spacing: -0.015em; }
+  h3 { font-size: 20px; margin: 0 0 6px; }
+  .sub { font-size: 18px; color: var(--muted); max-width: 640px; margin: 0; }
+  .center { text-align: center; }
+  .center .sub { margin: 0 auto; }
+
+  .feature { display: grid; grid-template-columns: 1fr 1.1fr; gap: 70px; align-items: center; }
+  .feature.flip > .text { order: 2; }
+  .feature ul.ticks { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 14px; }
+  .feature ul.ticks li { display: grid; grid-template-columns: 26px 1fr; gap: 10px; color: var(--muted); }
+  .feature ul.ticks li b { color: var(--text); font-weight: 600; }
+  .tick { width: 22px; height: 22px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; font-size: 13px; font-weight: 800; margin-top: 2px; }
+  .shots { display: flex; gap: 22px; justify-content: center; align-items: flex-start; }
+  .shots .phone { width: 250px; }
+  .shots .phone:nth-child(2) { margin-top: 60px; }
+  .caption { text-align: center; font-size: 14px; color: var(--faint); margin-top: 10px; }
+  /* Final CTA and footer */
+  .final { text-align: center; background: linear-gradient(135deg, var(--hero-a), var(--hero-b)); color: #fff; border-radius: 32px; padding: 70px 30px; position: relative; overflow: hidden; }
+  .final h2 { font-size: 48px; }
+  .final p { color: rgba(255,255,255,0.86); font-size: 19px; margin: 0 0 30px; }
+  .final img.icon { width: 84px; height: 84px; border-radius: 22px; box-shadow: 0 12px 30px rgba(0,0,0,0.35); margin-bottom: 18px; }
+  footer { padding: 50px 0 60px; color: var(--faint); font-size: 14px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; }
+  footer a { color: var(--muted); }
+
+
+  /* Guide */
+  .hero .wrap { position: relative; padding-top: 64px; padding-bottom: 64px; }
+  .hero h1 { font-size: 60px; line-height: 1.04; margin: 20px 0 16px; letter-spacing: -0.02em; max-width: 820px; }
+  .hero h1 em { font-style: normal; color: var(--gold); }
+  .hero p.lead { font-size: 20px; color: rgba(255,255,255,0.88); margin: 0; max-width: 680px; }
+  .hero .date { font-size: 14px; color: rgba(255,255,255,0.75); margin: 20px 0 0; }
+  .guide { max-width: 820px; margin: 0 auto; }
+  .guide section { padding: 56px 0 0; scroll-margin-top: 60px; }
+  .guide p, .guide li { font-size: 17.5px; color: var(--muted); }
+  .guide b { color: var(--text); font-weight: 600; }
+  .guide h2 { font-size: 34px; }
+  .guide h3 { margin: 30px 0 8px; }
+  .guide li { margin-bottom: 10px; }
+  .guide section > h3:first-child { font-size: 24px; margin-top: 0; }
+  .guide h2 + h3 { font-size: 24px; margin-top: 18px; }
+  .guide a:not(.badge), .more a { color: var(--accent); }
+  .toc { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+  .toc a { font-size: 14px; text-decoration: none; background: rgba(0,0,0,0.18); border: 1px solid rgba(255,255,255,0.2); border-radius: 99px; padding: 7px 14px; }
+  .table { overflow-x: auto; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); margin: 22px 0 12px; }
+  table { border-collapse: collapse; width: 100%; font-size: 16px; }
+  th, td { text-align: left; padding: 12px 18px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tr:last-child td { border-bottom: 0; }
+  th { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
+  td { color: var(--muted); } td:first-child { color: var(--text); font-weight: 600; }
+  .city { color: var(--faint); font-weight: 400; margin-left: 8px; }
+  .state th { background: var(--accent-soft); color: var(--text); text-transform: none; letter-spacing: 0; font-size: 16px; }
+  .note { display: block; color: var(--muted); font-size: 14px; font-weight: 400; }
+  .guide .small { font-size: 14.5px; }
+  /* The app prompt after the race dates. The picture is the next-race card cut out of the "upcoming" screenshot. */
+  .save { display: grid; grid-template-columns: 1fr 300px; gap: 28px; align-items: center; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 18px; padding: 26px 28px; margin: 34px 0 0; }
+  .guide .save h3 { font-size: 22px; margin: 0 0 6px; }
+  .guide .save p { margin: 0 0 20px; }
+  .save .shot { display: block; width: 100%; aspect-ratio: 540 / 212; object-fit: cover; object-position: 0 20.3%; clip-path: inset(3% 3.7% 3% 3.7% round 12px); transform: scale(1.07); }
+  .app { padding: 90px 0 96px; }
+  @media (max-width: 880px) {
+    nav .links { display: none; }
+    .theme-toggle { margin-left: auto; }
+    .brand { font-size: 15px; line-height: 1.2; gap: 8px; }
+    .brand img { width: 30px; height: 30px; }
+    nav .wrap { gap: 10px; padding: 0 16px; }
+    .badge.small img { height: 46px; margin: -7px; }
+    .hero h1 { font-size: 42px; }
+    .guide h2, h2 { font-size: 29px; }
+    .feature { grid-template-columns: 1fr; gap: 44px; }
+    .feature > * { min-width: 0; }
+    .shots { gap: 14px; }
+    .shots .phone { width: 47%; max-width: 250px; border-radius: 24px; padding: 6px; }
+    .shots .phone img { border-radius: 19px; }
+    .shots .phone:nth-child(2) { margin-top: 36px; }
+    .final h2 { font-size: 34px; }
+    .save { grid-template-columns: 1fr; gap: 20px; padding: 22px 20px; } .save .shot { order: -1; }
+    .city { display: block; margin: 0; }
+    table { font-size: 14.5px; } th, td { padding: 10px 8px; overflow-wrap: anywhere; } #marathons td + td { overflow-wrap: normal; } th { font-size: 12px; letter-spacing: 0; }
+    th, td { width: 28%; } th:first-child, td:first-child { width: 44%; }
+  }
+  /* Short header on phones, so the dates start higher up. */
+  @media (max-width: 620px) {
+    .hero .wrap { padding-top: 20px; padding-bottom: 18px; }
+    .hero .eyebrow { display: none; }
+    .hero h1 { font-size: 28px; margin: 0 0 6px; }
+    .hero p.lead { font-size: 15.5px; line-height: 1.4; }
+    .toc { gap: 6px; margin-top: 12px; }
+    .toc a { font-size: 13px; padding: 8px 10px; white-space: nowrap; }
+    .guide section:first-child { padding-top: 24px; }
+    .hero .date { font-size: 12.5px; margin-top: 10px; }
+  }
+  /* Race map */
+  .racemap { padding: 56px 0 0; scroll-margin-top: 60px; }
+  .racemap h2 { font-size: 34px; }
+  .mapgrid { display: grid; grid-template-columns: 1fr 460px 1fr; gap: 26px; align-items: start; margin-top: 28px; }
+  .mapgrid figure { margin: 0; position: sticky; top: 88px; text-align: center; }
+  .mapgrid svg { display: block; width: 100%; height: auto; }
+  .mapgrid .land { fill: #2E9A5B; stroke: #BFEBD0; stroke-width: 2.5; stroke-linejoin: round; }
+  .mapgrid .county { fill: none; stroke: #06180F; stroke-opacity: .22; stroke-width: .8; }
+  [data-theme="light"] .mapgrid .land { fill: #5B9BEA; stroke: #1F5FBF; }
+  .mapgrid circle { fill: var(--gold); stroke: #06120C; stroke-width: 1.6; }
+  .mapgrid svg a:hover circle, .mapgrid svg a:focus-visible circle { fill: #fff; }
+  .mapgrid svg text { font: 800 13px "Segoe UI", Roboto, system-ui, sans-serif; fill: #2A1E00; text-anchor: middle; }
+  .mapgrid figcaption { font-size: 14.5px; line-height: 1.9; color: var(--muted); margin-top: 14px; }
+  .mapgrid figcaption a { color: var(--accent); }
+  .mapgrid b { font-size: 12.5px; font-weight: 800; line-height: 1.5; border-radius: 6px; padding: 0 5px; background: #BFEBD0; color: #04200D; }
+  .mapgrid b.full { background: var(--gold); color: var(--gold-ink); }
+  .stops { display: grid; gap: 12px; }
+  .stop { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; scroll-margin-top: 84px; }
+  .stop:target { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+  .stop h3 { display: flex; align-items: center; gap: 9px; font-size: 17px; margin: 0; color: var(--accent); }
+  .stop h3 i { font: 800 13px/24px "Segoe UI", Roboto, system-ui, sans-serif; width: 24px; text-align: center; border-radius: 50%; background: var(--gold); color: var(--gold-ink); }
+  .stop ul { list-style: none; margin: 0; padding: 0; }
+  .stop li { margin-top: 8px; line-height: 1.35; }
+  .stop li a { font-weight: 600; font-size: 15.5px; text-decoration: none; }
+  .stop li a:hover { text-decoration: underline; }
+  .stop li span { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; font-size: 14px; color: var(--muted); }
+  .stop time { color: var(--text); white-space: nowrap; }
+  .stop small { font-size: 13px; }
+  /* A wide state: the map across the top, the cities in three columns below. */
+  .mapgrid.wide { grid-template-columns: 1fr 1fr 1fr; }
+  .mapgrid.wide figure { grid-column: 1 / -1; position: static; width: 100%; max-width: 680px; margin: 0 auto; }
+  @media (max-width: 1100px) {
+    .mapgrid:not(.wide) { grid-template-columns: 1fr 1fr; }
+    .mapgrid:not(.wide) figure { grid-column: 1 / -1; order: -1; position: static; width: 100%; max-width: 480px; margin: 0 auto; }
+  }
+  @media (max-width: 820px) { .mapgrid.wide { grid-template-columns: 1fr; gap: 12px; } }
+  @media (max-width: 620px) { .racemap h2 { font-size: 29px; } .mapgrid:not(.wide) { grid-template-columns: 1fr; gap: 12px; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/icon.png" alt=""><span>RaceTracker: <span class="tagline">Race Calendar</span></span></a>
+    <div class="links">
+      <a href="/race-calendars/">Race calendars</a><a href="/#plan">Plan</a><a href="/#results">Results</a><a href="/#history">Race history</a><a href="/#pro">Pro</a><a href="/#faq">FAQ</a>
+    </div>
+    <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+    </button>
+    <a class="badge small" href="https://play.google.com/store/apps/details?id=com.thundergoat.racetracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_content%3Dnew-york-nav"><img src="/assets/google-play-badge.png" alt="Get it on Google Play"></a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow"><span class="dot"></span>5K to marathon</span>
+    <h1><em>2027 New York race calendar</em></h1>
+    <p class="lead">Dates, distances and sign-up links for 19 races across New York, month by month.</p>
+    <div class="toc"><a href="#map">Race map</a><a href="#dates">Races by month</a><a href="#marathons">Marathons</a><a href="#areas">Races near you</a></div>
+    <p class="date">Updated January 1, 2027</p>
+  </div>
+</header>
+
+<main class="wrap">
+ <!-- race map: made by webmap.js from the month table below -->
+ <section id="map" class="racemap">
+    <h2>2027 New York race map</h2>
+    <p class="sub">All 19 races on this page, city by city. Tap a number to see that city's races.</p>
+    <div class="mapgrid">
+      <div class="stops">
+      <div class="stop" id="city-wellesley-island"><h3><i>1</i>Wellesley Island</h3><ul><li><a href="https://runscore.runsignup.com/Race/Events/NY/WellesleyIsland/ThousandIslandsHalfMarathon5K">Thousand Islands Half Marathon</a><span><time>May 21–22</time><small>10K, 5K</small><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-rochester"><h3><i>2</i>Rochester</h3><ul><li><a href="https://runsignup.com/Race/Events/NY/Rochester/WinterWarriorHalfMarathon">Winter Warrior Half Marathon</a><span><time>Jan 9</time><small>relay, quarter marathon</small><b>13.1</b></span></li><li><a href="https://runsignup.com/Race/NY/Rochester/FlowerCityChallenge">Flower City Challenge</a><span><time>Apr 25</time><small>5K</small><b>13.1</b></span></li><li><a href="https://runsignup.com/Race/Info/NY/Rochester/RochesterMarathon">Rochester Half Marathon</a><span><time>Sep 19</time><small>5K</small><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-minoa"><h3><i>3</i>Minoa</h3><ul><li><a href="https://runscore.runsignup.com/Race/Info/NY/Minoa/LakeEffectHalf">Lake Effect Half Marathon</a><span><time>Feb 27</time><small>Two-person half, quarter marathon</small></span></li></ul></div>
+      <div class="stop" id="city-syracuse"><h3><i>4</i>Syracuse</h3><ul><li><a href="https://runsignup.com/Race/NY/Syracuse/SyracuseHalfMarathon">Syracuse Half Marathon</a><span><time>Mar 21</time><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-grand-island"><h3><i>5</i>Grand Island</h3><ul><li><a href="https://runsignup.com/Race/CourseMaps/NY/GrandIsland/GBTCGrandIslandHalfMarathon">Grand Island Half Marathon</a><span><time>May 1</time><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-buffalo"><h3><i>6</i>Buffalo</h3><ul><li><a href="https://runsignup.com/Race/Info/NY/Buffalo/BuffaloMarathon">Buffalo Marathon</a><span><time>May 29–30</time><small>5K</small><b class="full">26.2</b><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-binghamton"><h3><i>7</i>Binghamton</h3><ul><li><a href="https://runscore.runsignup.com/Race/Events/NY/Binghamton/BinghamtonBridgeRun">Binghamton Bridge Run</a><span><time>May 2</time><small>relay, 5K</small><b>13.1</b></span></li></ul></div>
+      </div>
+      <figure>
+      <svg viewBox="0 0 480 379" role="group" aria-label="Map of New York with 15 numbered race cities">
+        <path class="land" d="M264 249.9L259.1 249.9L243.9 250.1L222.5 250L220.2 250L195.9 249.9L174.1 249.7L171.8 249.8L162.5 249.9L133.9 249.9L125.7 250L98.8 249.9L92.7 249.9L56.7 250L48.5 249.9L15.9 249.9L7 249.9L7 228.2L14 224.5L25.2 216.9L31.3 210.6L37.7 207.2L43.2 205.4L44 204.1L45.5 200.6L48.2 198.1L49.1 194.5L56.7 190.7L60.7 187L59.9 181.4L57.1 178.7L57.6 175.7L56.1 173.2L51.2 170.8L51.6 165.8L50.8 164.3L47.6 163.4L49.5 158.1L48.5 149.4L47.8 148.5L53.7 147L61.8 144.1L73.6 140.9L82.1 139.5L83.6 139.8L89.1 139.4L97.1 140L104.7 139.4L111.3 140.3L122.9 142.3L127.8 143.7L131 146.9L135.8 150.1L138.4 150.8L140.3 149.5L147.7 147.3L154.2 147.3L163.3 146.5L167.8 147.8L172.6 147.9L175.6 146.1L181.9 144.8L186.2 142L187.6 141.9L192.5 135.9L198 132L200.1 131.4L204.1 127.7L207.1 127.4L211.3 128.4L214.9 127.1L216.8 123.4L217 115L215.4 105L211.1 102.3L213.5 98.8L216.4 98.1L216.8 100.3L221.3 97.5L220.6 94.6L216.6 91.3L212 92.3L213 90.3L209.9 86.8L206.7 86.8L206.9 81.2L210.3 73.3L214.3 73L219.2 70.1L219.2 66.8L223 65.2L228.7 61.5L230.6 61.8L236.9 57L239.3 54.6L240.1 51.5L242.6 47.9L251.3 39.6L257.9 32.7L269.7 23L269.5 22.1L283.9 14.6L289.4 10.4L293.2 10.4L297.9 7.8L303.8 9.5L307.6 9.1L326.8 9.7L338 9.7L345 9.4L365.8 8.8L385.4 8.1L385.6 15.7L384.2 17.7L383.3 22.1L386.1 26L383.9 29.8L383.5 36.1L382.7 38.3L384.4 44.1L385.6 45.5L387.5 49.2L388.4 53.9L385.8 59.5L387.1 68.1L382.5 74.1L381.4 80.3L379.7 85.7L381.6 87.6L381.4 94.7L383.5 99.3L383.3 104.7L385 107.7L384.2 109.1L381.6 114.3L380.1 122.2L382.3 124L383.7 119.4L387.8 119.4L388.2 123.1L390.9 125.1L390.5 144.3L389.4 174.1L389.2 183L388.4 185.5L390.1 190L384.8 209L375.7 243L376.3 245.9L377 245.9L375.1 276.6L374.4 287.8L373.6 300.7L373.2 306.4L377.2 313.1L362.8 322.1L367 329.1L366.8 331.4L365.3 334.3L360.9 337.2L360.5 340.1L360.5 342.6L357.7 342.5L359.2 346.1L360.3 346.2L363.4 340.6L365.8 341.6L367.9 338.7L372.3 336.9L376.3 336.3L377 334.5L381.6 336.5L382 333.7L383.9 335.6L388.2 336.2L392 337.8L396.8 335.8L397.3 332.9L400.9 332.3L403 333.2L418.8 332.9L427.1 331.6L430.1 330.3L436.4 326L438.3 323.2L440.8 322.3L443.6 318.9L448 317.4L450.6 317.6L446.8 321.2L444.9 321.6L448 323.7L449.1 326.7L452.7 327.6L455 325.8L458.4 330.8L461.6 329.6L466.4 326.3L466.9 324.4L470.5 323.6L473 324.5L471.9 325.9L457.8 332.4L441.3 340.9L430.7 345.2L413.6 351.6L402.3 356.9L393.3 359.8L387.5 360.6L386.3 359.6L380.6 361.4L372.7 363.7L361.3 363.1L356.4 364L350.1 366.8L350.5 364.7L345.9 364.3L346.5 362.6L344.2 359.9L345.4 355.8L344 355L345.2 353.5L346.1 349L347.6 346.3L350.5 339.6L351.6 336.7L352.9 330.4L352.2 330.3L334.2 319.4L332.8 318.7L324.9 313.8L305.7 301.4L302.1 296.1L299.1 294.6L293.8 294.8L294.3 293.6L291.1 291.3L288.8 291.6L288.5 289.3L283.7 281.8L285.2 280.1L284.5 269.7L281.6 268.3L283.3 266.1L279 261.9L275.4 260.3L272.3 260.6L270.6 253.7L269.5 254L266.5 249.9L264 249.9ZM462.4 309.6L463.1 308.4L468.8 306.9L464.3 309.8L462.4 309.6ZM456.1 322.3L457.1 320.9L459.5 322L459.5 325.4L458.2 323L456.1 322.3ZM451.8 315.4L455.2 314.3L452.7 317.3L451.8 315.4ZM206.7 99.4L210.1 95.9L209 99L206.7 99.4ZM202 98.1L204.6 95.3L206.5 95.7L202 98.1ZM334.7 362.8L334.7 359.8L337.2 358.7L342.5 357.4L343.5 362L341.6 364.7L333.6 370L331.3 370.1L331.9 366.7L333.8 365.6L334.7 362.8Z"/><path class="county" d="M301.7 180.5L308.4 183.3L313.5 184.6L319.9 187.8L329.6 187L331.1 185.9L331.5 189.1L328.7 189.9L330.6 192.5L335.7 192.7L335.9 191.3L337 192.3L335.3 200.2L332.3 205.6L333.2 210.2L331.1 216.1L331.7 217.1L332.3 219.6L326.2 221.3L324.3 219.9L320.5 221.4L310.1 215.8L304.6 208.3L309.5 199.6L307.4 189.6L308.4 183.3M111.3 140.3L111.1 158.9L83.6 159.2L83.6 139.8M186.2 142L187.4 163.2L186.8 167.7M172 168.5L186.8 167.7L185.3 173.2L186.6 182.5L185.1 186.5L185.7 192.6L188.5 196.1L189.6 199.9L192.3 204.4L194.2 205.7L187.6 206L176 206.4L176 196.6L173.7 192.4L173.1 188.5L171.6 188.5L170.9 181.1L172 179.8L172 168.5L162.1 168.6L161.8 166.4L147.9 166.8L147.7 147.3M331.7 217.1L359.4 212.6L359.8 215.4L358.8 219.8L359.4 226.7L358.4 229.5L355.6 231.4L355.2 234.5L353.1 236.4L352 239.6L346.5 235.6L344.2 236.2L342.3 242.1L328.5 240.7L320.1 236.3L315 233.7L321.3 221.9L320.5 221.4M92.7 249.9L92.7 208.1L108.7 208L120.4 208.3L120.4 211.8L127.1 212.1L127.1 217.4L126.1 234.4L125.7 250M217 115L227.4 115.9L227.4 112.8L242 114.3L243.1 131.9L239.7 130.8L235.5 143.5L236.9 144L235.7 157.1L232.7 155.4L229.1 154.9L216.8 147.8L217.3 152.1L215.6 153.2L213.5 150.5L212.2 153.4L210.7 151.1L200.5 151.3L200.3 149L193.1 148.9L192.5 135.9M376.3 336.3L378.4 340.8L380.1 352.3L380.6 361.4M361.3 363.1L360.3 360.3L362.8 358L362.8 352.3L364.3 350L360.3 346.2M147.9 166.8L141.3 166.8L141.3 174.1L135.6 174.1L126.7 174L126.7 170.5L116.1 170.5L116.6 166.6L113.8 166.4L116.4 158.9L111.1 158.9M243.1 131.9L256.2 135.9L281.1 120.2L277.8 81.5L284.1 85.2L296.4 83.7L301 130.6L295.5 142.3L304.6 146.6L305.7 155.6L303.8 159.5L301.9 160L301 162.9L301.9 165.8L302.9 169.9L301.7 180.5L294.9 177.8L293.2 183.6L281.8 177L279.5 180.8L275.2 181.1L275.2 179.2L275.9 179.2L274.8 165.4L283.7 151.4L278.2 148.8L279 145.1L283.3 143L281.1 120.2M350.5 339.6L352.2 340.3L350.5 343.4L351.8 346.5L348.8 351.3L348.2 353.5L345.4 355.8M303.8 9.5L304.2 12.8L308.9 12.8L309.9 23.9L315.6 75.6L314.6 75.7L315.2 81.4L296.4 83.7M277.8 81.5L261.5 71.9L236.9 57M302.1 296.1L302.3 290.5L318.6 289.7L322.6 284L324.9 282.7L331.1 279.4L331.9 281.6L339.1 283.4L338.7 280.7L343.5 283.5L349.5 282.8L346.7 288.5L346.7 293.6L347.8 294.9L349.7 298.5L347.8 304.1L332.8 318.7M189.6 199.9L201.8 199.5L201.8 200.2L213.2 199.8L213.9 217.2L211.1 219L214.5 220.7L214.1 226.1L208.2 224.3L204.4 224.3L204.4 228.7L200.8 228.7L200.8 227.3L197.2 227.2L192.3 227.2L188.1 227L188.3 219.8L187.6 206M229.1 154.9L230.6 157.2L230.2 162.3L233.5 162.4L234.8 186.4L212.6 187.9L210.7 184.5L207.7 181.7L202.2 182L201.6 169.1L199.7 169.2L199.5 161.4L201 161L200.5 151.3M261.5 71.9L255.5 81L259.1 83.4L258.1 88.6L255.3 88.7L255.8 91.9L252.2 91.6L243.1 99L238.2 98.6L237.6 106L241.4 106.3L242 114.3M108.7 208L107.3 207.1L113.4 196.3L113.6 180.6L113.6 177.2L116.1 174L116.1 170.5M135.6 174.1L137.7 180.4L135.2 181.3L135.2 188.6L133.7 188.6L134.6 195.9L141.1 196.1L140.9 203.5L131 203.3L131 206.9L127.4 206.9L127.1 212.1M92.7 208.1L83.6 208.2L83.6 206.8L83.6 187.2L82.1 187.2L82.3 180.2L83.6 180.2L106.6 180L113.6 180.6M192.3 227.2L191 231.1L185.5 229.9L185.5 226.3L172 226.8L172 227.5L164 228L163.5 211L170.5 211L170.5 212.7L176.4 212.7L176 206.4M213.9 217.2L221.1 217L224 231.4L223.6 234.9L221.9 235L222.5 250M195.9 249.9L197 245.7L195.7 237.4L197.2 237.4L197.2 227.2M171.8 249.8L172 227.5M352.9 330.4L353.3 319.8L350.7 313.7L348.4 310.3L349.9 306.8L347.8 304.3L373.6 300.7M360.5 340.1L351.6 336.7M83.6 159.2L83.6 162.5L80.8 161.7L75.3 163.8L68.1 162.7L63.7 164.3L61.4 168.1L58.4 167.9L58.2 166.1L55.2 164.2L50.8 164.3M275.2 179.2L273.1 179.9L261.9 180.5L260.8 175L255.8 175.1L255.1 166.5L252.6 166.8L252.4 164.7L250 163.2L249.2 160.4L246 158.5L245 156.5L235.7 157.1M383.3 104.7L379.7 105.1L343.3 109.9L344 105.7L340.6 105L337.8 103L334 104.5L326.8 95.3L331.5 91.7L330 79.7L341.2 78.3L338.3 56.6L352 54.8L364.3 53.5L366.2 53.9L371.9 51.9L372.9 50.6L376.3 50.3L378.2 46.1L385.6 45.5M304.6 208.3L301 209.3L297 208.8L289.6 212.3L286.6 215.4L282.2 216.1L276.1 221.1L272.3 220.4L269.5 224.1L263.2 224.7L264.4 221.5L263.8 219.3L265.7 216.5L263.8 211.4L266.1 205.4L268.5 203.5L268.2 195.7L270.4 190.1L272.9 186.9L273.1 179.9M315.2 81.4L330 79.7M343.3 109.9L334 111.1L337.2 139.8L338.5 149.2L333.4 149.7L333.6 151.8L327.7 152.3L327.5 150.2L315.2 151.3L304.6 146.6M301.9 165.8L314.8 170.8L341 171L341.2 173.2L341.6 177.9L331.5 184.7L331.1 185.9M345 9.4L347.6 32.5L348.6 32.4L349.9 43.2L350.5 43L352 54.8M221.1 217L227.6 217L236.7 216.5L238 229L239.5 229.9L250 229.9L250.3 234.2L263.2 234.2L263 246.5L264 249.9M341.2 173.2L346.3 175L349.3 177.9L352.2 176.8L352.9 181.6L357.9 187.4M140.9 203.5L148.3 203.6L161.4 203.6L161 209.7L163.5 209.2L163.5 211M236.7 216.5L236.3 206.3L235.2 191.8L262.5 190.1L262.5 190.6L270.4 190.1M263.2 224.7L263.2 234.2M279 261.9L300.6 248.5L319.9 259.9L312.7 270.3L323.4 278.5L324.9 282.7M347.8 294.9L350.5 291L374.4 287.8M347.8 304.3L347.8 304.1M335.9 191.3L357.7 187.6L357.9 187.4L360.3 186.8L362.2 184.1L364.9 187.6L365.8 187L363.9 194.1L360.9 200.5L361.3 204.4L359.4 212.6L384.8 209M376.3 245.9L374.9 245.9L374.4 251.6L363.6 249.4L352 243.5L350.7 243.6L352 239.6M348.8 351.3L350.9 352.1L352.9 355.6L354.3 354.7L355.2 358.8L356.4 360L355.6 363.2L350.5 364.7M48.5 249.9L48.5 206.7L52.7 208L54.6 211.9L58.8 214.7L71.9 210.3L77.7 209L83.6 206.8M44 204.1L45.7 204.1L48.5 206.7M351.8 346.5L359.2 346.1M365.8 187L366.8 184.1L365.5 176.6L368.1 174.3L379.1 174.1L380.1 173L383.1 174.1L389.4 174.1M300.6 248.5L320.1 236.3M350.7 243.6L350.3 249.4L348.8 257.1L350.1 260.1L349.5 268.3L350.1 269.5L349.5 282.8M337.2 139.8L353.5 137.7L355 143.1L356.9 145.1L356.4 149.6L358.4 149.5L360.3 151.7L362.2 148.1L367.7 145.2L370.6 145L370.2 148.1L371.5 152.8L370.8 158.8L371.7 160.1L371.5 165.1L368.1 174.3M341 171L338.5 149.2M212.6 187.9L213.2 199.8M83.6 162.5L83.6 180.2M234.8 186.4L235.2 191.8M370.6 145L368.5 130.6L369.8 125.2L374.6 118.6L376.5 117L378.4 110.1L377.8 107.7L379.7 105.1M148.3 203.6L148.3 196.3L151.5 188.8L171.6 188.5"/>
+        <a href="#city-wellesley-island"><title>Wellesley Island</title><circle cx="227.8" cy="63.5" r="12.5"/><text x="227.8" y="68.1">1</text></a>
+        <a href="#city-rochester"><title>Rochester</title><circle cx="132.5" cy="154" r="12.5"/><text x="132.5" y="158.6">2</text></a>
+        <a href="#city-minoa"><title>Minoa</title><circle cx="236.4" cy="161.2" r="12.5"/><text x="236.4" y="165.8">3</text></a>
+        <a href="#city-syracuse"><title>Syracuse</title><circle cx="211.2" cy="167.9" r="12.5"/><text x="211.2" y="172.5">4</text></a>
+        <a href="#city-grand-island"><title>Grand Island</title><circle cx="51.4" cy="162.8" r="12.5"/><text x="51.4" y="167.4">5</text></a>
+        <a href="#city-buffalo"><title>Buffalo</title><circle cx="64.1" cy="185.4" r="12.5"/><text x="64.1" y="190">6</text></a>
+        <a href="#city-binghamton"><title>Binghamton</title><circle cx="235.1" cy="240.8" r="12.5"/><text x="235.1" y="245.4">7</text></a>
+        <a href="#city-plattsburgh"><title>Plattsburgh</title><circle cx="378.7" cy="34" r="12.5"/><text x="378.7" y="38.6">8</text></a>
+        <a href="#city-lake-placid"><title>Lake Placid</title><circle cx="347.7" cy="66.9" r="12.5"/><text x="347.7" y="71.5">9</text></a>
+        <a href="#city-utica"><title>Utica</title><circle cx="274" cy="161.6" r="12.5"/><text x="274" y="166.2">10</text></a>
+        <a href="#city-cooperstown"><title>Cooperstown</title><circle cx="292.2" cy="193.6" r="12.5"/><text x="292.2" y="198.2">11</text></a>
+        <a href="#city-highland"><title>Highland</title><circle cx="347.1" cy="272.6" r="12.5"/><text x="347.1" y="277.2">12</text></a>
+        <a href="#city-west-point"><title>West Point</title><circle cx="348.7" cy="298.6" r="12.5"/><text x="348.7" y="303.2">13</text></a>
+        <a href="#city-new-york"><title>New York</title><circle cx="347.6" cy="348.9" r="12.5"/><text x="347.6" y="353.5">14</text></a>
+        <a href="#city-east-meadow"><title>East Meadow</title><circle cx="373.3" cy="353.1" r="12.5"/><text x="373.3" y="357.7">15</text></a>
+      </svg>
+      <figcaption><b class="full">26.2</b> marathon <b>13.1</b> half<br><a href="/assets/new-york-marathon-map-2027.jpg">See the big marathons and halfs as a picture to save or share</a></figcaption>
+      </figure>
+      <div class="stops">
+      <div class="stop" id="city-plattsburgh"><h3><i>8</i>Plattsburgh</h3><ul><li><a href="https://runscore.runsignup.com/Race/NY/Plattsburgh/LakeCityRunningFestival">Lake City Running Festival</a><span><time>May 1</time><small>10K, 5K</small><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-lake-placid"><h3><i>9</i>Lake Placid</h3><ul><li><a href="https://www.lakeplacidmarathon.com/">Lake Placid Marathon</a><span><time>Jun 13</time><small>10K</small><b class="full">26.2</b><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-utica"><h3><i>10</i>Utica</h3><ul><li><a href="https://www.boilermaker.com/">Boilermaker Road Race</a><span><time>Jul 11</time><small>15K, 5K</small></span></li></ul></div>
+      <div class="stop" id="city-cooperstown"><h3><i>11</i>Cooperstown</h3><ul><li><a href="https://racethelake.itsyourrace.com/EventSchedule.aspx?id=1781">Race the Lake Marathon</a><span><time>Jun 5</time><small>10K, 5K</small><b class="full">26.2</b><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-highland"><h3><i>12</i>Highland</h3><ul><li><a href="https://hudsonvalleymarathon.com/">Hudson Valley Marathon</a><span><time>May 2</time><small>10K, 5K, 1 mile</small><b class="full">26.2</b><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-west-point"><h3><i>13</i>West Point</h3><ul><li><a href="https://runscore.runsignup.com/Race/NY/WestPoint/FallenComradesHalfMarathon">Fallen Comrades Half Marathon</a><span><time>Mar 14</time><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-new-york"><h3><i>14</i>New York</h3><ul><li><a href="https://events.hakuapp.com/united-airlines-nyc-half">NYC Half</a><span><time>Mar 21</time><b>13.1</b></span></li><li><a href="https://nycruns.com/race/nycruns-brooklyn-experience-half-marathon">Brooklyn Experience Half Marathon</a><span><time>Apr 25</time><b>13.1</b></span></li><li><a href="https://www.nyrr.org/tcsnycmarathon/run-in-2027">New York City Marathon</a><span><time>Nov 7</time><b class="full">26.2</b></span></li></ul></div>
+      <div class="stop" id="city-east-meadow"><h3><i>15</i>East Meadow</h3><ul><li><a href="https://runsignup.com/Race/Events/NY/EastMeadow/LongIslandMarathon">Long Island Marathon</a><span><time>Apr 30–May 2</time><small>10K, 5K</small><b class="full">26.2</b><b>13.1</b></span></li></ul></div>
+      </div>
+    </div>
+ </section>
+ <!-- end race map -->
+ <div class="guide">
+  <section id="dates">
+    <h2>2027 New York races by month</h2>
+    <p>Road and trail races with a 2027 date, from 5Ks to marathons. Save the ones you like in <a class="play" href="https://play.google.com/store/apps/details?id=com.thundergoat.racetracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_content%3Dnew-york-top">RaceTracker, our free Android app</a>.</p>
+    <div class="table"><table>
+      <thead><tr><th>Race</th><th>2027 date</th><th>Distances</th></tr></thead>
+      <tbody>
+        <tr class="state"><th colspan="3" scope="rowgroup">January</th></tr>
+        <tr><td><a href="https://runsignup.com/Race/Events/NY/Rochester/WinterWarriorHalfMarathon">Winter Warrior Half Marathon</a> <span class="city">Rochester</span></td><td>January 9</td><td>Half, relay, quarter marathon</td></tr>
+        <tr class="state"><th colspan="3" scope="rowgroup">February</th></tr>
+        <tr><td><a href="https://runscore.runsignup.com/Race/Info/NY/Minoa/LakeEffectHalf">Lake Effect Half Marathon</a> <span class="city">Minoa</span></td><td>February 27</td><td>Two-person half, quarter marathon</td></tr>
+        <tr class="state"><th colspan="3" scope="rowgroup">March</th></tr>
+        <tr><td><a href="https://runscore.runsignup.com/Race/NY/WestPoint/FallenComradesHalfMarathon">Fallen Comrades Half Marathon</a> <span class="city">West Point</span></td><td>March 14</td><td>Half</td></tr>
+        <tr><td><a href="https://events.hakuapp.com/united-airlines-nyc-half">NYC Half</a> <span class="city">New York</span></td><td>March 21</td><td>Half</td></tr>
+        <tr><td><a href="https://runsignup.com/Race/NY/Syracuse/SyracuseHalfMarathon">Syracuse Half Marathon</a> <span class="city">Syracuse</span></td><td>March 21</td><td>Half</td></tr>
+        <tr class="state"><th colspan="3" scope="rowgroup">April</th></tr>
+        <tr><td><a href="https://nycruns.com/race/nycruns-brooklyn-experience-half-marathon">Brooklyn Experience Half Marathon</a> <span class="city">New York</span></td><td>April 25</td><td>Half</td></tr>
+        <tr><td><a href="https://runsignup.com/Race/NY/Rochester/FlowerCityChallenge">Flower City Challenge</a> <span class="city">Rochester</span></td><td>April 25</td><td>Half, 5K</td></tr>
+        <tr><td><a href="https://runsignup.com/Race/Events/NY/EastMeadow/LongIslandMarathon">Long Island Marathon</a> <span class="city">East Meadow</span></td><td>April 30 to May 2</td><td>Marathon, half, 10K, 5K</td></tr>
+        <tr class="state"><th colspan="3" scope="rowgroup">May</th></tr>
+        <tr><td><a href="https://runsignup.com/Race/CourseMaps/NY/GrandIsland/GBTCGrandIslandHalfMarathon">Grand Island Half Marathon</a> <span class="city">Grand Island</span></td><td>May 1</td><td>Half</td></tr>
+        <tr><td><a href="https://runscore.runsignup.com/Race/NY/Plattsburgh/LakeCityRunningFestival">Lake City Running Festival</a> <span class="city">Plattsburgh</span></td><td>May 1</td><td>Half, 10K, 5K</td></tr>
+        <tr><td><a href="https://runscore.runsignup.com/Race/Events/NY/Binghamton/BinghamtonBridgeRun">Binghamton Bridge Run</a> <span class="city">Binghamton</span></td><td>May 2</td><td>Half, relay, 5K</td></tr>
+        <tr><td><a href="https://hudsonvalleymarathon.com/">Hudson Valley Marathon</a> <span class="city">Highland</span></td><td>May 2</td><td>Marathon, half, 10K, 5K, 1 mile</td></tr>
+        <tr><td><a href="https://runscore.runsignup.com/Race/Events/NY/WellesleyIsland/ThousandIslandsHalfMarathon5K">Thousand Islands Half Marathon</a> <span class="city">Wellesley Island</span></td><td>May 21 and 22</td><td>Half, 10K, 5K</td></tr>
+        <tr><td><a href="https://runsignup.com/Race/Info/NY/Buffalo/BuffaloMarathon">Buffalo Marathon</a> <span class="city">Buffalo</span></td><td>May 29 and 30</td><td>Marathon, half, 5K</td></tr>
+        <tr class="state"><th colspan="3" scope="rowgroup">June</th></tr>
+        <tr><td><a href="https://racethelake.itsyourrace.com/EventSchedule.aspx?id=1781">Race the Lake Marathon</a> <span class="city">Cooperstown</span></td><td>June 5</td><td>Marathon, half, 10K, 5K</td></tr>
+        <tr><td><a href="https://www.lakeplacidmarathon.com/">Lake Placid Marathon</a> <span class="city">Lake Placid</span></td><td>June 13</td><td>Marathon, half, 10K</td></tr>
+        <tr class="state"><th colspan="3" scope="rowgroup">July</th></tr>
+        <tr><td><a href="https://www.boilermaker.com/">Boilermaker Road Race</a> <span class="city">Utica</span></td><td>July 11</td><td>15K, 5K</td></tr>
+        <tr class="state"><th colspan="3" scope="rowgroup">September</th></tr>
+        <tr><td><a href="https://runsignup.com/Race/Info/NY/Rochester/RochesterMarathon">Rochester Half Marathon</a> <span class="city">Rochester</span></td><td>September 19</td><td>Half, 5K</td></tr>
+        <tr class="state"><th colspan="3" scope="rowgroup">November</th></tr>
+        <tr><td><a href="https://www.nyrr.org/tcsnycmarathon/run-in-2027">New York City Marathon</a> <span class="city">New York</span></td><td>November 7</td><td>Marathon</td></tr>
+      </tbody></table></div>
+    <p class="small">Dates are from each race's own site or sign-up page, checked in December 2026 and January 2027. Dates can change, so check with the race before you book travel.</p>
+    <div class="save">
+      <div>
+        <h3>Found a race you like?</h3>
+        <p>Save your races in RaceTracker. You get a countdown, plus reminders for packet pickup and race morning. It's free, with no account to make.</p>
+        <a class="badge" href="https://play.google.com/store/apps/details?id=com.thundergoat.racetracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_content%3Dnew-york-dates"><img src="/assets/google-play-badge.png" alt="Get it on Google Play"></a>
+      </div>
+      <img class="shot" loading="lazy" data-shot="upcoming" alt="The next race in RaceTracker, with its date, place and a 7-day countdown">
+    </div>
+  </section>
+
+  <section id="marathons">
+    <h2>New York marathons in 2027</h2>
+    <p>These 6 races have a full marathon.</p>
+    <div class="table"><table>
+      <thead><tr><th>Marathon</th><th>2027 date</th><th>Where</th></tr></thead>
+      <tbody>
+        <tr><td>Long Island Marathon</td><td>April 30 to May 2</td><td>East Meadow</td></tr>
+        <tr><td>Hudson Valley Marathon</td><td>May 2</td><td>Highland</td></tr>
+        <tr><td>Buffalo Marathon</td><td>May 29 and 30</td><td>Buffalo</td></tr>
+        <tr><td>Race the Lake Marathon</td><td>June 5</td><td>Cooperstown</td></tr>
+        <tr><td>Lake Placid Marathon</td><td>June 13</td><td>Lake Placid</td></tr>
+        <tr><td>New York City Marathon</td><td>November 7</td><td>New York</td></tr>
+      </tbody></table></div>
+  </section>
+
+  <section id="areas">
+    <h2>Find races near you</h2>
+    <h3>New York City and Long Island</h3>
+    <p>NYC Half (March 21), Brooklyn Experience Half Marathon (April 25), Long Island Marathon (April 30 to May 2), New York City Marathon (Nov. 7).</p>
+    <h3>The Hudson Valley and Cooperstown</h3>
+    <p>Fallen Comrades Half Marathon (March 14), Hudson Valley Marathon (May 2), Race the Lake Marathon (June 5).</p>
+    <h3>Buffalo and Rochester</h3>
+    <p>Winter Warrior Half Marathon (Jan. 9), Flower City Challenge (April 25), Grand Island Half Marathon (May 1), Buffalo Marathon (May 29 and 30), Rochester Half Marathon (Sept. 19).</p>
+    <h3>Syracuse, Utica and Binghamton</h3>
+    <p>Lake Effect Half Marathon (Feb. 27), Syracuse Half Marathon (March 21), Binghamton Bridge Run (May 2), Boilermaker Road Race (July 11).</p>
+    <h3>The Adirondacks and the north</h3>
+    <p>Lake City Running Festival (May 1), Thousand Islands Half Marathon (May 21 and 22), Lake Placid Marathon (June 13).</p>
+    <h3>Nearby states</h3>
+    <p>There is a 2027 race calendar for <a href="/pennsylvania-race-calendar/">Pennsylvania</a> too, or see <a href="/race-calendars/">all states</a>. The <a href="/plan-your-race-season/">2027 season page</a> has help planning your year.</p>
+  </section>
+ </div>
+</main>
+
+<section class="app">
+  <div class="wrap feature">
+    <div class="text">
+      <div class="kicker">Plan it in RaceTracker</div>
+      <h2>Keep your whole race season in one place</h2>
+      <p class="sub">RaceTracker is a free race calendar and race log for Android. There's no account to make, and your races stay on your phone.</p>
+      <ul class="ticks">
+        <li><span class="tick">✓</span><span><b>Any distance:</b> 5K, 10K, half, marathon, or type your own, such as 8K or 10 miles.</span></li>
+        <li><span class="tick">✓</span><span><b>Considering:</b> save the races you might run, apart from the ones you've entered.</span></li>
+        <li><span class="tick">✓</span><span><b>Month and year calendars:</b> see how your races fit together.</span></li>
+        <li><span class="tick">✓</span><span><b>Notes and reminders:</b> keep parking and gear in the race's notes, and get reminders for race day and packet pickup.</span></li>
+      </ul>
+      <div style="margin-top:34px"><a class="badge" href="https://play.google.com/store/apps/details?id=com.thundergoat.racetracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_content%3Dnew-york-page"><img src="/assets/google-play-badge.png" alt="Get it on Google Play"></a></div>
+      <p class="more" style="margin:26px 0 0"><a href="/">See everything RaceTracker does</a></p>
+    </div>
+    <div class="shots">
+      <div class="phone"><img loading="lazy" data-shot="considering" alt="The Considering tab with races for January, April and October 2027"></div>
+      <div class="phone"><img loading="lazy" data-shot="calendar-year" alt="The year calendar with a marker for every race"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© 2027 RaceTracker · Made in Ohio</div>
+    <div><a href="/race-calendars/">Race calendars by state</a> · <a href="/plan-your-race-season/">2027 race calendar</a> · <a href="/ultra-race-calendar/">2027 ultra race calendar</a> · <a href="/track-race-results-android/">Track race results on Android</a> · <a href="/printable-pace-band/">Printable pace band</a> · <a href="https://racetracker.run/racetracker-privacy/">Privacy policy</a> · <a href="https://racetracker.run/racetracker-privacy/TERMS">Terms of use</a> · <a href="mailto:racetracker03@gmail.com">racetracker03@gmail.com</a></div>
+    <div style="flex-basis:100%">RaceTracker is not affiliated with or endorsed by Garmin, Strava, any race or any race registration service. Google Play and the Google Play logo are trademarks of Google LLC.</div>
+  </div>
+</footer>
+
+<script>
+  // Light is the brand-blue look with blue light screenshots; dark (the default) has green dark ones. The nav button
+  // switches between them and remembers the choice; ?theme=light or ?theme=dark in a link wins over it.
+  const toggle = document.querySelector('.theme-toggle');
+  function apply(light) {
+    if (light) document.documentElement.dataset.theme = 'light'; else delete document.documentElement.dataset.theme;
+    const mine = light ? 'blue-light' : 'green-dark', other = light ? 'green-dark' : 'blue-light';
+    document.querySelectorAll('img[data-shot]').forEach(img => {
+      const name = img.dataset.shot, phone = img.closest('.phone');
+      if (phone) phone.dataset.name = name + ' (screenshot to come)';
+      if (phone) phone.classList.remove('missing');
+      img.onerror = () => phone && phone.classList.add('missing');
+      img.src = `/screens/${img.hasAttribute('data-other-theme') ? other : mine}/${name}.jpg`;
+    });
+    toggle.setAttribute('aria-pressed', light);
+    toggle.title = toggle.ariaLabel = light ? 'Switch to dark mode' : 'Switch to light mode';
+  }
+  // A visitor who arrived on a tagged link (racetracker.run/?utm_source=instagram&...) keeps that source on the way
+  // to Play, so Play Console still credits the install to it; each button's utm_content still says which one.
+  const params = new URLSearchParams(location.search);
+  if (params.get('utm_source')) {
+    document.querySelectorAll('a.badge, a.play').forEach(a => {
+      const url = new URL(a.href), button = new URLSearchParams(url.searchParams.get('referrer') || '').get('utm_content');
+      const ref = new URLSearchParams();
+      for (const k of ['utm_source', 'utm_medium', 'utm_campaign']) if (params.get(k)) ref.set(k, params.get(k));
+      ref.set('utm_content', params.get('utm_content') || button);
+      url.searchParams.set('referrer', ref.toString());
+      a.href = url.toString();
+    });
+  }
+  const asked = params.get('theme');
+  let saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  apply((asked || saved) === 'light');
+  toggle.addEventListener('click', () => {
+    const light = !document.documentElement.dataset.theme;
+    apply(light);
+    try { localStorage.setItem('theme', light ? 'light' : 'dark'); } catch (e) {}
+    if (asked) history.replaceState(null, '', location.pathname + location.hash);   // drop ?theme, now out of date
+  });
+</script>
+<!-- Cloudflare Web Analytics: counts visits without cookies or personal data; the site's DNS stays grey-cloud for GitHub Pages -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bbf7a8657eec4d408595b7e7a396d481"}'></script>
+</body>
+</html>
