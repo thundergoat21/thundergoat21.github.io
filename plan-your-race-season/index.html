@@ -181,6 +181,17 @@
     .city { display: block; margin: 0; }
     table { font-size: 15px; } th, td { padding: 10px 12px; }
   }
+  /* Short header on phones, so the dates start higher up. */
+  @media (max-width: 620px) {
+    .hero .wrap { padding-top: 20px; padding-bottom: 18px; }
+    .hero .eyebrow { display: none; }
+    .hero h1 { font-size: 28px; margin: 0 0 6px; }
+    .hero p.lead { font-size: 15.5px; line-height: 1.4; }
+    .toc { gap: 6px; margin-top: 12px; }
+    .toc a { font-size: 13px; padding: 8px 10px; white-space: nowrap; }
+    .guide section:first-child { padding-top: 24px; }
+    .hero .date { font-size: 12.5px; margin-top: 10px; }
+  }
 </style>
 </head>
 <body>
