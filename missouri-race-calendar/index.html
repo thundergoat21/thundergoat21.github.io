@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 Missouri Race Calendar: 5K to Marathon | RaceTracker</title>
+<meta name="description" content="2027 Missouri race calendar: dates, distances and sign-up links for 12 races, from 5Ks to marathons, in St. Louis, Kansas City, Columbia, Jefferson City, Lake Ozark and more.">
+<link rel="canonical" href="https://racetracker.run/missouri-race-calendar/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RaceTracker">
+<meta property="og:url" content="https://racetracker.run/missouri-race-calendar/">
+<meta property="og:title" content="2027 Missouri Race Calendar: 5K to Marathon">
+<meta property="og:description" content="2027 Missouri race calendar: dates, distances and sign-up links for 12 races, from 5Ks to marathons, in St. Louis, Kansas City, Columbia, Jefferson City, Lake Ozark and more.">
+<meta property="og:image" content="https://racetracker.run/assets/link-preview-missouri.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="2027 Missouri race calendar, with RaceTracker on two phones showing upcoming races and a year calendar.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "2027 Missouri Race Calendar: 5K to Marathon",
+  "description": "2027 Missouri race calendar: dates, distances and sign-up links for 12 races, from 5Ks to marathons, in St. Louis, Kansas City, Columbia, Jefferson City, Lake Ozark and more.",
+  "image": "https://racetracker.run/assets/link-preview-missouri.jpg",
+  "datePublished": "2027-01-01",
+  "dateModified": "2027-01-01",
+  "author": { "@type": "Organization", "name": "RaceTracker", "url": "https://racetracker.run/" },
+  "mainEntityOfPage": "https://racetracker.run/missouri-race-calendar/"
+}
+</script>
+<style>
+  /* Two looks for the same page: dark with a green accent (default) and light in the brand blue.
+     ?theme=light picks the second; the screenshots switch with it (see the script at the end; same look as the home page). */
+  :root {
+    --bg: #06120C; --bg2: #0B1F15; --surface: rgba(24, 52, 38, 0.72); --line: rgba(255,255,255,0.09);
+    --text: #E8F1EB; --muted: #A9C2B2; --faint: #6F8C7A;
+    --accent: #35CD67; --accent-ink: #04200D; --accent-soft: rgba(53,205,103,0.14);
+    --gold: #FFC93C; --gold-ink: #2A1E00;
+    --hero-a: #0A2C1B; --hero-b: #1C6B3F; --glow: rgba(53,205,103,0.35);
+    --phone: #0D1A13; --shadow: 0 30px 70px rgba(0,0,0,0.55);
+  }
+  [data-theme="light"] {
+    --bg: #F3F7FD; --bg2: #E8F0FB; --surface: rgba(255,255,255,0.85); --line: rgba(11,47,108,0.10);
+    --text: #0B1D3A; --muted: #42597C; --faint: #7A8DAB;
+    --accent: #1F5FBF; --accent-ink: #FFFFFF; --accent-soft: rgba(31,95,191,0.10);
+    --gold: #FFC93C; --gold-ink: #2A1E00;
+    --hero-a: #0B2F6C; --hero-b: #2A7DE7; --glow: rgba(255,201,60,0.35);
+    --phone: #F7F9FC; --shadow: 0 30px 70px rgba(11,47,108,0.28);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: "Segoe UI", Roboto, system-ui, sans-serif; line-height: 1.55; }
+  a { color: inherit; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+
+  /* Nav */
+  nav { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(14px); background: color-mix(in srgb, var(--bg) 78%, transparent); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; align-items: center; gap: 28px; height: 68px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 19px; text-decoration: none; }
+  .brand img { width: 34px; height: 34px; border-radius: 9px; }
+  .brand .tagline { font-weight: 500; color: var(--muted); white-space: nowrap; }
+  nav .links { display: flex; gap: 22px; margin-left: auto; font-size: 15px; color: var(--muted); }
+  nav .links a { text-decoration: none; }
+  nav .links a:hover { color: var(--text); }
+  /* Light/dark switch: shows the sun in dark mode (to go light) and the moon in light mode. */
+  .theme-toggle { display: grid; place-items: center; width: 40px; height: 40px; flex: none; border-radius: 50%; cursor: pointer;
+    background: var(--surface); border: 1px solid var(--line); color: var(--text); transition: transform .15s; }
+  .theme-toggle:hover { transform: rotate(-15deg); }
+  .theme-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .theme-toggle svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .theme-toggle .moon { display: none; }
+  [data-theme="light"] .theme-toggle .sun { display: none; }
+  [data-theme="light"] .theme-toggle .moon { display: block; }
+
+  /* Google's official badge (en_badge_web_generic.png); its transparent edge is the clear space the guidelines ask for. */
+  .badge { display: inline-block; line-height: 0; transition: transform .15s; }
+  .badge:hover { transform: translateY(-2px); }
+  .badge img { height: 78px; width: auto; margin: -12px; }
+  .badge.small img { height: 54px; margin: -8px; }
+
+  /* Hero */
+  .hero { position: relative; overflow: hidden; background: linear-gradient(135deg, var(--hero-a), var(--hero-b)); color: #fff; }
+  .hero::before { content: ""; position: absolute; inset: 0; background:
+      radial-gradient(circle at 80% 20%, var(--glow), transparent 45%),
+      radial-gradient(circle at 10% 90%, rgba(255,255,255,0.08), transparent 40%); }
+  .eyebrow { display: inline-flex; gap: 8px; align-items: center; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.2); border-radius: 99px; padding: 6px 14px; font-size: 14px; font-weight: 600; }
+  .eyebrow .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
+  .hero h1 { font-size: 64px; line-height: 1.02; margin: 22px 0 18px; letter-spacing: -0.02em; }
+  .hero h1 em { font-style: normal; color: var(--gold); }
+  .hero p.lead { font-size: 20px; color: rgba(255,255,255,0.86); margin: 0 0 30px; max-width: 540px; }
+  /* Phone frame */
+  .phone { background: var(--phone); border-radius: 34px; padding: 9px; box-shadow: var(--shadow), 0 0 0 1px rgba(255,255,255,0.08); }
+  .phone img { display: block; width: 100%; border-radius: 26px; aspect-ratio: 540 / 1127; object-fit: cover; object-position: top; background: #111; }
+  .phone.missing img { visibility: hidden; }
+  .phone.missing { position: relative; }
+  .phone.missing::after { content: attr(data-name); position: absolute; inset: 9px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px;
+    border: 2px dashed var(--faint); border-radius: 26px; color: var(--faint); font-size: 14px; }
+
+  /* Sections */
+  section { padding: 96px 0; }
+  section.alt { background: var(--bg2); }
+  .kicker { color: var(--accent); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 13px; }
+  h2 { font-size: 42px; line-height: 1.1; margin: 10px 0 16px; letter-spacing: -0.015em; }
+  h3 { font-size: 20px; margin: 0 0 6px; }
+  .sub { font-size: 18px; color: var(--muted); max-width: 640px; margin: 0; }
+  .center { text-align: center; }
+  .center .sub { margin: 0 auto; }
+
+  .feature { display: grid; grid-template-columns: 1fr 1.1fr; gap: 70px; align-items: center; }
+  .feature.flip > .text { order: 2; }
+  .feature ul.ticks { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 14px; }
+  .feature ul.ticks li { display: grid; grid-template-columns: 26px 1fr; gap: 10px; color: var(--muted); }
+  .feature ul.ticks li b { color: var(--text); font-weight: 600; }
+  .tick { width: 22px; height: 22px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; font-size: 13px; font-weight: 800; margin-top: 2px; }
+  .shots { display: flex; gap: 22px; justify-content: center; align-items: flex-start; }
+  .shots .phone { width: 250px; }
+  .shots .phone:nth-child(2) { margin-top: 60px; }
+  .caption { text-align: center; font-size: 14px; color: var(--faint); margin-top: 10px; }
+  /* Final CTA and footer */
+  .final { text-align: center; background: linear-gradient(135deg, var(--hero-a), var(--hero-b)); color: #fff; border-radius: 32px; padding: 70px 30px; position: relative; overflow: hidden; }
+  .final h2 { font-size: 48px; }
+  .final p { color: rgba(255,255,255,0.86); font-size: 19px; margin: 0 0 30px; }
+  .final img.icon { width: 84px; height: 84px; border-radius: 22px; box-shadow: 0 12px 30px rgba(0,0,0,0.35); margin-bottom: 18px; }
+  footer { padding: 50px 0 60px; color: var(--faint); font-size: 14px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; }
+  footer a { color: var(--muted); }
+
+
+  /* Guide */
+  .hero .wrap { position: relative; padding-top: 64px; padding-bottom: 64px; }
+  .hero h1 { font-size: 60px; line-height: 1.04; margin: 20px 0 16px; letter-spacing: -0.02em; max-width: 820px; }
+  .hero h1 em { font-style: normal; color: var(--gold); }
+  .hero p.lead { font-size: 20px; color: rgba(255,255,255,0.88); margin: 0; max-width: 680px; }
+  .hero .date { font-size: 14px; color: rgba(255,255,255,0.75); margin: 20px 0 0; }
+  .guide { max-width: 820px; margin: 0 auto; }
+  .guide section { padding: 56px 0 0; scroll-margin-top: 60px; }
+  .guide p, .guide li { font-size: 17.5px; color: var(--muted); }
+  .guide b { color: var(--text); font-weight: 600; }
+  .guide h2 { font-size: 34px; }
+  .guide h3 { margin: 30px 0 8px; }
+  .guide li { margin-bottom: 10px; }
+  .guide section > h3:first-child { font-size: 24px; margin-top: 0; }
+  .guide h2 + h3 { font-size: 24px; margin-top: 18px; }
+  .guide a:not(.badge), .more a { color: var(--accent); }
+  .toc { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+  .toc a { font-size: 14px; text-decoration: none; background: rgba(0,0,0,0.18); border: 1px solid rgba(255,255,255,0.2); border-radius: 99px; padding: 7px 14px; }
+  .table { overflow-x: auto; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); margin: 22px 0 12px; }
+  table { border-collapse: collapse; width: 100%; font-size: 16px; }
+  th, td { text-align: left; padding: 12px 18px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tr:last-child td { border-bottom: 0; }
+  th { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
+  td { color: var(--muted); } td:first-child { color: var(--text); font-weight: 600; }
+  .city { color: var(--faint); font-weight: 400; margin-left: 8px; }
+  .state th { background: var(--accent-soft); color: var(--text); text-transform: none; letter-spacing: 0; font-size: 16px; }
+  .note { display: block; color: var(--muted); font-size: 14px; font-weight: 400; }
+  .guide .small { font-size: 14.5px; }
+  /* The app prompt after the race dates. The picture is the next-race card cut out of the "upcoming" screenshot. */
+  .save { display: grid; grid-template-columns: 1fr 300px; gap: 28px; align-items: center; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 18px; padding: 26px 28px; margin: 34px 0 0; }
+  .guide .save h3 { font-size: 22px; margin: 0 0 6px; }
+  .guide .save p { margin: 0 0 20px; }
+  .save .shot { display: block; width: 100%; aspect-ratio: 540 / 212; object-fit: cover; object-position: 0 20.3%; clip-path: inset(3% 3.7% 3% 3.7% round 12px); transform: scale(1.07); }
+  .app { padding: 90px 0 96px; }
+  @media (max-width: 880px) {
+    nav .links { display: none; }
+    .theme-toggle { margin-left: auto; }
+    .brand { font-size: 15px; line-height: 1.2; gap: 8px; }
+    .brand img { width: 30px; height: 30px; }
+    nav .wrap { gap: 10px; padding: 0 16px; }
+    .badge.small img { height: 46px; margin: -7px; }
+    .hero h1 { font-size: 42px; }
+    .guide h2, h2 { font-size: 29px; }
+    .feature { grid-template-columns: 1fr; gap: 44px; }
+    .feature > * { min-width: 0; }
+    .shots { gap: 14px; }
+    .shots .phone { width: 47%; max-width: 250px; border-radius: 24px; padding: 6px; }
+    .shots .phone img { border-radius: 19px; }
+    .shots .phone:nth-child(2) { margin-top: 36px; }
+    .final h2 { font-size: 34px; }
+    .save { grid-template-columns: 1fr; gap: 20px; padding: 22px 20px; } .save .shot { order: -1; }
+    .city { display: block; margin: 0; }
+    table { font-size: 14.5px; } th, td { padding: 10px 8px; overflow-wrap: anywhere; } #marathons td + td { overflow-wrap: normal; } th { font-size: 12px; letter-spacing: 0; }
+    th, td { width: 28%; } th:first-child, td:first-child { width: 44%; }
+  }
+  /* Short header on phones, so the dates start higher up. */
+  @media (max-width: 620px) {
+    .hero .wrap { padding-top: 20px; padding-bottom: 18px; }
+    .hero .eyebrow { display: none; }
+    .hero h1 { font-size: 28px; margin: 0 0 6px; }
+    .hero p.lead { font-size: 15.5px; line-height: 1.4; }
+    .toc { gap: 6px; margin-top: 12px; }
+    .toc a { font-size: 13px; padding: 8px 10px; white-space: nowrap; }
+    .guide section:first-child { padding-top: 24px; }
+    .hero .date { font-size: 12.5px; margin-top: 10px; }
+  }
+  /* Race map */
+  .racemap { padding: 56px 0 0; scroll-margin-top: 60px; }
+  .racemap h2 { font-size: 34px; }
+  .mapgrid { display: grid; grid-template-columns: 1fr 460px 1fr; gap: 26px; align-items: start; margin-top: 28px; }
+  .mapgrid figure { margin: 0; position: sticky; top: 88px; text-align: center; }
+  .mapgrid svg { display: block; width: 100%; height: auto; }
+  .mapgrid .land { fill: #2E9A5B; stroke: #BFEBD0; stroke-width: 2.5; stroke-linejoin: round; }
+  .mapgrid .county { fill: none; stroke: #06180F; stroke-opacity: .22; stroke-width: .8; }
+  [data-theme="light"] .mapgrid .land { fill: #5B9BEA; stroke: #1F5FBF; }
+  .mapgrid circle { fill: var(--gold); stroke: #06120C; stroke-width: 1.6; }
+  .mapgrid svg a:hover circle, .mapgrid svg a:focus-visible circle { fill: #fff; }
+  .mapgrid svg text { font: 800 13px "Segoe UI", Roboto, system-ui, sans-serif; fill: #2A1E00; text-anchor: middle; }
+  .mapgrid figcaption { font-size: 14.5px; line-height: 1.9; color: var(--muted); margin-top: 14px; }
+  .mapgrid figcaption a { color: var(--accent); }
+  .mapgrid b { font-size: 12.5px; font-weight: 800; line-height: 1.5; border-radius: 6px; padding: 0 5px; background: #BFEBD0; color: #04200D; }
+  .mapgrid b.full { background: var(--gold); color: var(--gold-ink); }
+  .stops { display: grid; gap: 12px; }
+  .stop { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; scroll-margin-top: 84px; }
+  .stop:target { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+  .stop h3 { display: flex; align-items: center; gap: 9px; font-size: 17px; margin: 0; color: var(--accent); }
+  .stop h3 i { font: 800 13px/24px "Segoe UI", Roboto, system-ui, sans-serif; width: 24px; text-align: center; border-radius: 50%; background: var(--gold); color: var(--gold-ink); }
+  .stop ul { list-style: none; margin: 0; padding: 0; }
+  .stop li { margin-top: 8px; line-height: 1.35; }
+  .stop li a { font-weight: 600; font-size: 15.5px; text-decoration: none; }
+  .stop li a:hover { text-decoration: underline; }
+  .stop li span { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; font-size: 14px; color: var(--muted); }
+  .stop time { color: var(--text); white-space: nowrap; }
+  .stop small { font-size: 13px; }
+  /* A wide state: the map across the top, the cities in three columns below. */
+  .mapgrid.wide { grid-template-columns: 1fr 1fr 1fr; }
+  .mapgrid.wide figure { grid-column: 1 / -1; position: static; width: 100%; max-width: 680px; margin: 0 auto; }
+  @media (max-width: 1100px) {
+    .mapgrid:not(.wide) { grid-template-columns: 1fr 1fr; }
+    .mapgrid:not(.wide) figure { grid-column: 1 / -1; order: -1; position: static; width: 100%; max-width: 480px; margin: 0 auto; }
+  }
+  @media (max-width: 820px) { .mapgrid.wide { grid-template-columns: 1fr; gap: 12px; } }
+  @media (max-width: 620px) { .racemap h2 { font-size: 29px; } .mapgrid:not(.wide) { grid-template-columns: 1fr; gap: 12px; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/icon.png" alt=""><span>RaceTracker: <span class="tagline">Race Calendar</span></span></a>
+    <div class="links">
+      <a href="/race-calendars/">Race calendars</a><a href="/#plan">Plan</a><a href="/#results">Results</a><a href="/#history">Race history</a><a href="/#pro">Pro</a><a href="/#faq">FAQ</a>
+    </div>
+    <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+    </button>
+    <a class="badge small" href="https://play.google.com/store/apps/details?id=com.thundergoat.racetracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_content%3Dmissouri-nav"><img src="/assets/google-play-badge.png" alt="Get it on Google Play"></a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow"><span class="dot"></span>5K to marathon</span>
+    <h1><em>2027 Missouri race calendar</em></h1>
+    <p class="lead">Dates, distances and sign-up links for 12 races across Missouri, month by month.</p>
+    <div class="toc"><a href="#map">Race map</a><a href="#dates">Races by month</a><a href="#marathons">Marathons</a><a href="#areas">Races near you</a></div>
+    <p class="date">Updated January 1, 2027</p>
+  </div>
+</header>
+
+<main class="wrap">
+ <!-- race map: made by webmap.js from the month table below -->
+ <section id="map" class="racemap">
+    <h2>2027 Missouri race map</h2>
+    <p class="sub">All 12 races on this page, city by city. Tap a number to see that city's races.</p>
+    <div class="mapgrid">
+      <div class="stops">
+      <div class="stop" id="city-kansas-city"><h3><i>1</i>Kansas City</h3><ul><li><a href="https://runscore.runsignup.com/Race/MO/KansasCity/rocktheparkway">Rock the Parkway</a><span><time>Apr 10</time><small>5K</small><b>13.1</b></span></li><li><a href="https://runsignup.com/Race/MO/KansasCity/GarminKansasCityMarathon">Kansas City Marathon</a><span><time>Oct 30</time><small>10K, 5K</small><b class="full">26.2</b><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-columbia"><h3><i>2</i>Columbia</h3><ul><li><a href="https://runscore.runsignup.com/Race/MO/Columbia/heartofamericamarathon">Heart of America Marathon</a><span><time>Sep 6</time><small>relay</small><b class="full">26.2</b></span></li></ul></div>
+      <div class="stop" id="city-jefferson-city"><h3><i>3</i>Jefferson City</h3><ul><li><a href="https://runscore.runsignup.com/Race/Info/MO/JeffersonCity/CapitalCityRace">Capital City Race</a><span><time>May 8</time><small>10K, 5K</small><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-lake-ozark"><h3><i>4</i>Lake Ozark</h3><ul><li><a href="https://runscore.runsignup.com/Race/Events/MO/LakeOzark/bridgeanddam">Bridge and Dam Half Marathon</a><span><time>Apr 10</time><small>10K, 5K</small><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-willard"><h3><i>5</i>Willard</h3><ul><li><a href="https://ultrasignup.com/register.aspx?did=144814">Frisco Railroad Run</a><span><time>Apr 24</time><small>50 miles, 50K, 8K</small><b class="full">26.2</b><b>13.1</b></span></li></ul></div>
+      </div>
+      <figure>
+      <svg viewBox="0 0 480 428" role="group" aria-label="Map of Missouri with 9 numbered race cities">
+        <path class="land" d="M87.8 206L87.8 198.1L88 174.9L88 165.2L88 147.7L88 141.5L88.5 137.4L84.2 137.6L83 135.2L80.7 136.4L77.2 135.6L76.5 133.7L72.2 132.2L73 130.1L68.4 126.1L66.9 120L69.2 118.1L65.9 117.4L62.9 114.3L61.4 111.9L57.4 109.5L57.2 107.3L53.4 104.1L53.1 100.5L57.4 98.6L56.9 96.8L58.7 92.3L62.4 90.9L63.7 85.2L66.9 87L69.5 86.5L69.7 82.8L66.7 84L65.9 81.3L68.9 80.6L69.2 78.5L64.7 74.6L65.7 72.5L61.2 71.6L57.7 74.6L51.1 73.5L49.9 70.8L46.6 71.2L46.4 67.9L43.1 67.1L39.1 62.5L31.3 58.2L33.3 52.2L27.3 46.4L26.8 40.5L22 39.2L21.8 39L22 36.6L17.5 34.6L14.5 26.2L14.8 23.2L12 20.6L11.8 17.5L15 14.3L12.3 12.9L11 15.9L7 15.2L7.3 10.4L34.6 10.9L46.6 11L66.7 11.3L86.3 11.6L97.5 11.7L114.3 11.6L129.4 11.4L146.2 11.1L161.5 10.9L174.3 10.9L193.6 10.6L220.4 10L225.7 10L245.8 9.3L257.8 9L274.4 8.6L289.2 7.9L290.2 9.3L292.4 13.3L296.9 14.4L296.7 17.1L300.7 21.5L303.2 21.7L303.5 25.9L306.2 28.3L311 28.9L309 30.2L305.7 37.8L305.5 40.4L305 44.7L304.2 46.7L305.7 59.3L309.7 67.4L311 69L309 74.1L310.2 77L314 79.6L314.7 84L314.2 86.4L318.8 90.6L324.5 96.6L327.8 98.3L329.8 103L333 103.6L335.8 109.4L339.8 113.5L344.6 116L354.6 124L359.6 131.7L360.4 137.8L362.4 143.8L360.1 146.5L362.9 153L363.6 157.4L366.2 161.3L369.2 163.3L371.9 162.7L374.7 160.3L376.9 155.2L378.4 154.5L381.7 154.9L388.5 158.4L390.7 158.4L392.5 158.7L402 165L401.8 168.9L398.5 171.8L395.2 176.3L397.3 181.9L397.3 186.2L392 193.3L391.7 194.2L389.5 202.7L386.2 206.1L384.2 210.3L384 216.3L385.2 221.6L389.7 225.5L392.5 229.3L395.5 232.8L401 235.1L403.8 239.2L405.8 239.2L410 243.8L414.1 243.3L414.8 245.3L411.8 247.2L414.3 251.8L416.8 252.2L420.8 249L424.1 251.2L424.3 253.4L428.1 254.3L432.9 258.2L433.4 262.7L436.9 262.9L439.1 266.2L443.9 268L444.4 274L446.7 276.6L443.4 278.9L443.4 279.2L443.9 282L450.4 294.3L449.4 299.1L445.9 299.9L443.7 304.3L445.7 307.3L447.9 308.3L447.7 311.9L450.9 318.6L453.7 322.1L453.4 326.1L458.2 328.9L461.2 330.3L462 328.4L458.2 324.9L461.7 324L466 328.3L468 332.3L470.7 331.3L473 334.7L470.2 343.3L467.7 344L467.5 346.9L471.2 348.9L471 351.8L467 351.6L466 355L468.2 357.7L467.7 360.8L465 367.1L461.7 368.4L456.9 362.5L453.9 363.5L450.7 374.3L448.7 377.4L445.4 376.9L445.9 374.5L447.4 371.6L446.2 367.8L440.9 367.7L439.9 370L442.2 374.4L443.7 376.1L441.9 381L444.4 385.5L441.9 388.8L437.1 388.4L437.1 391.2L442.4 394.2L442.7 396.3L438.9 397.4L431.4 396.2L430.6 397.8L435.9 402.3L438.6 405.4L437.9 408.1L432.4 411.2L431.6 416.9L428.6 418.7L412.8 418.9L390 419.1L383.7 419.2L387.7 410.7L393.5 406.3L394.7 402.3L396.8 400.9L401.3 398.4L402 395.1L404.3 394.5L405.5 384.4L400 381L400.8 379.8L399.5 374.4L394.7 374.4L369.7 374.3L355.1 374.3L331.3 374.4L311.7 374.5L308.7 374.4L293.2 374.3L261.8 374.3L259.8 374.3L233.2 374.3L216.4 374.4L210.7 374.4L179.8 374.4L178.3 374.3L159.5 374.3L139.9 374.3L125.1 374.3L87.3 374.3L87.3 359.3L87.3 350.5L87.3 329.8L87.3 324.6L87.5 299.6L87.5 297.3L87.5 271.5L87.3 269.8L87.8 237.3L87.8 235.3L87.8 206Z"/><path class="county" d="M87.3 350.5L125.6 352.1L125.9 353L125.1 374.3M158 320.9L158.2 304.6L156.7 304.6L157 291.6L187.6 292.5L195.4 292.7L195.4 286.3L210.7 286.6L222.2 286.8L221.9 306.2L222.9 306.2L222.4 323.8L207.1 323.4L207.1 322.1L195.9 321.8L196.1 305.6L195.1 305.6L195.4 292.7M311 177.4L306.2 177.1L301.9 180.4L295.4 178L294.9 178L295.9 146.4L296.2 138.4L311.5 138.9L322 139.2L321.8 152.2L327 152.3L327 157.6L332.5 157.7L332.3 163L343.1 163.1L342.6 191.9L339.6 190.6L336.3 186.4L330.8 187.4L324.3 185.3L324.3 183.4L318 177.6L314.5 178.3L311 177.4L311.2 165.4L321.8 165.5L321.8 152.2M207.1 323.4L206.6 346.7L179.1 346L176.5 345.9L176.8 330.3L157.7 330L158 320.9L195.9 321.8M196.1 178.9L195.6 193.5L180.1 192.9L180.1 195.5L164.5 195L164.8 191.1L165 178.8L166 161.6L165.8 158L165.8 156.7L196.9 158L197.1 154.1L204.9 145.8L206.4 149.7L210.7 153.2L214.9 154.1L220.2 153L228.7 154.5L231.2 154.2L235.5 158.5L227.2 178.8L227.2 180.1L211.7 179.7L196.1 178.9L196.9 158M210.7 286.6L211.2 265.5L210.2 265.5L210.4 249.9L227 250.2L228.5 254.8L232 258.4L235.2 256L238.7 256.3L241.8 253.2L241.5 266.1L252.8 272L252.8 275.9L252.8 287.6L222.2 286.8M147.5 81.7L116.1 81.3L116.4 59.5L115.3 59.5L115.3 50.3L147 50.7L147.2 66.1L175 65.4L175 88.9L181.8 88.9L180.3 90.9L182.1 96.1L181.1 96.8L147.5 97.2L147.5 81.7L147.2 66.1M87.5 271.5L125.4 272.7L125.4 277.9L124.9 298.6L87.5 297.3M87.3 324.6L126.4 325.4L126.1 335.8L125.6 352.1M159.5 374.3L160.2 345.7L157.5 345.6L157.7 336.5L157.7 330M179.1 346L178.3 374.3M274.4 8.6L273.9 35.7L246 35.6L245.8 31.7L245.8 9.3M125.4 272.7L125.4 262.4L125.9 249.5M156.5 255.8L156.2 263.6L157.7 263.6L157.5 278.7L125.4 277.9M195.6 193.5L195.1 217.2L194.6 224L196.4 224.1L195.9 235.1L165.3 234.1L164.8 248.3L160.7 248.3L160.2 256L156.5 255.8L143.7 255.4L143.9 250.2L125.9 249.5L126.4 237.4L127.1 221.6L161.5 222.7L163.8 222.2L164.8 200.8L164.5 195M222.4 323.8L252.8 324.4L264.1 324.7L263.6 348L262.3 348L216.9 346.9L206.6 346.7M268.8 239.7L272.6 239.8L277.6 236.1L295.9 236.1L296.2 227L303 227.1L303.5 227.1L303.2 259.4L318.8 259.6L318.5 267.4L329.5 267.6L329.3 277.3L318.3 276.9L318.3 284.7L325.5 285L325.3 292.7L294.9 292L287.4 291.9L287.4 276.4L283.6 276.3L283.9 259.2L303.2 259.4M325.3 292.7L328 292.8L327.8 301.9L329 301.8L329 307L331.5 307L331.3 311.9L334.1 311.6L335.3 315.2L337.8 314.6L339.1 317L338.8 321.2L332.8 322L325 322L324.5 340.1L294.2 339.6L294.4 325.4L294.9 307.5L294.9 292M210.4 32L222.4 32L245.8 31.7M246 35.6L246.3 59.2L211.2 59.2L210.4 59.2M241.8 253.2L242 238.8L257.3 239.2L268.8 239.7L268.3 276L252.8 275.9M329.5 267.6L330 263.7L333.3 263.8M364.9 264.2L364.9 272.4L372.7 272.4L371.9 276.4L371.7 301.4L371.7 305.4L358.6 305.6L357.4 305.6L357.6 296.5L356.1 296.5L356.4 276L341.1 275.9L333 277.3L329.3 277.3M116.1 85.2L116.1 81.3M147.5 97.2L147.5 104.9L116.1 104.7M412.8 418.9L412.8 384.1L427.4 384.4L428.9 380.7L432.6 383.1L437.1 382.1L441.9 386.7L441.9 388.8M281.4 67.2L309.7 67.4M318.8 90.6L290.2 90.4L290.2 93L280.9 93M88.5 85.1L116.1 85.2L116.1 104.7L115.9 111.1L88.5 110.9L88.5 104.4L88.5 85.1L88.5 78.6L88.3 59.1L107.6 59.1L115.3 59.5M342.6 191.9L347.6 192.5L355.9 187.7L358.9 183.7L358.6 199.1L358.6 203.7L356.6 214.3L355.6 222.5M333.6 222.5L355.6 222.5L362.4 231.5L365.4 233.8L364.9 264.2L348.9 264.3L333.3 263.8L333.6 252.2L333.6 222.5L314.5 222.5L314.5 221.9L314.5 178.3M124.9 298.6L124.6 303.8L126.9 303.9L126.4 325.4M252.8 287.6L252.5 307L252.8 324.4M268.3 276L283.6 276.3M294.4 325.4L264.1 324.7M372.7 272.4L399.8 272.6L399.8 276.5L400.3 281.5L399.8 301.9L394.7 301.7L371.7 301.4M147.5 104.9L147.5 133.1L141.7 132.4L137.7 135.2L134.7 135.6L133.2 138.8L131.4 138L133.2 135.3L131.9 133.3L128.6 134.5L128.9 137.9L126.1 139.6L123.1 138.8L121.1 136.3L117.4 135.3L118.6 132.7L115.6 133.1L115.9 111.1M181.8 88.9L194.6 88.7L210.4 89.3L222.2 89.4L221.9 97.2L221.7 97.4L220.9 122.9L215.2 121L210.9 131.4L207.6 131.8L203.4 126.4L203.1 123.8L197.4 123.3L193.1 117.4L192.3 114.5L185.6 112.3L184.6 109.5L182.1 110.6L180.6 105.4L181.8 102.7L181.1 96.8M242 238.8L234.2 238.6L229.2 232.1L228 225.5L225.5 225.4L225.5 221.7L221.7 220.9L222.2 209.6L226 209.6L226.7 202.3L235.7 202.5L242 202.7L241.8 210.2L250.5 210.6L252.8 211.9L256.8 210.8L256.6 214.6L256.6 226.2L257.6 226.3L257.3 239.2M392 193.3L389.2 190.6L387.7 187.2L389 182.2L392.5 176.7L398.5 171.8M359.6 131.7L327.3 131.4L327.3 139.2L322 139.2M311.5 138.9L309.5 123.2L308 111.5L326 98.3L327.8 98.3M294.9 178L289.4 177.7L287.2 179.6L282.9 180.1L278.9 182.1L274.1 187.4L269.6 189.8L265.8 191L258.6 188.8L256.1 186.7L254.8 183.4L255.3 177L258.8 172.5L260.8 168.1L259.1 163.6L259.6 156.6L261.3 149.5L261.1 145.8L262.6 145.9L295.9 146.4M309.5 123.2L289.9 122.7L289.9 121.4L290.4 98.2L290.2 93M147.5 133.1L150.7 133.2L155 129.5L159.5 130.2L161.2 132.1L166 131.7L166 126.4L167 125.5L165.8 156.7M165.8 158L142.2 157.1L141.9 159.7L122.6 159L123.1 138.8M256.6 214.6L268.6 214.9L279.9 214.5L295.2 215L295.2 227L296.2 227M256.8 210.8L256.8 207.6L262.3 204.9L258.6 199.4L262.1 199.9L267.3 199.1L269.6 196.1L268.6 193.9L269.6 189.8M295.4 178L295.2 215M456.9 362.5L453.7 356.1L449.9 352.3L446.2 344.6L443.7 341.3L444.9 338.1L447.4 338.1L447.4 335.4L449.9 335.5L451.2 332.9L453.7 332.8L453.7 330.2L458.2 328.9M88 141.5L94 138.3L96.8 138.6L98.3 140.8L102.6 136.7L103.3 134.3L104.8 137L110.3 130.5L112.6 130.5L115.6 133.1M122.6 159L122.1 166.5L96.3 165.7L88 165.2M195.1 217.2L196.4 216.4L199.4 219.1L201.1 223.9L203.1 220.3L205.1 221L203.1 223.1L216.9 223.8L217.4 221.7L221.7 220.9M210.4 249.9L195.4 249.3L195.9 235.1M443.7 341.3L431.6 342.2L432.1 336.5L429.9 333.9L429.6 330.6L424.8 321.9L426.3 318.5L429.6 317.2L431.9 312.1L436.6 310.2L436.6 308.9L445.7 307.3M193.1 117.4L190.6 117.9L188.8 115.5L186.3 115.8L187.1 119L184.3 122.4L182.6 121.5L181.1 123.9L177.3 124L177 129.3L172.8 131.4L171.8 127.8L167 125.5M46.6 11L46.6 19.9L48.1 19.9L48.1 39.3L21.8 39M88.3 59.1L88.3 51.3L88.8 28.1L115.6 28.3L115.3 50.3M69.2 78.5L88.5 78.6M88.5 104.4L53.4 104.1M262.6 145.9L263.1 130.2L248.3 129.7L248.5 120.7L264.1 121.3L289.9 121.4M164.8 191.1L126.1 190.1L122.1 190L122.4 182.2L121.6 182.2L122.1 166.5M399.8 276.5L419.8 276.3L419.6 310.2L419.3 318.5L412.8 318.3L412.8 324.8L410.3 326.1L402.3 326.1L402.3 322.1L394.5 322L394.7 301.7M338.8 321.2L342.8 321L342.6 324.9L355.6 325.2L359.1 325.3L358.9 329.7L361.4 332.3L362.6 336.2L363.9 340.1L363.6 346.5L347.3 346.3L332 345.4L324.5 345.2L324.5 340.1M231.2 154.2L230.7 151.7L234.5 143.7L240.3 129.5L248.3 129.7M254.8 183.4L245 179.9L246.3 177.9L242.8 174.8L241.8 172.6L243.8 168.6L239.2 166L235.5 158.5M399.8 272.6L402.3 269.9L410 256.5L414.3 251.8M443.4 279.2L438.6 278.6L437.9 276L436.1 277.3L429.1 276.3L427.6 277.2L423.8 276L419.8 276.3M163.8 222.2L165.8 222.9L165.3 234.1M363.6 157.4L362.4 159.1L359.4 158.2L353.9 159.5L353.6 162.5L345.3 161.6L345.3 161.6L344.8 161.7L344.8 161.7L344.3 161.7L344.3 161.7L343.1 163.1M87.8 198.1L108.8 198.7L112.6 200.6L114.8 199.8L118.4 201L124.6 200.1L125.9 200.8L125.4 221.6L127.1 221.6M126.4 237.4L122.9 237.3L119.6 235.6L113.8 238.3L113.8 236.1L87.8 235.3M88.5 137.4L88.5 110.9M220.4 10L222.4 12.6L221.4 15.5L222.9 18.1L220.7 22.8L223.7 26.2L222.4 27.4L222.4 32M174.8 28.5L210.7 28.2L210.4 32L210.4 59.2L175 59.6L174.8 38.8L174.8 28.5L174.3 10.9M305.5 40.4L273.9 39.6L273.9 35.7M242.8 174.8L235.7 202.5M226.7 202.3L211.4 187.5L211.7 179.7M146.2 11.1L146.2 20.5L147 20.4L147.2 39L147 50.7M115.6 28.3L115.6 20.7L114.3 20.7L114.3 11.6M303 227.1L302.7 221.9L314.5 221.9M261.8 374.3L262.3 348M294.2 339.6L294.2 348.6L293.2 348.6L292.7 363.1L293.2 374.3M126.1 190.1L125.9 200.8M358.6 305.6L358.6 314.9L355.6 317.4L355.6 325.2M88.8 28.1L88 28.1L88 20.4L86.5 20.4L86.3 11.6M221.9 97.2L249.3 97.7L248.5 120.7M240.3 129.5L220.9 122.9M88.3 51.3L57.7 51L56.2 49.1L55.7 39.3L48.1 39.3M358.9 183.7L363.6 179.4L372.4 179.5L372.9 175.5L375.7 173.7L379.2 166.9L384.7 166.9L387 161.7L389.2 161.6L392.2 164.8L397.3 167.8L400.3 166.8L401.8 168.9M386.2 206.1L386.5 200.2L381.2 200L381.7 196L368.7 196L367.2 198.7L363.9 198L362.6 200.9L361.4 198.7L358.6 199.1M394.7 374.4L396.8 370.3L397 366.4L399.8 362.6L412.8 362.7L413.3 370.1L412.8 384.1M412.8 362.7L430.9 362.9L431.1 352.8L430.6 342.2L431.6 342.2M332 345.4L331.3 374.4M402.3 269.9L399.3 267.4L396 270.1L377.9 251.4L387.5 242.3L381 236.9L387 232.3L389.5 232.8L392.5 229.3M273.6 67L273.9 39.6M399.8 362.6L400.3 356.7L395.8 350L396.3 347.2L395 343.7L392 340.4L392 336.6L394.5 335.4L397 330.3L399.5 329L399.8 326L402.3 326.1M419.3 318.5L426.3 318.5M147.2 39L174.8 38.8M175 59.6L175 65.4M365.4 233.8L367.4 234.4L367.2 239.2L369.2 240.3L381 236.9M216.4 374.4L216.9 346.9M392 336.6L385.5 336.2L362.6 336.2M57.7 51L58.4 52.9L56.4 56.3L59.9 58.4L61.4 67.6L61.2 71.6M195.4 249.3L187.6 249.2L187.3 258.2L160.2 257.3L160.2 256M187.3 258.2L187.1 264.7L188.3 264.7L187.6 292.5M157 291.6L157.5 278.7M250.3 66.8L273.6 67L281.4 67.2L280.9 93L257.3 92.6L257.3 97.5L249.3 97.7L250.3 66.8L246.3 66.7L246.3 59.2M210.4 89.3L211.2 59.2M156.7 304.6L126.9 303.9M157.7 336.5L126.1 335.8M204.9 145.8L206.9 143.1L204.1 142.1L210.9 131.4M363.6 346.5L366.2 346.6L366.2 358.3L368.7 358.3L368.7 366L369.9 366.1L369.7 374.3"/>
+        <a href="#city-kansas-city"><title>Kansas City</title><circle cx="90" cy="142.7" r="12.5"/><text x="90" y="147.3">1</text></a>
+        <a href="#city-columbia"><title>Columbia</title><circle cx="248.6" cy="155.5" r="12.5"/><text x="248.6" y="160.1">2</text></a>
+        <a href="#city-jefferson-city"><title>Jefferson City</title><circle cx="257.4" cy="189.9" r="12.5"/><text x="257.4" y="194.5">3</text></a>
+        <a href="#city-lake-ozark"><title>Lake Ozark</title><circle cx="223.6" cy="222.8" r="12.5"/><text x="223.6" y="227.4">4</text></a>
+        <a href="#city-willard"><title>Willard</title><circle cx="170.7" cy="303.3" r="12.5"/><text x="170.7" y="307.9">5</text></a>
+        <a href="#city-maryland-heights"><title>Maryland Heights</title><circle cx="374.5" cy="173.7" r="12.5"/><text x="374.5" y="178.3">6</text></a>
+        <a href="#city-st.-louis"><title>St. Louis</title><circle cx="396.8" cy="187.1" r="12.5"/><text x="396.8" y="191.7">7</text></a>
+        <a href="#city-augusta"><title>Augusta</title><circle cx="348.6" cy="189.9" r="12.5"/><text x="348.6" y="194.5">8</text></a>
+        <a href="#city-west-plains"><title>West Plains</title><circle cx="279.3" cy="353.9" r="12.5"/><text x="279.3" y="358.5">9</text></a>
+      </svg>
+      <figcaption><b class="full">26.2</b> marathon <b>13.1</b> half<br><a href="/assets/missouri-marathon-map-2027.jpg">See the big marathons and halfs as a picture to save or share</a></figcaption>
+      </figure>
+      <div class="stops">
+      <div class="stop" id="city-maryland-heights"><h3><i>6</i>Maryland Heights</h3><ul><li><a href="https://runsignup.com/Race/Events/MO/MarylandHeights/DonotStopSTL">DoNot Stop St. Louis</a><span><time>Apr 17</time><small>10K, 5K, 1 mile</small><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-st.-louis"><h3><i>7</i>St. Louis</h3><ul><li><a href="https://runscore.runsignup.com/Race/Events/MO/SaintLouis/TheFrostbiteSeries">Frostbite Series Half Marathon</a><span><time>Jan 23</time><small>4 miles</small><b>13.1</b></span></li><li><a href="https://gostlouis.org/">St. Louis Marathon</a><span><time>Apr 3</time><small>10K, 5K</small><b class="full">26.2</b><b>13.1</b></span></li><li><a href="https://runsignup.com/Race/MO/StCharles/HometownHalfMarathon5k10kStLouis">Hometown Half Marathon St. Louis</a><span><time>May 2</time><small>10K, 5K, 1 mile</small><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-augusta"><h3><i>8</i>Augusta</h3><ul><li><a href="https://runsignup.com/Race/MO/Augusta/DrinkMOWineRun5K10KHalfMarathon">Drink MO Wine Run</a><span><time>May 1</time><small>10K, 5K, 1 mile</small><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-west-plains"><h3><i>9</i>West Plains</h3><ul><li><a href="https://raceroster.com/events/2027/102029/heart-of-the-ozarks-half-marathon">Heart of the Ozarks Half Marathon</a><span><time>Feb 13</time><small>10K, fun run</small><b>13.1</b></span></li></ul></div>
+      </div>
+    </div>
+ </section>
+ <!-- end race map -->
+ <div class="guide">
+  <section id="dates">
+    <h2>2027 Missouri races by month</h2>
+    <p>Road and trail races with a 2027 date, from 5Ks to marathons. Save the ones you like in <a class="play" href="https://play.google.com/store/apps/details?id=com.thundergoat.racetracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_content%3Dmissouri-top">RaceTracker, our free Android app</a>.</p>
+    <div class="table"><table>
+      <thead><tr><th>Race</th><th>2027 date</th><th>Distances</th></tr></thead>
+      <tbody>
+        <tr class="state"><th colspan="3" scope="rowgroup">January</th></tr>
+        <tr><td><a href="https://runscore.runsignup.com/Race/Events/MO/SaintLouis/TheFrostbiteSeries">Frostbite Series Half Marathon</a> <span class="city">St. Louis</span></td><td>January 23</td><td>Half, 4 miles</td></tr>
+        <tr class="state"><th colspan="3" scope="rowgroup">February</th></tr>
+        <tr><td><a href="https://raceroster.com/events/2027/102029/heart-of-the-ozarks-half-marathon">Heart of the Ozarks Half Marathon</a> <span class="city">West Plains</span></td><td>February 13</td><td>Half, 10K, fun run</td></tr>
+        <tr class="state"><th colspan="3" scope="rowgroup">April</th></tr>
+        <tr><td><a href="https://gostlouis.org/">St. Louis Marathon</a> <span class="city">St. Louis</span></td><td>April 3</td><td>Marathon, half, 10K, 5K</td></tr>
+        <tr><td><a href="https://runscore.runsignup.com/Race/MO/KansasCity/rocktheparkway">Rock the Parkway</a> <span class="city">Kansas City</span></td><td>April 10</td><td>Half, 5K</td></tr>
+        <tr><td><a href="https://runscore.runsignup.com/Race/Events/MO/LakeOzark/bridgeanddam">Bridge and Dam Half Marathon</a> <span class="city">Lake Ozark</span></td><td>April 10</td><td>Half, 10K, 5K</td></tr>
+        <tr><td><a href="https://runsignup.com/Race/Events/MO/MarylandHeights/DonotStopSTL">DoNot Stop St. Louis</a> <span class="city">Maryland Heights</span></td><td>April 17</td><td>Half, 10K, 5K, 1 mile</td></tr>
+        <tr><td><a href="https://ultrasignup.com/register.aspx?did=144814">Frisco Railroad Run</a> <span class="city">Willard</span></td><td>April 24</td><td>Marathon, half, 50 miles, 50K, 8K</td></tr>
+        <tr class="state"><th colspan="3" scope="rowgroup">May</th></tr>
+        <tr><td><a href="https://runsignup.com/Race/MO/Augusta/DrinkMOWineRun5K10KHalfMarathon">Drink MO Wine Run</a> <span class="city">Augusta</span></td><td>May 1</td><td>Half, 10K, 5K, 1 mile</td></tr>
+        <tr><td><a href="https://runsignup.com/Race/MO/StCharles/HometownHalfMarathon5k10kStLouis">Hometown Half Marathon St. Louis</a> <span class="city">St. Louis</span></td><td>May 2</td><td>Half, 10K, 5K, 1 mile</td></tr>
+        <tr><td><a href="https://runscore.runsignup.com/Race/Info/MO/JeffersonCity/CapitalCityRace">Capital City Race</a> <span class="city">Jefferson City</span></td><td>May 8</td><td>Half, 10K, 5K</td></tr>
+        <tr class="state"><th colspan="3" scope="rowgroup">September</th></tr>
+        <tr><td><a href="https://runscore.runsignup.com/Race/MO/Columbia/heartofamericamarathon">Heart of America Marathon</a> <span class="city">Columbia</span></td><td>September 6</td><td>Marathon, relay</td></tr>
+        <tr class="state"><th colspan="3" scope="rowgroup">October</th></tr>
+        <tr><td><a href="https://runsignup.com/Race/MO/KansasCity/GarminKansasCityMarathon">Kansas City Marathon</a> <span class="city">Kansas City</span></td><td>October 30</td><td>Marathon, half, 10K, 5K</td></tr>
+      </tbody></table></div>
+    <p class="small">Dates are from each race's own site or sign-up page, checked in December 2026 and January 2027. Dates can change, so check with the race before you book travel.</p>
+    <div class="save">
+      <div>
+        <h3>Found a race you like?</h3>
+        <p>Save your races in RaceTracker. You get a countdown, plus reminders for packet pickup and race morning. It's free, with no account to make.</p>
+        <a class="badge" href="https://play.google.com/store/apps/details?id=com.thundergoat.racetracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_content%3Dmissouri-dates"><img src="/assets/google-play-badge.png" alt="Get it on Google Play"></a>
+      </div>
+      <img class="shot" loading="lazy" data-shot="upcoming" alt="The next race in RaceTracker, with its date, place and a 7-day countdown">
+    </div>
+  </section>
+
+  <section id="marathons">
+    <h2>Missouri marathons in 2027</h2>
+    <p>These 4 races have a full marathon.</p>
+    <div class="table"><table>
+      <thead><tr><th>Marathon</th><th>2027 date</th><th>Where</th></tr></thead>
+      <tbody>
+        <tr><td>St. Louis Marathon</td><td>April 3</td><td>St. Louis</td></tr>
+        <tr><td>Frisco Railroad Run</td><td>April 24</td><td>Willard</td></tr>
+        <tr><td>Heart of America Marathon</td><td>September 6</td><td>Columbia</td></tr>
+        <tr><td>Kansas City Marathon</td><td>October 30</td><td>Kansas City</td></tr>
+      </tbody></table></div>
+  </section>
+
+  <section id="areas">
+    <h2>Find races near you</h2>
+    <h3>St. Louis area</h3>
+    <p>Frostbite Series Half Marathon (Jan. 23), St. Louis Marathon (April 3), DoNot Stop St. Louis (April 17), Drink MO Wine Run (May 1), Hometown Half Marathon St. Louis (May 2).</p>
+    <h3>Kansas City</h3>
+    <p>Rock the Parkway (April 10), Kansas City Marathon (Oct. 30).</p>
+    <h3>Columbia, Jefferson City and the lake</h3>
+    <p>Bridge and Dam Half Marathon (April 10), Capital City Race (May 8), Heart of America Marathon (Sept. 6).</p>
+    <h3>Springfield and the Ozarks</h3>
+    <p>Heart of the Ozarks Half Marathon (Feb. 13), Frisco Railroad Run (April 24).</p>
+    <h3>Nearby states</h3>
+    <p>There are 2027 race calendars for <a href="/illinois-race-calendar/">Illinois</a>, <a href="/arkansas-race-calendar/">Arkansas</a>, <a href="/kentucky-race-calendar/">Kentucky</a> and <a href="/tennessee-race-calendar/">Tennessee</a> too, or see <a href="/race-calendars/">all states</a>. The <a href="/plan-your-race-season/">2027 season page</a> has help planning your year.</p>
+  </section>
+ </div>
+</main>
+
+<section class="app">
+  <div class="wrap feature">
+    <div class="text">
+      <div class="kicker">Plan it in RaceTracker</div>
+      <h2>Keep your whole race season in one place</h2>
+      <p class="sub">RaceTracker is a free race calendar and race log for Android. There's no account to make, and your races stay on your phone.</p>
+      <ul class="ticks">
+        <li><span class="tick">✓</span><span><b>Any distance:</b> 5K, 10K, half, marathon, or type your own, such as 8K or 10 miles.</span></li>
+        <li><span class="tick">✓</span><span><b>Considering:</b> save the races you might run, apart from the ones you've entered.</span></li>
+        <li><span class="tick">✓</span><span><b>Month and year calendars:</b> see how your races fit together.</span></li>
+        <li><span class="tick">✓</span><span><b>Notes and reminders:</b> keep parking and gear in the race's notes, and get reminders for race day and packet pickup.</span></li>
+      </ul>
+      <div style="margin-top:34px"><a class="badge" href="https://play.google.com/store/apps/details?id=com.thundergoat.racetracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_content%3Dmissouri-page"><img src="/assets/google-play-badge.png" alt="Get it on Google Play"></a></div>
+      <p class="more" style="margin:26px 0 0"><a href="/">See everything RaceTracker does</a></p>
+    </div>
+    <div class="shots">
+      <div class="phone"><img loading="lazy" data-shot="considering" alt="The Considering tab with races for January, April and October 2027"></div>
+      <div class="phone"><img loading="lazy" data-shot="calendar-year" alt="The year calendar with a marker for every race"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© 2027 RaceTracker · Made in Ohio</div>
+    <div><a href="/race-calendars/">Race calendars by state</a> · <a href="/plan-your-race-season/">2027 race calendar</a> · <a href="/ultra-race-calendar/">2027 ultra race calendar</a> · <a href="/track-race-results-android/">Track race results on Android</a> · <a href="/printable-pace-band/">Printable pace band</a> · <a href="https://racetracker.run/racetracker-privacy/">Privacy policy</a> · <a href="https://racetracker.run/racetracker-privacy/TERMS">Terms of use</a> · <a href="mailto:racetracker03@gmail.com">racetracker03@gmail.com</a></div>
+    <div style="flex-basis:100%">RaceTracker is not affiliated with or endorsed by Garmin, Strava, any race or any race registration service. Google Play and the Google Play logo are trademarks of Google LLC.</div>
+  </div>
+</footer>
+
+<script>
+  // Light is the brand-blue look with blue light screenshots; dark (the default) has green dark ones. The nav button
+  // switches between them and remembers the choice; ?theme=light or ?theme=dark in a link wins over it.
+  const toggle = document.querySelector('.theme-toggle');
+  function apply(light) {
+    if (light) document.documentElement.dataset.theme = 'light'; else delete document.documentElement.dataset.theme;
+    const mine = light ? 'blue-light' : 'green-dark', other = light ? 'green-dark' : 'blue-light';
+    document.querySelectorAll('img[data-shot]').forEach(img => {
+      const name = img.dataset.shot, phone = img.closest('.phone');
+      if (phone) phone.dataset.name = name + ' (screenshot to come)';
+      if (phone) phone.classList.remove('missing');
+      img.onerror = () => phone && phone.classList.add('missing');
+      img.src = `/screens/${img.hasAttribute('data-other-theme') ? other : mine}/${name}.jpg`;
+    });
+    toggle.setAttribute('aria-pressed', light);
+    toggle.title = toggle.ariaLabel = light ? 'Switch to dark mode' : 'Switch to light mode';
+  }
+  // A visitor who arrived on a tagged link (racetracker.run/?utm_source=instagram&...) keeps that source on the way
+  // to Play, so Play Console still credits the install to it; each button's utm_content still says which one.
+  const params = new URLSearchParams(location.search);
+  if (params.get('utm_source')) {
+    document.querySelectorAll('a.badge, a.play').forEach(a => {
+      const url = new URL(a.href), button = new URLSearchParams(url.searchParams.get('referrer') || '').get('utm_content');
+      const ref = new URLSearchParams();
+      for (const k of ['utm_source', 'utm_medium', 'utm_campaign']) if (params.get(k)) ref.set(k, params.get(k));
+      ref.set('utm_content', params.get('utm_content') || button);
+      url.searchParams.set('referrer', ref.toString());
+      a.href = url.toString();
+    });
+  }
+  const asked = params.get('theme');
+  let saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  apply((asked || saved) === 'light');
+  toggle.addEventListener('click', () => {
+    const light = !document.documentElement.dataset.theme;
+    apply(light);
+    try { localStorage.setItem('theme', light ? 'light' : 'dark'); } catch (e) {}
+    if (asked) history.replaceState(null, '', location.pathname + location.hash);   // drop ?theme, now out of date
+  });
+</script>
+<!-- Cloudflare Web Analytics: counts visits without cookies or personal data; the site's DNS stays grey-cloud for GitHub Pages -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bbf7a8657eec4d408595b7e7a396d481"}'></script>
+</body>
+</html>

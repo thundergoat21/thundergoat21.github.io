@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 Texas Race Calendar: 5K to Marathon | RaceTracker</title>
+<meta name="description" content="2027 Texas race calendar: dates, distances and sign-up links for 19 races, from 5Ks to marathons, in Houston, Dallas, Austin, San Antonio, Fort Worth, El Paso and more.">
+<link rel="canonical" href="https://racetracker.run/texas-race-calendar/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RaceTracker">
+<meta property="og:url" content="https://racetracker.run/texas-race-calendar/">
+<meta property="og:title" content="2027 Texas Race Calendar: 5K to Marathon">
+<meta property="og:description" content="2027 Texas race calendar: dates, distances and sign-up links for 19 races, from 5Ks to marathons, in Houston, Dallas, Austin, San Antonio, Fort Worth, El Paso and more.">
+<meta property="og:image" content="https://racetracker.run/assets/link-preview-texas.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="2027 Texas race calendar, with RaceTracker on two phones showing upcoming races and a year calendar.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "2027 Texas Race Calendar: 5K to Marathon",
+  "description": "2027 Texas race calendar: dates, distances and sign-up links for 19 races, from 5Ks to marathons, in Houston, Dallas, Austin, San Antonio, Fort Worth, El Paso and more.",
+  "image": "https://racetracker.run/assets/link-preview-texas.jpg",
+  "datePublished": "2027-01-01",
+  "dateModified": "2027-01-01",
+  "author": { "@type": "Organization", "name": "RaceTracker", "url": "https://racetracker.run/" },
+  "mainEntityOfPage": "https://racetracker.run/texas-race-calendar/"
+}
+</script>
+<style>
+  /* Two looks for the same page: dark with a green accent (default) and light in the brand blue.
+     ?theme=light picks the second; the screenshots switch with it (see the script at the end; same look as the home page). */
+  :root {
+    --bg: #06120C; --bg2: #0B1F15; --surface: rgba(24, 52, 38, 0.72); --line: rgba(255,255,255,0.09);
+    --text: #E8F1EB; --muted: #A9C2B2; --faint: #6F8C7A;
+    --accent: #35CD67; --accent-ink: #04200D; --accent-soft: rgba(53,205,103,0.14);
+    --gold: #FFC93C; --gold-ink: #2A1E00;
+    --hero-a: #0A2C1B; --hero-b: #1C6B3F; --glow: rgba(53,205,103,0.35);
+    --phone: #0D1A13; --shadow: 0 30px 70px rgba(0,0,0,0.55);
+  }
+  [data-theme="light"] {
+    --bg: #F3F7FD; --bg2: #E8F0FB; --surface: rgba(255,255,255,0.85); --line: rgba(11,47,108,0.10);
+    --text: #0B1D3A; --muted: #42597C; --faint: #7A8DAB;
+    --accent: #1F5FBF; --accent-ink: #FFFFFF; --accent-soft: rgba(31,95,191,0.10);
+    --gold: #FFC93C; --gold-ink: #2A1E00;
+    --hero-a: #0B2F6C; --hero-b: #2A7DE7; --glow: rgba(255,201,60,0.35);
+    --phone: #F7F9FC; --shadow: 0 30px 70px rgba(11,47,108,0.28);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: "Segoe UI", Roboto, system-ui, sans-serif; line-height: 1.55; }
+  a { color: inherit; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+
+  /* Nav */
+  nav { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(14px); background: color-mix(in srgb, var(--bg) 78%, transparent); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; align-items: center; gap: 28px; height: 68px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 19px; text-decoration: none; }
+  .brand img { width: 34px; height: 34px; border-radius: 9px; }
+  .brand .tagline { font-weight: 500; color: var(--muted); white-space: nowrap; }
+  nav .links { display: flex; gap: 22px; margin-left: auto; font-size: 15px; color: var(--muted); }
+  nav .links a { text-decoration: none; }
+  nav .links a:hover { color: var(--text); }
+  /* Light/dark switch: shows the sun in dark mode (to go light) and the moon in light mode. */
+  .theme-toggle { display: grid; place-items: center; width: 40px; height: 40px; flex: none; border-radius: 50%; cursor: pointer;
+    background: var(--surface); border: 1px solid var(--line); color: var(--text); transition: transform .15s; }
+  .theme-toggle:hover { transform: rotate(-15deg); }
+  .theme-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .theme-toggle svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .theme-toggle .moon { display: none; }
+  [data-theme="light"] .theme-toggle .sun { display: none; }
+  [data-theme="light"] .theme-toggle .moon { display: block; }
+
+  /* Google's official badge (en_badge_web_generic.png); its transparent edge is the clear space the guidelines ask for. */
+  .badge { display: inline-block; line-height: 0; transition: transform .15s; }
+  .badge:hover { transform: translateY(-2px); }
+  .badge img { height: 78px; width: auto; margin: -12px; }
+  .badge.small img { height: 54px; margin: -8px; }
+
+  /* Hero */
+  .hero { position: relative; overflow: hidden; background: linear-gradient(135deg, var(--hero-a), var(--hero-b)); color: #fff; }
+  .hero::before { content: ""; position: absolute; inset: 0; background:
+      radial-gradient(circle at 80% 20%, var(--glow), transparent 45%),
+      radial-gradient(circle at 10% 90%, rgba(255,255,255,0.08), transparent 40%); }
+  .eyebrow { display: inline-flex; gap: 8px; align-items: center; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.2); border-radius: 99px; padding: 6px 14px; font-size: 14px; font-weight: 600; }
+  .eyebrow .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
+  .hero h1 { font-size: 64px; line-height: 1.02; margin: 22px 0 18px; letter-spacing: -0.02em; }
+  .hero h1 em { font-style: normal; color: var(--gold); }
+  .hero p.lead { font-size: 20px; color: rgba(255,255,255,0.86); margin: 0 0 30px; max-width: 540px; }
+  /* Phone frame */
+  .phone { background: var(--phone); border-radius: 34px; padding: 9px; box-shadow: var(--shadow), 0 0 0 1px rgba(255,255,255,0.08); }
+  .phone img { display: block; width: 100%; border-radius: 26px; aspect-ratio: 540 / 1127; object-fit: cover; object-position: top; background: #111; }
+  .phone.missing img { visibility: hidden; }
+  .phone.missing { position: relative; }
+  .phone.missing::after { content: attr(data-name); position: absolute; inset: 9px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px;
+    border: 2px dashed var(--faint); border-radius: 26px; color: var(--faint); font-size: 14px; }
+
+  /* Sections */
+  section { padding: 96px 0; }
+  section.alt { background: var(--bg2); }
+  .kicker { color: var(--accent); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 13px; }
+  h2 { font-size: 42px; line-height: 1.1; margin: 10px 0 16px; letter-spacing: -0.015em; }
+  h3 { font-size: 20px; margin: 0 0 6px; }
+  .sub { font-size: 18px; color: var(--muted); max-width: 640px; margin: 0; }
+  .center { text-align: center; }
+  .center .sub { margin: 0 auto; }
+
+  .feature { display: grid; grid-template-columns: 1fr 1.1fr; gap: 70px; align-items: center; }
+  .feature.flip > .text { order: 2; }
+  .feature ul.ticks { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 14px; }
+  .feature ul.ticks li { display: grid; grid-template-columns: 26px 1fr; gap: 10px; color: var(--muted); }
+  .feature ul.ticks li b { color: var(--text); font-weight: 600; }
+  .tick { width: 22px; height: 22px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; font-size: 13px; font-weight: 800; margin-top: 2px; }
+  .shots { display: flex; gap: 22px; justify-content: center; align-items: flex-start; }
+  .shots .phone { width: 250px; }
+  .shots .phone:nth-child(2) { margin-top: 60px; }
+  .caption { text-align: center; font-size: 14px; color: var(--faint); margin-top: 10px; }
+  /* Final CTA and footer */
+  .final { text-align: center; background: linear-gradient(135deg, var(--hero-a), var(--hero-b)); color: #fff; border-radius: 32px; padding: 70px 30px; position: relative; overflow: hidden; }
+  .final h2 { font-size: 48px; }
+  .final p { color: rgba(255,255,255,0.86); font-size: 19px; margin: 0 0 30px; }
+  .final img.icon { width: 84px; height: 84px; border-radius: 22px; box-shadow: 0 12px 30px rgba(0,0,0,0.35); margin-bottom: 18px; }
+  footer { padding: 50px 0 60px; color: var(--faint); font-size: 14px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; }
+  footer a { color: var(--muted); }
+
+
+  /* Guide */
+  .hero .wrap { position: relative; padding-top: 64px; padding-bottom: 64px; }
+  .hero h1 { font-size: 60px; line-height: 1.04; margin: 20px 0 16px; letter-spacing: -0.02em; max-width: 820px; }
+  .hero h1 em { font-style: normal; color: var(--gold); }
+  .hero p.lead { font-size: 20px; color: rgba(255,255,255,0.88); margin: 0; max-width: 680px; }
+  .hero .date { font-size: 14px; color: rgba(255,255,255,0.75); margin: 20px 0 0; }
+  .guide { max-width: 820px; margin: 0 auto; }
+  .guide section { padding: 56px 0 0; scroll-margin-top: 60px; }
+  .guide p, .guide li { font-size: 17.5px; color: var(--muted); }
+  .guide b { color: var(--text); font-weight: 600; }
+  .guide h2 { font-size: 34px; }
+  .guide h3 { margin: 30px 0 8px; }
+  .guide li { margin-bottom: 10px; }
+  .guide section > h3:first-child { font-size: 24px; margin-top: 0; }
+  .guide h2 + h3 { font-size: 24px; margin-top: 18px; }
+  .guide a:not(.badge), .more a { color: var(--accent); }
+  .toc { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+  .toc a { font-size: 14px; text-decoration: none; background: rgba(0,0,0,0.18); border: 1px solid rgba(255,255,255,0.2); border-radius: 99px; padding: 7px 14px; }
+  .table { overflow-x: auto; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); margin: 22px 0 12px; }
+  table { border-collapse: collapse; width: 100%; font-size: 16px; }
+  th, td { text-align: left; padding: 12px 18px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tr:last-child td { border-bottom: 0; }
+  th { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
+  td { color: var(--muted); } td:first-child { color: var(--text); font-weight: 600; }
+  .city { color: var(--faint); font-weight: 400; margin-left: 8px; }
+  .state th { background: var(--accent-soft); color: var(--text); text-transform: none; letter-spacing: 0; font-size: 16px; }
+  .note { display: block; color: var(--muted); font-size: 14px; font-weight: 400; }
+  .guide .small { font-size: 14.5px; }
+  /* The app prompt after the race dates. The picture is the next-race card cut out of the "upcoming" screenshot. */
+  .save { display: grid; grid-template-columns: 1fr 300px; gap: 28px; align-items: center; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 18px; padding: 26px 28px; margin: 34px 0 0; }
+  .guide .save h3 { font-size: 22px; margin: 0 0 6px; }
+  .guide .save p { margin: 0 0 20px; }
+  .save .shot { display: block; width: 100%; aspect-ratio: 540 / 212; object-fit: cover; object-position: 0 20.3%; clip-path: inset(3% 3.7% 3% 3.7% round 12px); transform: scale(1.07); }
+  .app { padding: 90px 0 96px; }
+  @media (max-width: 880px) {
+    nav .links { display: none; }
+    .theme-toggle { margin-left: auto; }
+    .brand { font-size: 15px; line-height: 1.2; gap: 8px; }
+    .brand img { width: 30px; height: 30px; }
+    nav .wrap { gap: 10px; padding: 0 16px; }
+    .badge.small img { height: 46px; margin: -7px; }
+    .hero h1 { font-size: 42px; }
+    .guide h2, h2 { font-size: 29px; }
+    .feature { grid-template-columns: 1fr; gap: 44px; }
+    .feature > * { min-width: 0; }
+    .shots { gap: 14px; }
+    .shots .phone { width: 47%; max-width: 250px; border-radius: 24px; padding: 6px; }
+    .shots .phone img { border-radius: 19px; }
+    .shots .phone:nth-child(2) { margin-top: 36px; }
+    .final h2 { font-size: 34px; }
+    .save { grid-template-columns: 1fr; gap: 20px; padding: 22px 20px; } .save .shot { order: -1; }
+    .city { display: block; margin: 0; }
+    table { font-size: 14.5px; } th, td { padding: 10px 8px; overflow-wrap: anywhere; } #marathons td + td { overflow-wrap: normal; } th { font-size: 12px; letter-spacing: 0; }
+    th, td { width: 28%; } th:first-child, td:first-child { width: 44%; }
+  }
+  /* Short header on phones, so the dates start higher up. */
+  @media (max-width: 620px) {
+    .hero .wrap { padding-top: 20px; padding-bottom: 18px; }
+    .hero .eyebrow { display: none; }
+    .hero h1 { font-size: 28px; margin: 0 0 6px; }
+    .hero p.lead { font-size: 15.5px; line-height: 1.4; }
+    .toc { gap: 6px; margin-top: 12px; }
+    .toc a { font-size: 13px; padding: 8px 10px; white-space: nowrap; }
+    .guide section:first-child { padding-top: 24px; }
+    .hero .date { font-size: 12.5px; margin-top: 10px; }
+  }
+  /* Race map */
+  .racemap { padding: 56px 0 0; scroll-margin-top: 60px; }
+  .racemap h2 { font-size: 34px; }
+  .mapgrid { display: grid; grid-template-columns: 1fr 460px 1fr; gap: 26px; align-items: start; margin-top: 28px; }
+  .mapgrid figure { margin: 0; position: sticky; top: 88px; text-align: center; }
+  .mapgrid svg { display: block; width: 100%; height: auto; }
+  .mapgrid .land { fill: #2E9A5B; stroke: #BFEBD0; stroke-width: 2.5; stroke-linejoin: round; }
+  .mapgrid .county { fill: none; stroke: #06180F; stroke-opacity: .22; stroke-width: .8; }
+  [data-theme="light"] .mapgrid .land { fill: #5B9BEA; stroke: #1F5FBF; }
+  .mapgrid circle { fill: var(--gold); stroke: #06120C; stroke-width: 1.6; }
+  .mapgrid svg a:hover circle, .mapgrid svg a:focus-visible circle { fill: #fff; }
+  .mapgrid svg text { font: 800 13px "Segoe UI", Roboto, system-ui, sans-serif; fill: #2A1E00; text-anchor: middle; }
+  .mapgrid figcaption { font-size: 14.5px; line-height: 1.9; color: var(--muted); margin-top: 14px; }
+  .mapgrid figcaption a { color: var(--accent); }
+  .mapgrid b { font-size: 12.5px; font-weight: 800; line-height: 1.5; border-radius: 6px; padding: 0 5px; background: #BFEBD0; color: #04200D; }
+  .mapgrid b.full { background: var(--gold); color: var(--gold-ink); }
+  .stops { display: grid; gap: 12px; }
+  .stop { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; scroll-margin-top: 84px; }
+  .stop:target { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+  .stop h3 { display: flex; align-items: center; gap: 9px; font-size: 17px; margin: 0; color: var(--accent); }
+  .stop h3 i { font: 800 13px/24px "Segoe UI", Roboto, system-ui, sans-serif; width: 24px; text-align: center; border-radius: 50%; background: var(--gold); color: var(--gold-ink); }
+  .stop ul { list-style: none; margin: 0; padding: 0; }
+  .stop li { margin-top: 8px; line-height: 1.35; }
+  .stop li a { font-weight: 600; font-size: 15.5px; text-decoration: none; }
+  .stop li a:hover { text-decoration: underline; }
+  .stop li span { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; font-size: 14px; color: var(--muted); }
+  .stop time { color: var(--text); white-space: nowrap; }
+  .stop small { font-size: 13px; }
+  /* A wide state: the map across the top, the cities in three columns below. */
+  .mapgrid.wide { grid-template-columns: 1fr 1fr 1fr; }
+  .mapgrid.wide figure { grid-column: 1 / -1; position: static; width: 100%; max-width: 680px; margin: 0 auto; }
+  @media (max-width: 1100px) {
+    .mapgrid:not(.wide) { grid-template-columns: 1fr 1fr; }
+    .mapgrid:not(.wide) figure { grid-column: 1 / -1; order: -1; position: static; width: 100%; max-width: 480px; margin: 0 auto; }
+  }
+  @media (max-width: 820px) { .mapgrid.wide { grid-template-columns: 1fr; gap: 12px; } }
+  @media (max-width: 620px) { .racemap h2 { font-size: 29px; } .mapgrid:not(.wide) { grid-template-columns: 1fr; gap: 12px; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/icon.png" alt=""><span>RaceTracker: <span class="tagline">Race Calendar</span></span></a>
+    <div class="links">
+      <a href="/race-calendars/">Race calendars</a><a href="/#plan">Plan</a><a href="/#results">Results</a><a href="/#history">Race history</a><a href="/#pro">Pro</a><a href="/#faq">FAQ</a>
+    </div>
+    <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+    </button>
+    <a class="badge small" href="https://play.google.com/store/apps/details?id=com.thundergoat.racetracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_content%3Dtexas-nav"><img src="/assets/google-play-badge.png" alt="Get it on Google Play"></a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow"><span class="dot"></span>5K to marathon</span>
+    <h1><em>2027 Texas race calendar</em></h1>
+    <p class="lead">Dates, distances and sign-up links for 19 races across Texas, month by month.</p>
+    <div class="toc"><a href="#map">Race map</a><a href="#dates">Races by month</a><a href="#marathons">Marathons</a><a href="#areas">Races near you</a></div>
+    <p class="date">Updated January 1, 2027</p>
+  </div>
+</header>
+
+<main class="wrap">
+ <!-- race map: made by webmap.js from the month table below -->
+ <section id="map" class="racemap">
+    <h2>2027 Texas race map</h2>
+    <p class="sub">All 19 races on this page, city by city. Tap a number to see that city's races.</p>
+    <div class="mapgrid">
+      <div class="stops">
+      <div class="stop" id="city-fort-worth"><h3><i>1</i>Fort Worth</h3><ul><li><a href="https://www.cowtownmarathon.org/">Cowtown Marathon</a><span><time>Feb 27–28</time><small>10K, 5K</small><b class="full">26.2</b><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-el-paso"><h3><i>2</i>El Paso</h3><ul><li><a href="https://www.elpasomarathon.org/">El Paso Marathon</a><span><time>Feb 27–28</time><small>5K</small><b class="full">26.2</b><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-waco"><h3><i>3</i>Waco</h3><ul><li><a href="https://runsignup.com/Race/TX/Waco/RodeoStampedeWaco">Rodeo Stampede Waco</a><span><time>Feb 14</time><small>quarter marathon, 5K, 1 mile</small><b>13.1</b></span></li><li><a href="https://raceroster.com/events/2027/139382/2027-badass-texas-half-marathon-10k-and-5k">Badass Texas Half Marathon</a><span><time>May 30</time><small>10K, 5K</small><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-austin"><h3><i>4</i>Austin</h3><ul><li><a href="https://youraustinmarathon.com/">Austin Marathon</a><span><time>Feb 14</time><small>5K</small><b class="full">26.2</b><b>13.1</b></span></li><li><a href="https://www.cap10k.com/">Statesman Capitol 10,000</a><span><time>Apr 11</time><small>10K</small></span></li></ul></div>
+      <div class="stop" id="city-san-marcos"><h3><i>5</i>San Marcos</h3><ul><li><a href="https://runsignup.com/Race/TX/SanMarcos/RodeoStampedeAustin">Rodeo Stampede Austin</a><span><time>Mar 7</time><small>quarter marathon, 5K, 1 mile</small><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-san-antonio"><h3><i>6</i>San Antonio</h3><ul><li><a href="https://www.active.com/san-antonio-tx/running/distance-running-races/run-the-alamo-2027">Run the Alamo</a><span><time>Mar 6–7</time><small>10K, 5K</small><b class="full">26.2</b><b>13.1</b></span></li><li><a href="https://runsignup.com/Race/TX/SanAntonio/RodeoStampedeSanAntonio">Rodeo Stampede San Antonio</a><span><time>Mar 14</time><small>quarter marathon, 5K, 1 mile</small><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-corpus-christi"><h3><i>7</i>Corpus Christi</h3><ul><li><a href="https://runsignup.com/Race/Events/TX/CorpusChristi/RodeoStampedeCorpusChristi">Rodeo Stampede Corpus Christi</a><span><time>Feb 28</time><small>quarter marathon, 5K, 1 mile</small><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-mcallen"><h3><i>8</i>McAllen</h3><ul><li><a href="https://www.active.com/mcallen-tx/running/distance-running-races/mcallen-marathon-scott-crane-run-and-running-series-2026-2027-2025">McAllen Marathon</a><span><time>Jan 16</time><small>relay, 10K, 5K</small><b class="full">26.2</b><b>13.1</b></span></li></ul></div>
+      </div>
+      <figure>
+      <svg viewBox="0 0 480 458" role="group" aria-label="Map of Texas with 16 numbered race cities">
+        <path class="land" d="M180.4 286.1L177.2 285.3L174.4 285.8L172.9 285L170.7 285.2L170.2 286L166.9 285.2L165.5 283.5L163.8 283.6L160.5 282.1L159.5 282.8L158.2 286.7L153.9 286.1L152.7 287.4L151.8 287L149 288.1L148.2 287.8L147.1 289.7L147.4 290.5L145.7 291.9L145.7 293.7L144.8 293.7L144.6 295.8L143.2 296.9L143.3 298.1L142.4 300.1L142.7 302L142 303.7L140.8 303.9L140.4 306.4L139.7 307.8L141 308.5L140.4 309.9L138.1 311.3L136.8 311L135.9 313.4L133.8 314.9L132.9 316.2L132.4 319.2L130.6 319.4L128.4 318.9L126.5 319.3L124.7 317.7L121.3 316.8L117.8 312.9L114.8 311.7L113.5 312L110.7 310.6L108.3 307.8L106.7 307L101.8 306.3L99.6 305.3L97.2 303.1L95.8 302.7L93.4 299.8L93.4 298.9L91.6 297.2L88.9 297L87.4 296L86.7 294.8L82.9 292L81.8 290.5L80.9 286.6L79.4 284.6L78.5 282.5L76.8 280.2L76.8 278.1L75.9 276.1L76.7 273.5L76.3 271.6L76.6 269.6L75.7 267.2L74.3 266.1L73.9 264.6L72.2 263.2L72.1 262.1L70.4 260.9L70.7 259.7L69 253.4L68.1 252L66.6 251.8L66.1 251L65.2 248.6L63.3 248.6L61.5 246.2L60 245.9L59.6 245L57.7 243.8L56.2 244L55.3 243L51.3 241.6L51.3 240.2L45.7 236L44.1 232.2L42.5 230.9L40.2 229.9L39.1 228.8L38 228.7L37.7 227.4L34.6 223.6L32.1 222.4L31.6 220.4L30.1 219.6L27.1 219.1L22.7 216.3L21.3 213.1L20 212.3L19.2 209.9L17.6 206.7L16.4 205.2L14 203.9L12.6 204.6L11.2 203.1L10.6 202.1L8.5 201.4L8.7 200.6L7.4 199.7L7 198.3L7.9 197.7L8 194.1L16.6 194.1L30.1 194L50.2 194.1L68.4 194.1L70.8 194.1L82 194.1L100.1 194.1L101.7 194.1L110.8 194.1L124.8 194.1L134.1 194.1L134.1 190.5L134.1 172.4L134.1 154.3L134.4 141.8L134.4 136.5L134.5 129L134.8 118.4L134.9 113.4L134.9 98.6L134.9 98.2L134.9 80.1L134.9 71.6L134.9 62L135 43.8L135 39L135 25.9L135 15L134.9 7.4L136.3 7.4L166.1 7.4L170.8 7.4L185.3 7.5L204.5 7.5L209 7.5L223.6 7.5L242.8 7.5L242.9 7.5L242.9 25.9L242.9 33.1L242.9 44L242.9 52.1L242.9 62.1L242.9 68.4L242.9 80.2L243.1 87.9L245.5 87.2L248.4 90.1L250.2 92.3L253.2 95.1L257.1 95.6L257.8 93.9L260 93.9L261.5 94.7L262.8 95.6L264.3 95.5L264.8 92.2L267.1 94.2L269.2 94.4L268.7 95.2L271 97.2L271.6 102.2L273.9 102.1L274.1 102.8L275.7 102.4L276.8 102.9L278.9 102L280.1 102.3L281.3 103.6L283.4 104.5L285.1 104.6L286.8 105.5L289.4 105.6L291 104.3L292.2 104.6L293.6 105.1L296.7 108.6L298.9 107.7L301 104.6L303.4 105.6L305.4 105.6L307.9 106.4L308.9 105.3L310.1 104.7L310.6 106.5L309.6 107.8L310.8 111L313.3 111.4L314.9 110.9L315.8 111.6L314.9 113.8L315.5 113.7L314.7 115.7L318.2 117.4L319.7 117L323.4 113.8L325 111.7L326.1 111.6L328.5 113.1L328.2 114.5L329.4 115.4L332.2 114.6L333.1 115.1L333 117.4L333.6 118.5L336.2 118.6L337.6 116.4L338.7 116.1L340.4 116.8L340.6 115.3L341.9 114.6L343.1 115.6L343.3 118L342 119L343.6 122.4L345 122.9L346.4 121.8L346 119.5L347.6 118.7L346.2 117.2L347.9 117.9L349.9 115.9L349.6 113.3L351.3 113.3L351.7 113L352.7 113.2L353.5 116.6L354.7 117.5L355.4 116.3L357.1 116.8L357.6 118.3L359.9 118L360.9 114.9L364 115.5L362.6 117.6L364.6 118.6L366 118.5L367 120.5L369.7 120.3L371.5 122.5L372 123.9L373.5 123.8L374.4 120.9L376.8 121.6L378.6 121.1L379.6 117.9L381.4 118.2L381.3 117.5L383.2 117.9L387 116.9L387.1 115.8L390.3 117.7L392 116.9L393 117.6L393.4 116.4L393.5 115.6L396.1 115.7L399.1 113.9L400.4 114L401.3 116.1L404 115.9L404 116.4L408.3 116.6L409.4 116.1L411.3 115.2L412.2 112.8L414.9 113.8L416.1 114L418.6 116.8L421.4 116.9L422.3 118.9L425 121.7L426.5 121.9L428.4 121.3L429.7 123.3L430.7 124.1L432.9 124.1L433 124.9L435 124.4L437.5 127L438.6 126.2L439.6 125.9L439.6 127.8L441 128.7L442.2 128.5L441.9 129.8L443.2 130.1L443.8 129.1L444.8 129.8L445.2 128.7L447.9 129.7L449.3 128L450.8 128.6L451.5 129.7L452.2 129L454.3 129.8L454.4 130.1L454.4 140.3L454.4 151.8L454.4 157.6L454.4 165.4L454.4 177.8L454.4 186L454.4 194.4L455.4 194.9L456.8 197.4L459.1 198.5L460.1 200.6L460.3 201.5L462.2 203.5L461.9 204.7L462.9 206.7L462 208.2L462.4 209.8L461.8 211.3L463.4 213.7L465.1 213.9L465.5 215.2L464.7 216.1L466.5 217.4L466.4 218.6L467.4 219.1L467.8 220.8L467 222.7L468.5 224.4L469.3 224.3L470.1 228.3L471.7 227.9L472.5 227.9L471.7 231.6L472.7 232.7L473 234.6L471.3 235.3L471.2 236.5L472.7 238.5L471.6 239.3L471.6 241L471.7 242.9L470.6 244L469.4 246.3L469.1 248.9L467.5 249.8L467.3 252.2L465.5 253.3L465.1 254.7L466 255.6L466.6 258.8L465.1 260.4L464.5 260.9L464.2 263.2L466.2 265.1L466.4 267L465.7 268.4L466.9 271.2L465.4 273.7L466.5 274.4L465.7 274.9L465.1 276.2L463.3 277.6L462.4 280.4L461 282.7L458.6 284.6L458.3 285.5L459.5 286.6L461.7 289.9L461.7 290.4L455.8 290.3L451.1 291.7L443.3 295.2L442.7 295.5L434.8 299.1L431.2 301.3L429.9 303.2L428 303L430.8 300.5L432 298.8L433.6 298.8L434.8 298.1L435.8 296.5L436.9 297.1L438.3 296.8L437.7 296L436.4 294.8L429.6 296.7L428.5 295.8L430.7 292.6L431.2 289.8L431.2 287.1L429.7 286.9L429 286.1L426.9 287.2L425.6 288.6L425.1 290.4L423.2 291.3L422.8 290.6L421.5 289.5L420.1 291.2L419.9 292.5L421 293.6L419.8 295.5L421 297.4L423.6 298L422.8 299.9L424.2 300.6L424.5 303.4L424.2 305.8L423.2 306.9L422 306.5L418.3 310.1L416.8 311.4L416.4 310.4L414.8 310.7L414.5 313.9L415.3 314.8L416.7 313.5L420.3 310.9L420.6 310.2L424.7 306.7L426.6 305.9L426.6 304.3L429.9 304.8L427.4 307L419.5 312.4L416.2 315.3L411.9 319L406.8 324.1L404.8 324.4L402.4 325.8L396.9 328.9L391.6 332.5L384.8 335.6L377.1 339.6L371.5 343.9L369.2 346.9L362.4 350.8L359.4 353.2L354.7 357.5L351.2 361.2L349.3 363.8L347.9 366.8L346.1 368.9L344.5 371.8L341.5 377.6L338.9 383.8L337.1 390L336.2 395.2L335.9 399L336.1 402.7L337.1 410L339.1 418.1L341.4 425.9L342.4 430.3L343.8 439.6L342.9 437.9L342.3 432.7L340.8 425.9L339.4 420.5L336.3 419.9L338.6 419L338.2 418.1L336.7 412.9L335.5 409.8L335.2 406L335.3 401.1L335.2 396.7L336.1 390L336.6 386.9L338.6 380.5L339.9 377.6L341 375.2L342.8 372.7L344.1 369.6L345.1 368.4L344.8 366.7L346.6 363.6L348.8 362.3L349.9 360.7L352.2 356.2L355.7 354.3L355.8 353.1L356.8 352.2L358.9 352.1L363.3 348.4L366.2 346.6L369.3 345.8L368.8 344.3L369.9 343.3L368.8 342.7L366.8 344.1L364.2 345.4L362.8 346.8L360.6 347L359.9 345.6L359.9 343.4L357.7 343L356.8 344.1L356.8 346.8L356.6 348.7L356.9 349.7L356.2 351L353.9 352.7L351.7 354.9L350.7 354.9L348.4 353.9L348.4 352.4L344 354.5L341.8 356.9L344.5 357.7L347.5 355.7L348.5 358.3L347.6 359.1L344.6 364.1L342.8 367.1L341.3 367.1L340.5 365.2L337.8 365.5L337.3 364.9L333.3 365.3L331.8 364.8L331.5 366.5L332.6 367.3L334.5 367.4L335.9 366.8L335.4 369.1L336.3 370.8L338.2 372L340.4 372.6L338.9 376.1L339 376.9L337.8 378.2L336.2 383.9L336.3 384.4L334.8 388.2L332.2 389.2L331.3 390.1L329.9 389.5L331.7 388.7L332.1 386.6L331.1 386.5L330.3 387.6L327.8 389.7L326.8 389.8L327.1 391.4L330.2 392L333.4 390.6L334.4 390.6L333.8 394.7L334.1 394.9L333.6 402.1L332.9 409.4L332.4 409.5L332.9 413.6L333.8 418.1L334.7 420L334.8 423L335.9 423.1L336.9 425.9L338.9 430.7L339.5 431.8L338.3 433.4L338.9 434.7L338.7 436.9L339.7 439.4L342.3 439.8L342.4 441.1L344 440.4L344.2 445L341.3 444.7L339.6 445L339.6 445.7L336.9 446.1L336.2 449.6L333.6 449.2L332.7 447.8L330.8 447.7L330.1 445.7L328.7 445.6L326.4 442.1L322.4 441.7L321 440.5L318.6 440.6L318 440.3L315 440.9L314.5 440.2L312.9 440.3L312.5 441.3L311.2 440.2L308.7 440.7L307.6 439.9L306.9 440.7L305.1 440L304.1 438.9L304.5 438L302.4 438L302 436.4L300.1 436.4L297.5 433.8L296.3 434.2L293.1 432.4L290.7 433.2L289 432L287.1 429.5L285.9 429.2L285.6 428.1L284.6 427.6L282.3 428.2L279.6 426.5L278.1 426.6L277.1 425.9L275.5 426.6L274.4 425L275.2 423.2L273.9 421.2L272.5 420.8L272.4 419.3L272.1 417.3L271.3 415.8L271 413L269.9 412.1L269.8 410.3L268.9 408L266.8 406.5L267 405.4L265.4 404.5L264.5 403.2L265.1 402.4L263.7 400.8L262.5 400.6L262.4 398.7L263.2 397.6L262.8 395.2L263.3 394.2L262.3 390.5L260.8 390.3L260.9 388.9L259.4 388.5L260.5 387.5L261.1 384.4L260.8 383.3L261.3 381.2L259.6 380.8L260.3 378.1L258.7 376L257.8 376.5L256.9 374.9L255.8 375.5L254.7 374.1L253.4 374.4L251.1 371.2L249.9 370.8L249.6 369.4L248.5 369.7L247.3 368.4L247.3 366.6L246.4 365.7L246.8 364.2L245.1 362.5L245.4 360.8L243.2 360.3L242.3 357.4L241 356.5L240 354L237.2 353.1L235.4 351.9L235 350.3L234.1 350.3L232.5 348.2L232.7 346.9L230.6 343.3L231 341.6L229.8 340.3L231 339.2L229.4 338.8L228.3 337.2L228.8 335.8L227 334.8L227.1 333.6L225.2 332.6L224.7 330.8L225 329.3L223.9 328.4L223.4 325.8L222.7 325.8L221.5 322.6L220.5 322.6L219.2 315.1L218.3 313.8L215.4 311.4L215.8 310.9L214.6 308.5L211.7 306.9L211.5 305.8L209.3 304.2L207 303.3L205.3 300.3L205.3 299.5L202 298.8L201.3 297.2L198.3 297L198.7 294.9L198.5 292.6L197.8 292.4L197.1 294.8L196.3 293.9L196.6 292L194.4 291L192.7 287.2L191.7 287.3L190.6 286.2L188.9 287.1L188 285.5L187 286.4L182.3 286.9L180.4 286.1Z"/><path class="county" d="M134.9 62L166 62L166 80.1L153.2 80.1L134.9 80.1M243.3 154.3L256.7 154.4L261.7 154.4L275 154.4L275 172.8L274.4 172.8L256.7 172.8L256.7 154.4M316.7 152.6L312 152.5L298.7 152.3L299 136.2L299 133.2L314.7 133.2L314.7 134.6L316.8 134.6L332.1 134.6L335.8 134.8L335.4 145L335.3 153L330.1 152.9L316.7 152.6L316.8 134.6M218.5 232L208.8 232.2L197.7 232.3L198 213.7M182.9 154.2L182.9 172.3L201.3 172.4L201.3 172.2L219.5 172.3L219.4 190.5L213.8 190.5L200.9 190.5L201.3 172.4M134.4 136.5L150.8 136.5L150.8 154.3L134.1 154.3M228.2 98.1L228.2 80.1L242.9 80.2M243.1 87.9L243.1 98.2M263.9 333.5L264.3 333.5L285.5 333.2L285.5 333.2L285.5 351.7L285.4 357.6L264.6 358.8L264.5 351.6L264.3 349.6L264.3 333.5M204.5 7.5L204.3 25.8L204.3 25.9M166.1 43.9L185.3 43.9L185.3 62.1L204.3 62.1L204.2 80.1L190.7 80.1L185.1 80.1L185.3 62.1L166 62L166.1 43.9L166.1 43.6L166.1 25.9L185.3 25.9L204.3 25.9L204.3 43.7L185.3 43.8L185.3 25.9L185.3 7.5M334.5 222.3L337.2 225.5L339.5 224L356.4 213.9L363.7 226.4L355.4 231.2L355.4 231L346.9 236.2L339.5 224M234.5 206.8L234.5 190.7L237.6 190.7M253.1 190.7L252.7 211.7L239 211.5M295.3 390.5L305.6 390.6L311.8 390.7L314.4 390.7L314.4 392.9L314.4 410.6L302.5 410.5L298.9 410.5L299.1 399.2L297.3 399.3L297.3 395.6L296.4 395.6L296.4 391.8L295.3 390.5L295.4 387.3L293 386.7L285.6 386.8L285.4 357.6L302 357.6L305.6 357.6L305.6 390.6M185.3 43.8L185.3 43.9M356.4 213.9L351.9 206.2L359.4 201.8L367.3 202.6L376.4 218.5L373.4 220.1L373.5 220.8L363.7 226.4M243.1 101.9L251 107.3L251.8 106.9L254.5 107.5L256.3 107.2L259 108.8L259.5 108.1L261 108.4L261.5 107.6L261.5 118L280.1 118L280 136.1L261.7 136.1L261.5 122.2L261.5 118M455.4 194.9L455.3 194.9L437.7 195.2L434.5 195.2L434.5 190.8L435.3 187.5L435.3 185.7L436.1 183.8L437.1 182.8L438.3 179.3L438.5 177.8L440.3 179.1L442.3 178.9L443.4 180.6L454.4 177.8M322.2 207.7L325 206.1L327.9 211.2L334.5 222.3L317.2 232.7L307.5 216.4M242.9 25.9L223.7 25.8L223.6 25.8L223.6 7.5M204.3 62.1L223.8 62L223.7 80.1L209.4 80.1L204.2 80.1M285.5 333.2L285.4 314.8L285.4 308.1L299.5 313.8L307.1 323.4L310.4 327.4L302 334.6L302 333.1L285.5 333.2M209.4 80.1L209.3 98.2L206 98.2L190.7 98.2L190.7 80.1M242.9 62.1L223.8 62M223.7 80.1L228.2 80.1M224.6 98.1L228.2 98.1L243.1 98.2L243.1 101.9L242.5 101.1L241.3 101.6L241.1 118L224.5 118L224.6 98.1L209.3 98.2M150.8 154.3L164.6 154.3L164.7 172.4M164.5 172.4L164.7 172.4L182.9 172.3L182.8 190.5L179.9 190.5L164.5 190.5L164.5 172.4L134.1 172.4M346.9 236.2L340.3 240.2L338.2 245.9L327.3 241L320 239.5L317.1 234.1L317.2 232.7M444.3 226.3L442.3 224.2L441.8 223.1L439.9 222.3L438.2 218.8L436.6 218.8L436.6 217.7L431.5 216.9L426.6 215.5L425.1 213.7L424.2 213.1L424.2 211.6L423.1 211.5L422.8 209.8L421.5 206.7L421.5 204.3L422.9 203.8L421.4 203.1L422.6 200.5L439.9 200.6L440.8 202.5L441 206.3L441.7 208.5L452.6 209.9L456.4 212L456.4 216.2L454.3 218.6L455 220.5L454.1 223.3L454.8 225.6L454.5 230L454.4 230.7L451.2 231.5L449.1 229.9L447 227.8L444.3 226.3L443.8 224.7L444.7 222.9L444.2 220.7L444.3 219L445.1 218.1L444.5 217.1L445.2 213.7L444.8 211.1L443.4 210.4L441.7 208.5M224.5 154.2L224.6 136.1M285.4 314.8L263.7 314.8M299.5 313.8L308.9 300.4L309.2 300.2L309.6 302.8L319.6 302.9L319 303.9L323.6 309.4L307.1 323.4M238.9 232L256.9 232L256.9 238.1L261.1 238.1L261.3 247.6L238.9 247.6M208.8 247.8L238.9 247.6L238.9 265L218.1 265.1L208.8 265.1L208.8 247.8L208.8 232.2M172 98.1L172 80.1L185.1 80.1M190.7 98.2L187.4 98.2M187.4 118.2L206 118L224.5 118L224.6 136.1L206.1 136.1L206 118L206 98.2M169.3 136.5L187.6 136.2L187.6 154.2L182.9 154.2L169.3 154.3L169.3 136.5M234.5 190.7L219.4 190.5M198 212.5L212.2 212.3L212.4 206.3L213.6 206.7L234.5 206.8L234.6 211.4L239 211.5L238.9 232L218.5 232L218.3 213.9L198 213.7L198 212.5L198 208.6L198.1 190.5L200.9 190.5M213.8 190.5L213.6 206.7M187.4 118.2L187.6 136.2L206.1 136.1L206.1 153.8L201.3 154.1L187.6 154.2M256.1 172.8L256.7 172.8M274.4 172.8L274.1 190.8M271.5 190.8L274.1 190.8L281.1 190.9L290.2 206.5L286.9 207L286.2 210.3L278.7 215.5L277.7 216.1L276.9 215.2L275.2 216.5L271.2 216.2L271.5 190.8L256.1 190.7M261.7 154.4L261.7 136.1L243.2 136.1L243.3 154.3L237.8 154.3M389.8 143.5L392.5 142.1L394.4 140L396.4 140.1L399.6 137.7L402.6 138.2L406.1 137.2L408.2 137.6L409.4 137L409.6 137L411.3 137.4L415.9 136.5L415.9 151.2L415 152.1L414.3 154.2L409.4 154.2L409.4 137M382.2 159.3L387.3 159.4L387.6 160.3L389.7 161.9L392.1 161.9L395.2 163.2L396.9 164.6L397.8 164.2L399.2 165.6L399.2 174.2L402.6 177.1L404.5 179.4L382.2 179.3L382.2 159.3L374.4 159.2L374.4 153.4L374.4 138L389.9 135.6L389.8 143.5L389.7 152.6L389.8 153.5L386.9 153.5L385.4 157.8L387.3 159.4M312 152.5L311.6 170.9L327.5 171.1L327.5 180.9L321.7 181L315.8 184.4L311.5 172.9L311.6 170.9M261.1 238.1L275.2 238.1L275.2 238.8L279.6 238.8L279.7 256.4M267.6 256.3L279.7 256.4L292.9 256.3L293 271.3L281.3 271.3L267.8 271.5L267.6 265.2L267.6 256.3L261.3 256.3L261.3 247.6M242.9 44L223.7 44L223.7 25.8M166 80.1L172 80.1M168.8 98.1L172 98.1L187.4 98.2L187.4 118.2L168.9 118.4L168.8 98.1L153.2 98.1L153.2 80.1M161.3 232L158.1 232L156.7 230.2L156.7 227.6L154.1 225.1L151.3 224.3L147.9 221.9L145.2 224L144.7 223.4L144.7 208.5L160.6 208.6L161.8 208.6L179.9 208.6L179.9 232.3L161.3 232L161 227.4L160.6 208.6M298.9 410.5L280 410.4L280 390.4L285.6 390.4L285.6 386.8M319.6 302.9L326.9 291.6L328.2 292.4L338.1 286L344.7 291.9L344.3 292.5L353.9 292.3L354.9 293L355.3 294.6L356.7 294.6L365 304.7L361.5 307.6L351.6 315.9L350.2 314.2L340.9 302.6L342.2 297.5L342.2 294.5L344.3 292.5M161.8 208.6L161.8 190.5L164.5 190.5M198 208.6L179.9 208.6M267.6 265.2L251.6 265L238.9 265M204.3 43.7L204.3 44M311.5 172.9L297.1 172.8L293.5 172.7L293.5 154.5L298.7 154.6L298.7 152.3M134.8 118.4L150.1 118.4L168.9 118.4L169.3 136.5L150.8 136.5L150.1 118.4L150.1 98.2L153.2 98.1M275 172.8L293.5 172.7M297.1 172.8L297.1 181.7L294.4 183.3L281.1 190.9M281.3 271.3L281.3 286.1L272.1 281.4L268.5 281.1L257.1 280.9L253.9 280.9L253.9 274L251.5 274L251.6 265M315.8 184.4L318.7 190.5L313.8 193.4M306.5 197.5L305 194.9L302.3 196.5L294.4 183.3M420.9 171.8L421.3 171.9L426.8 169.6L429.4 166.4L431 167.1L431 176.6L433.1 177.6L435.3 177.7L434.5 179.2L433.3 178.8L420.9 178.7L420.9 171.8L420 172.7L417.6 171.1L415.4 171.3L414.9 170.5L415 156.7L430.3 156.6L430.8 157.6L431 161.2L431 167.1M292.9 256.3L299.4 256.3L301.4 256.9L309.4 259.4L307.8 262.3L303.3 275.5L299.2 279.7L293 271.3M161.8 190.5L143.6 190.5L134.1 190.5M68.4 194.1L68.4 201.8L68.7 235.6L68.8 242.4L68.4 242.4L68.4 249.6L97.3 231.2L115.7 245.3L120.9 249.5L108 260L104.5 260L66.1 251L68.4 249.6M243.1 118L248.8 118L248.9 118.7L251.6 118.6L253.5 119.5L253.8 118.3L255.9 118.8L257.1 120L258 119.3L259.9 120.7L260.9 120.8L261.5 122.2M279.6 238.8L298.1 238.8L298 241L300.5 242.4L298.6 244.3L298.9 245.9L300.8 246.4L299.2 247.9L299.6 249L298.3 249.1L299.7 252.2L299.7 253.7L301.4 253.9L301.4 256.9M302 334.6L302 357.6M204.3 25.8L223.6 25.8M219.6 154.1L224.5 154.2L237.8 154.3L237.7 172.4L256.1 172.5L256.1 172.8L256.1 190.7L253.1 190.7L237.6 190.7L237.7 172.4L219.5 172.3L219.6 154.1L207.8 154.1L206.1 153.8M303.3 275.5L312.9 283.3L313.9 287.3L310.7 290.2L302.9 293.9L301.7 292.9L301.7 291.4L300.4 290.6L300.4 289.4L301.9 288.6L299.1 287.6L296.9 288.1L294.7 287.4L293.2 287.8L291 287.7L299.2 279.7M262.3 390.5L265.2 388.3L266.6 390.2L280 390.4M280 410.4L278 415L272.4 419.3M355.7 354.3L354.7 357.5M347.9 366.8L346.6 363.6M356.6 348.7L356.2 351M348.4 352.4L345 349.5L345 348.8L356.8 346.8M344.6 364.1L340.1 356.9L341.8 356.9M461 282.7L461.5 279.4L460.9 278L455.9 276.5L454.8 275.9L454.8 274.5L452.6 273.6L453 271.8L451.7 270.4L452.6 268.6L451.7 267.1L459.4 267L466.4 267M143.6 190.5L143.6 208.5L124.8 208.6L124.8 194.1M166.1 25.9L166.1 7.4M422.8 290.6L423.4 289.6L422.3 288.8L423.4 286.8L423.6 284.5L421.2 282.6L421 281.9L440.1 281.7L443.2 281.7L443.3 295.2M442.7 295.5L442.7 293.8L441 294.1L440.9 295.1L437.7 296M451.7 270.4L449.6 269.3L447.5 270.2L446.1 270L445.5 272.2L441.7 273L440.1 272.4L434.7 272.4L429.8 256.8L436.8 256.7L436.6 255.2L453.4 255.3L451.6 259.4L452.9 262.9L451.6 265.4L452.5 266.4L451.7 267.1M351.9 206.2L348 199.8L339.6 204.7L337.8 202.9L339.4 201.5L339.4 200.6L337.8 200.7L335.8 199.5L336.6 198.6L333.8 197L335.9 195.3L334.3 192.9L332.1 193.4L332 191.6L332.7 190.5L331.8 188.8L333.1 187L332.5 186.9L332.5 186.6L346.4 183.1L351.5 191.9L353.1 191L359.4 201.8M338.2 245.9L339.7 246.6L344 258.1L337.6 260.4L336.3 259.7L333.6 257.9L331.2 256.9L329.9 257.4L328.3 256.3L321.9 259.2L319.2 257.5L318.6 254.4L316.9 253L316.8 252L315.4 251L314.3 251.8L313.6 251.1L312.1 251.2L315.3 244.5L320 239.5M214.6 308.5L216.4 308L216.4 304.9L217.7 304.6L218.1 301.1L218.1 292.7L239 292.7M239 315L219.2 315.1M357.7 343L356.8 341.5L356.1 342.2L354.8 340.3L353.3 339L352.9 336.5L351.9 335.7L354.7 333.7L359.2 332.2L362 330.5L364.1 330L364.3 330.7L369.7 330.9L370.7 329.7L370.6 332.1L373.4 332L373.4 333.4L371.5 343.9M346.4 183.1L346.4 171.3L348 171.3L366.1 171.5L367 172.2L366.8 174.1L368 176.1L369.4 177L368.8 179.2L371.3 180.5L370.8 180.7L353.1 191M314.7 115.7L314.7 133.2M299 133.2L298.9 118L298.9 107.7M366.1 171.5L366.4 171.5L366.5 160.4L374.4 160.3L374.4 159.2M382.2 179.3L368.8 179.2M374.4 153.4L366.5 153.3L354.9 153.1L355.3 135.8L371.2 136.1L371.2 138.5L374.4 138M297.5 207.2L308.4 200.7L306.5 197.5L313.8 193.4L322.2 207.7L307.5 216.4L304.3 218.3L297.5 207.2L296.4 205.6L290.2 206.5M252.7 211.7L255.3 213.7L254.4 215L256.2 216.2L257.1 215.2L256.9 232M453.4 255.3L452.6 252.8L454 250.9L452.6 248.5L451.6 248.7L450.7 244.4L449.4 244L449.4 242.4L448.3 239.7L448.7 238.3L447.3 237.1L446.8 234.8L445.7 234L444.5 234.7L443.4 234L439.9 235.2L439.6 234.2L451.2 231.5M454.5 230L459 229L460.6 237.8L459.4 267M340.9 302.6L337.5 305.5L327.6 314L323.6 309.4M440.1 281.7L440.1 272.4M264.5 351.6L238.9 351.8L238.9 333.2M454.4 140.3L452.6 139.9L451 140.4L449.9 139.7L448.2 140.3L447.4 141.3L447.6 142.6L442.4 142L441.2 140.8L437.5 140.9L437.1 141.5L433.9 142.4L432.7 141.5L431.3 139.7L429.9 139.8L429.3 139L429.4 123.4L429.7 123.3M120.9 249.5L151.8 274.9L160.5 282.1M108.3 307.8L108 260M166.1 25.9L135 25.9M454.4 157.6L432.6 157.6L432.7 141.5M338.1 286L338.2 285.9L348.5 274.9L348.7 275.8L354.9 272.3L356.7 270.4L357.7 271.3L360.6 270.8L361.9 271.1L362.8 275.2L364.7 278.7L359.5 285.7L353.9 292.3M298.1 238.8L299.2 238L298.1 237.6L297.6 235.3L298.3 234.4L317.1 234.1M312.1 251.2L309.6 257L310.4 257.7L309.4 259.4M340.1 356.9L338.1 354.3L337.2 355L334.3 355.2L332.2 353.1L331 353.8L330.2 353.2L336.1 343.9M343.7 337.1L345.6 337L346.1 337.9L347.8 337.2L350.1 339.3L352.4 339.9L353.3 339M373.4 332L373.9 320.1L386.1 312.5L389.3 309L390.6 311.3L390.4 314.2L393.3 316.1L392.6 316.7L393.3 319.9L396.4 320L397.3 321L397.8 322.8L399.4 323.9L400.1 325.5L402.4 325.8M280 136.1L280.1 154.4L275 154.4M326.9 291.6L326.2 290.9L323.8 290.3L323.2 289L322.2 288.7L321.7 287.1L321 287.3L320.4 285.8L319.5 285.4L319.2 283.6L318.3 283L317.7 281.9L321.3 279.4L322.4 277.6L324.2 276L326.4 274.3L338.2 285.9M263.8 292.5L278.3 292.7L279.2 293.1L279 295.1L281 295.2L285.2 289.9L285.4 296.9L285.4 308.1M182.8 190.5L198.1 190.5M336.1 390L337.1 390M339.1 418.1L338.2 418.1M314.4 392.9L315.7 391.9L319.5 391.4L321.5 389.8L323.6 390.5L326.8 389.8M333.8 418.1L318.9 418.2L315.4 417.6L314.4 417.4L314.4 410.6M397.8 164.2L396.8 154.3L409.4 154.2M415 152.1L415 156.7M408.8 241.4L407.6 256.2L407.5 256L399.1 255.9L391 250.9L389.8 241.2L378.9 242.9L378.6 241.5L377.3 239.3L377.8 238.4L376.3 236.7L378.9 235.8L383.2 232.8L385.7 231.8L393.3 231.7L394.7 232.3L396.8 232.1L397.8 234L396.2 236.1L397.7 238.6L398.5 238.5L405 233.2L405 238.2L406.9 240.3L406.2 241.5L408.8 241.4L409.3 239.8L411.5 239.5L411.7 241.1L413.3 242.9L415.7 244.6L415.2 247.5L416.4 248.4L416.7 249.8L418.5 248.9L420.1 251.9L419.4 253.1L421.7 253.2L426.2 255.1L425.1 255.9L425.7 256.6L426 256.9L414.5 262.7L412.4 263.8L413.1 262.6L412 261.4L409.2 260L407.6 256.2M414.9 170.5L414.5 171.5L413.1 170.4L412 170.8L408.2 168.8L406.8 169.2L406.8 169.2L406.2 169L406.2 169L406.1 169L406.1 169L406 169L406 169L406 169L406 169L405.9 169L405.9 169L403.7 169L399.2 165.6M425.7 256.6L429.8 256.8M421 281.9L420.4 280.4L420.9 278.2L419.2 277.3L416.9 270.1L414.5 262.7M336.3 259.7L331.8 268.5L326.4 274.3M324.2 276L307.8 262.3M416.9 270.1L411.5 275.3L409.9 275.9L405.4 272.3L403.6 272.8L402.6 271.1L400.8 270L399.4 271.4L398.3 271.4L396.6 272.9L393.4 273.5L391.9 273.3L391.9 266.9L391.9 263.1L391 250.9M337.6 260.4L342.3 263.1L346.5 266.3L348.5 274.9M405 233.2L421.9 219.6L421.8 221.1L424 222L424.7 223.8L424 224.9L425.4 225.8L425.2 227.3L426 229.5L422.6 233.8L413.3 242.9M327.9 211.2L339.6 204.7M257.1 215.2L259.4 215.5L260.3 218L260.9 217.2L261.7 218.1L262.9 217.1L262.7 215.9L264.1 217.1L267.3 218.6L267.6 217.6L269.9 215.6L271.2 216.2M275.2 216.5L275.2 238.1M389.3 309L390.3 307.7L392.1 305.8L393.6 305.1L397.2 306.5L399.9 304.4L400.3 302.4L400.9 302.2L400.9 300.4L404 300.3L405.4 294.5L408.2 294.3L408.7 293.7L411.1 294L411.3 295.6L412.7 295.5L412.1 299.2L418.3 310.1M416.7 313.5L416.2 315.3M134.9 98.2L150.1 98.2M410.7 211L413 211.9L414.4 211.4L415.3 213.2L416.8 214.1L416.8 216.2L418.1 216L420.3 217.9L421.9 219.6M393.3 231.7L392.9 230L394.5 228.8L393.9 228L394.7 224.3L397.1 222.4L396.9 220.8L395.8 220L395.2 216.7L393.9 216.6L394.1 214.7M278.7 215.5L279.6 216.9L281 217.6L283.1 217.2L283.6 218.5L286.5 218.5L286.2 219.9L287.3 219.5L287.8 217.7L288.9 218.7L288.7 221.2L290.6 220.3L291.2 220.9L291 222.6L293.1 222.2L291.7 224.4L293.4 224.6L293.9 226L293.8 227.4L295.8 229.1L294.4 230.5L295.3 231.9L296.8 230.6L297.7 232.4L296.7 232.9L298.3 234.4M356.7 270.4L358.6 268.9L358.9 267.1L360.5 266.5L362.2 264.8L369.9 262.8L373.8 261.1L374.3 261.4L375.4 262.2L377.8 261.2L379.6 261.8L379.4 263.4L381.8 265.1L381.5 267.7L379.2 268.5L379.4 271.2L378.1 271.3L379.7 274.2L379.2 274.8L375.7 273.9L374.7 273L366.5 274.4L364.1 274.4L362.8 275.2M351.3 113.3L351.3 135.3L335.8 134.8M332.1 134.6L332.2 114.6M261.5 107.6L261.5 94.7M298.9 118L280.1 118M376.4 218.5L392.5 209.9M374.3 261.4L374.4 260L375.3 259.8L374.5 258.7L372.7 257.4L372.1 254.6L370.2 254.7L369.8 252.7L367.6 252L366.8 251L363.6 250.5L364.7 248.2L368.7 246.2L371.1 241.2L372.9 238.9L376.3 236.7L375.7 235.3L376.3 233.1L375.3 232.4L374.4 229.8L374.4 228.1L373.1 225.1L373.5 220.8M327.6 314L322.6 318.3L329 326.3M321.8 332.3L329 326.3L334.5 321.7L337.3 322.9L338.6 324.2L338.6 325L341.1 324.2L342.8 325.5L343.7 327.9L342.9 334.7L344 336.4L343.7 337.1L336.1 343.9L334.1 342.9L333.1 343.1L332.4 342L329.8 341.4L329.6 338.7L327.3 338.1L326.5 338.4L324.7 337.6L323.4 334L321.8 332.3L320.1 332.2L316.9 330.2L313.8 331.4L310.4 327.4M350.2 314.2L338.6 324.2M144.7 223.4L142.5 224.5L138.9 221.1L136 220.2L134.4 219.6L134 220.4L130.1 220.2L127.8 219.5L127.1 217.8L124.7 218.5L122.4 217.7L120.1 217.8L119.1 216.5L118.6 214.6L118.9 212.8L118.2 211.4L118.3 209.6L117.6 208.9L116 209.3L114.8 208.5L124.8 208.6M143.6 208.5L144.7 208.5M341.4 425.9L340.8 425.9M336.9 425.9L335.5 425.9L333.5 429.5L332.4 429.1L330.8 429.6L330.7 430.6L318.9 428.6L318.9 425L313.8 424.4L315.4 417.6M461.8 211.3L459.5 210.2L456.4 212M439.9 200.6L438.9 198.2L437.7 197.2L437.7 195.2M291 287.7L289 288L287.6 288.8L286.2 288.7L281.3 286.1M430.3 156.6L428.5 155.7L426.8 153.3L427.1 137.6L428.3 138.9L429.3 139M432.6 157.6L430.8 157.6M396.8 154.3L396.7 153.5L389.8 153.5M366.5 160.4L366.5 153.3M30.1 219.6L31.5 218L31.5 215.7L30.2 215.7L30.1 194M420.9 178.7L420.9 188.4L404.1 188.5L403.4 188L404 185.7L403.1 184.3L404.5 181.9L404.5 179.4M318.9 428.6L318.9 440.1L318.6 440.6M293.1 432.4L296.4 424.5L299.9 417.1L302.5 410.5M378.9 242.9L378.3 244L379.1 245.1L378.6 247.6L379.1 249.7L378.2 252.2L380.3 256.7L381.2 259.6L379.4 263.4M362.2 264.8L360.3 263.8L358.5 263.8L356.8 260.9L353.9 258.1L352.2 254.7L350.7 253.9L362.8 246.7L364.7 248.2M389.9 135.6L389.9 133.5L391.1 133.6L393.4 132.1L396.2 133.1L397.6 132.4L400.3 132.8L401.7 134.1L402.9 133.7L405.6 135.5L409.4 136.8L409.6 137M179.9 232.3L197.7 232.3M208.8 265.1L207.3 265.2L180.5 265.1L181.3 263.5L182.5 262.7L183.7 263L182.5 260.4L181.1 259.6L182.5 258.1L183.3 255.4L184.5 253.8L183.8 252.7L184.3 251.3L182.2 249.9L180.1 250L179.9 248.8L178.7 248.1L178.5 245.9L177.8 245.6L178 243.8L176.9 240.8L175.8 240.1L176.4 239.2L173.6 237.4L172.2 236L171.5 236.4L170.2 235.5L169 236.1L167 235.8L164.8 234.3L161.7 234.1L160.5 233L158.1 232M344 258.1L350.7 253.9M362.8 246.7L363.2 245.6L361.9 244.8L362.3 243.7L360.3 241.2L360.6 239.5L359 239.8L358.1 238.6L357.6 235.6L356.7 232.9L355.4 231.2M304.3 218.3L304.5 218.6L293.9 226M114.8 208.5L114 207.7L114.3 206.3L113 206.1L111.8 204.6L110.7 204.9L108.1 203.6L107 198.7L105 199.5L102.7 194.6L101.7 194.1M470.1 228.3L459 229M379.7 274.2L381.9 276.9L380.5 278.4L380.4 281.3L381.5 282.2L380.6 283.8L381.3 285L383.2 285.2L383.7 288.4L384.5 288.7L384 293.5L381.8 293.6L381 292.7L378.7 292.3L377.8 291.3L375.7 290.8L375.3 288.8L374.3 288L372.7 284.1L370.2 284.3L365.9 280.9L364.7 278.7M136 220.2L123.2 236.1L115.7 245.3M97.3 231.2L100.1 194.1M335.3 153L348.3 153.1L348 171.3M346.4 171.3L329.8 171.1L330.1 152.9M318.3 283L313.9 287.3M331.5 366.5L328.5 366L327 364.5L326.8 365.6L325.5 364.9L324.8 363.5L323.7 363.5L321.7 362.2L320.8 362.7L320.4 361.3L321 360.2L320.9 358.4L319.6 358.6L318.1 357.7L317.5 357.2L317.3 355.3L320.4 352.7L329.2 354.7L330.2 353.2M135 43.8L166.1 43.6M180.1 250L167 249.8L167 252.3L159.7 252.2L159.7 265.3L151.8 265.3L151.8 274.9M257.1 280.9L257.1 292.5M242.4 292.7L242.3 290.5L240.6 289L242 288.5L241.7 286.2L242.4 285.6L241.8 283.4L242.8 281.4L243.3 276L243.8 276L244.1 273.7L251.5 274M348.3 153.1L354.9 153.1M341.5 377.6L339.9 377.6M337.8 378.2L319.6 378.4L318.3 377.1L317.8 375.8L315.9 375.1L316.3 369.3L316.2 364.8L321 360.2M427.1 137.6L424.8 136.3L423.6 136.7L419.8 136.4L418.6 136.7L417.1 136.1L415.9 136.5M409.4 136.8L409.3 116.3L409.4 116.1M435.3 177.7L436.2 177.2L437.5 178L438.5 177.8M422.6 200.5L420.9 200.5L420.9 188.4M180.5 265.1L180.4 286.1M436.6 255.2L432.5 235.1L435.9 233.1L439.6 234.2M351.6 315.9L355.4 317.7L356.8 321.9L358.6 323L359.6 324.7L359.4 326.1L362 330.5M235.4 351.9L238.9 351.8M381.8 293.6L382.8 294.1L383.4 296.1L382.9 297.3L384.1 297.7L382.8 298.9L385.9 301.5L386.8 303.1L386.8 304.7L388.7 305.5L389.3 307.5L390.3 307.7M373.9 320.1L362.2 308.3L372.5 301.7L374 297.2L378.7 292.3M311.8 390.7L311.8 375.1L315.9 375.1M389.8 241.2L392.5 240.6L394.9 239.3L397.2 240L398.5 238.5M419.8 295.5L418.1 295.4L417.2 296.5L417.2 296.5L416.7 297.4L414.5 297.9L412.7 295.5M405.4 294.5L399.1 291.2L391.1 285.8L386.2 270.3L388 271.8L389.3 272L391 273.7L391.9 273.3M371.3 180.5L373.8 181.5L374.8 183.5L376.6 183.7L377.8 185.5L379.4 185.2L378.6 186.6L379 187.5L380.9 187.4L381.2 191L382.6 190.5L382.9 193.6L367.3 202.6M431 161.2L438 165.3L441.9 165.3L445.5 163.9L446 163L447.5 163.3L447.9 164.7L449.8 165L451.1 163.4L452.6 163.8L452 164.5L453.1 165.6L454.4 165.4M389.9 133.5L390.1 118.3L390.3 117.7M280.1 154.4L293.5 154.5M218.1 265.1L218.1 292.7M381.5 267.7L381.8 267.6L391.9 266.9M391.1 285.8L385.9 288.3L383.7 288.4M320.4 352.7L320.6 352.4L310.7 332.5L313.8 331.4M426.8 153.3L424.2 151.6L422.7 149.6L419.9 149.5L417.1 151.1L415.9 151.2M201.3 172.2L201.3 154.1M305.6 357.6L318.1 357.7M329.8 171.1L327.5 171.1M280 136.1L299 136.2M426 229.5L429.7 231.3L433.9 232L435.9 233.1M420.3 217.9L425.1 213.7M164.6 154.3L169.3 154.3M404.1 188.5L405.2 190.6M383.1 193.9L405.2 190.6L405.4 193.3L404.3 195.8L405.4 197.2L404.5 200.6L405.7 200.9L406.4 203L406.1 204L408.3 205.1L410.6 208.3L410.7 211L397.2 213.1L397.5 213.7L394.1 214.7L393.8 212.7L394.9 212.6L394.5 211.4L395.2 210L394.3 208.5L393.5 208.9L393.1 210.8L392.5 209.9L392 207.6L389.2 206.6L389.3 204.3L385.5 203L385.7 201.1L385.1 200.7L386 199.3L384 199.4L384.8 197.7L384 195.9L382.7 195L383.1 193.9L382.9 193.6M318.7 190.5L327 185.5L327.5 185.7L329.2 186.8L329.3 187.9L331.1 188.6L331.2 187.4L332.5 186.9M327.5 180.9L327.5 185.7M362.2 308.3L361.5 307.6M309.2 300.2L309.6 298.7L308 298.7L307.9 298L306.1 296.8L305.5 295.5L303.3 295.3L302.9 293.9M371.2 136.1L371.5 122.5M285.2 289.9L286.2 288.7M351.3 135.3L355.3 135.8M241.1 118L243.1 118L243.2 136.1L224.6 136.1M179.9 190.5L179.9 208.6M280.1 102.3L280.1 118M239 315L263.7 314.8M263.7 314.8L263.9 333.5M263.9 333.5L238.9 333.2M238.9 333.2L239 315M204.3 44L223.7 44M223.7 44L223.8 62M204.3 62.1L204.3 44M239 292.7L242.4 292.7M242.4 292.7L257.1 292.5M257.1 292.5L263.8 292.5M263.8 292.5L263.7 314.8M239 315L239 292.7M238.9 232L238.9 247.6"/>
+        <a href="#city-fort-worth"><title>Fort Worth</title><circle cx="324.4" cy="166.4" r="12.5"/><text x="324.4" y="171">1</text></a>
+        <a href="#city-el-paso"><title>El Paso</title><circle cx="17.8" cy="205.6" r="12.5"/><text x="17.8" y="210.2">2</text></a>
+        <a href="#city-waco"><title>Waco</title><circle cx="343.5" cy="212.8" r="12.5"/><text x="343.5" y="217.4">3</text></a>
+        <a href="#city-austin"><title>Austin</title><circle cx="325.2" cy="259.2" r="12.5"/><text x="325.2" y="263.8">4</text></a>
+        <a href="#city-san-marcos"><title>San Marcos</title><circle cx="313.5" cy="282.4" r="12.5"/><text x="313.5" y="287">5</text></a>
+        <a href="#city-san-antonio"><title>San Antonio</title><circle cx="294.9" cy="300.6" r="12.5"/><text x="294.9" y="305.2">6</text></a>
+        <a href="#city-corpus-christi"><title>Corpus Christi</title><circle cx="334.3" cy="369.6" r="12.5"/><text x="334.3" y="374.2">7</text></a>
+        <a href="#city-mcallen"><title>McAllen</title><circle cx="305.8" cy="433.8" r="12.5"/><text x="305.8" y="438.4">8</text></a>
+        <a href="#city-paris"><title>Paris</title><circle cx="400.5" cy="125.2" r="12.5"/><text x="400.5" y="129.8">9</text></a>
+        <a href="#city-mckinney"><title>McKinney</title><circle cx="363.7" cy="137.7" r="12.5"/><text x="363.7" y="142.3">10</text></a>
+        <a href="#city-irving"><title>Irving</title><circle cx="349.5" cy="159.6" r="12.5"/><text x="349.5" y="164.2">11</text></a>
+        <a href="#city-dallas"><title>Dallas</title><circle cx="374.9" cy="165" r="12.5"/><text x="374.9" y="169.6">12</text></a>
+        <a href="#city-the-woodlands"><title>The Woodlands</title><circle cx="402.5" cy="264.5" r="12.5"/><text x="402.5" y="269.1">13</text></a>
+        <a href="#city-houston"><title>Houston</title><circle cx="400.9" cy="290.5" r="12.5"/><text x="400.9" y="295.1">14</text></a>
+        <a href="#city-seabrook"><title>Seabrook</title><circle cx="426.8" cy="288.7" r="12.5"/><text x="426.8" y="293.3">15</text></a>
+        <a href="#city-galveston"><title>Galveston</title><circle cx="425.1" cy="314.7" r="12.5"/><text x="425.1" y="319.3">16</text></a>
+      </svg>
+      <figcaption><b class="full">26.2</b> marathon <b>13.1</b> half<br><a href="/assets/texas-marathon-map-2027.jpg">See the big marathons and halfs as a picture to save or share</a></figcaption>
+      </figure>
+      <div class="stops">
+      <div class="stop" id="city-paris"><h3><i>9</i>Paris</h3><ul><li><a href="https://runsignup.com/Race/TX/Paris/ParisTexasMarathon">Paris Texas Marathon</a><span><time>Sep 18–19</time><small>100K, 50K, 10K, 5K</small><b class="full">26.2</b><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-mckinney"><h3><i>10</i>McKinney</h3><ul><li><a href="https://raceroster.com/events/2027/118952/mckinney-historic-half">McKinney Historic Half</a><span><time>Apr 3</time><small>5K</small><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-irving"><h3><i>11</i>Irving</h3><ul><li><a href="https://runsignup.com/Race/TX/Irving/IrvingMarathon">Irving Marathon</a><span><time>Mar 20–21</time><small>10K, 5K</small><b class="full">26.2</b><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-dallas"><h3><i>12</i>Dallas</h3><ul><li><a href="https://dallasmarathon.com/">Dallas Marathon</a><span><time>Dec 10–12</time><small>50K, 10K, 5K</small><b class="full">26.2</b><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-the-woodlands"><h3><i>13</i>The Woodlands</h3><ul><li><a href="https://www.thewoodlandsmarathon.com/">The Woodlands Marathon</a><span><time>Feb 27</time><small>10K</small><b class="full">26.2</b><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-houston"><h3><i>14</i>Houston</h3><ul><li><a href="https://www.chevronhoustonmarathon.com/registration/">Houston Marathon</a><span><time>Jan 16–17</time><small>5K</small><b class="full">26.2</b><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-seabrook"><h3><i>15</i>Seabrook</h3><ul><li><a href="https://runsignup.com/Race/Events/TX/Seabrook/SeabrookLuckyTrails">Seabrook Lucky Trails</a><span><time>Mar 12–14</time><small>quarter marathon, 5K</small><b class="full">26.2</b><b>13.1</b></span></li></ul></div>
+      <div class="stop" id="city-galveston"><h3><i>16</i>Galveston</h3><ul><li><a href="https://runsignup.com/Race/TX/Galveston/GalvestonMarathon">Galveston Marathon</a><span><time>Feb 21</time><small>5K</small><b class="full">26.2</b><b>13.1</b></span></li></ul></div>
+      </div>
+    </div>
+ </section>
+ <!-- end race map -->
+ <div class="guide">
+  <section id="dates">
+    <h2>2027 Texas races by month</h2>
+    <p>Road and trail races with a 2027 date, from 5Ks to marathons. Save the ones you like in <a class="play" href="https://play.google.com/store/apps/details?id=com.thundergoat.racetracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_content%3Dtexas-top">RaceTracker, our free Android app</a>.</p>
+    <div class="table"><table>
+      <thead><tr><th>Race</th><th>2027 date</th><th>Distances</th></tr></thead>
+      <tbody>
+        <tr class="state"><th colspan="3" scope="rowgroup">January</th></tr>
+        <tr><td><a href="https://www.active.com/mcallen-tx/running/distance-running-races/mcallen-marathon-scott-crane-run-and-running-series-2026-2027-2025">McAllen Marathon</a> <span class="city">McAllen</span></td><td>January 16</td><td>Marathon, half, relay, 10K, 5K</td></tr>
+        <tr><td><a href="https://www.chevronhoustonmarathon.com/registration/">Houston Marathon</a> <span class="city">Houston</span></td><td>January 16 and 17</td><td>Marathon, half, 5K</td></tr>
+        <tr class="state"><th colspan="3" scope="rowgroup">February</th></tr>
+        <tr><td><a href="https://youraustinmarathon.com/">Austin Marathon</a> <span class="city">Austin</span></td><td>February 14</td><td>Marathon, half, 5K</td></tr>
+        <tr><td><a href="https://runsignup.com/Race/TX/Waco/RodeoStampedeWaco">Rodeo Stampede Waco</a> <span class="city">Waco</span></td><td>February 14</td><td>Half, quarter marathon, 5K, 1 mile</td></tr>
+        <tr><td><a href="https://runsignup.com/Race/TX/Galveston/GalvestonMarathon">Galveston Marathon</a> <span class="city">Galveston</span></td><td>February 21</td><td>Marathon, half, 5K</td></tr>
+        <tr><td><a href="https://www.thewoodlandsmarathon.com/">The Woodlands Marathon</a> <span class="city">The Woodlands</span></td><td>February 27</td><td>Marathon, half, 10K</td></tr>
+        <tr><td><a href="https://www.cowtownmarathon.org/">Cowtown Marathon</a> <span class="city">Fort Worth</span></td><td>February 27 and 28</td><td>Marathon, half, 10K, 5K</td></tr>
+        <tr><td><a href="https://www.elpasomarathon.org/">El Paso Marathon</a> <span class="city">El Paso</span></td><td>February 27 and 28</td><td>Marathon, half, 5K</td></tr>
+        <tr><td><a href="https://runsignup.com/Race/Events/TX/CorpusChristi/RodeoStampedeCorpusChristi">Rodeo Stampede Corpus Christi</a> <span class="city">Corpus Christi</span></td><td>February 28</td><td>Half, quarter marathon, 5K, 1 mile</td></tr>
+        <tr class="state"><th colspan="3" scope="rowgroup">March</th></tr>
+        <tr><td><a href="https://www.active.com/san-antonio-tx/running/distance-running-races/run-the-alamo-2027">Run the Alamo</a> <span class="city">San Antonio</span></td><td>March 6 and 7</td><td>Marathon, half, 10K, 5K</td></tr>
+        <tr><td><a href="https://runsignup.com/Race/TX/SanMarcos/RodeoStampedeAustin">Rodeo Stampede Austin</a> <span class="city">San Marcos</span></td><td>March 7</td><td>Half, quarter marathon, 5K, 1 mile</td></tr>
+        <tr><td><a href="https://runsignup.com/Race/Events/TX/Seabrook/SeabrookLuckyTrails">Seabrook Lucky Trails</a> <span class="city">Seabrook</span></td><td>March 12 to 14</td><td>Marathon, half, quarter marathon, 5K</td></tr>
+        <tr><td><a href="https://runsignup.com/Race/TX/SanAntonio/RodeoStampedeSanAntonio">Rodeo Stampede San Antonio</a> <span class="city">San Antonio</span></td><td>March 14</td><td>Half, quarter marathon, 5K, 1 mile</td></tr>
+        <tr><td><a href="https://runsignup.com/Race/TX/Irving/IrvingMarathon">Irving Marathon</a> <span class="city">Irving</span></td><td>March 20 and 21</td><td>Marathon, half, 10K, 5K</td></tr>
+        <tr class="state"><th colspan="3" scope="rowgroup">April</th></tr>
+        <tr><td><a href="https://raceroster.com/events/2027/118952/mckinney-historic-half">McKinney Historic Half</a> <span class="city">McKinney</span></td><td>April 3</td><td>Half, 5K</td></tr>
+        <tr><td><a href="https://www.cap10k.com/">Statesman Capitol 10,000</a> <span class="city">Austin</span></td><td>April 11</td><td>10K</td></tr>
+        <tr class="state"><th colspan="3" scope="rowgroup">May</th></tr>
+        <tr><td><a href="https://raceroster.com/events/2027/139382/2027-badass-texas-half-marathon-10k-and-5k">Badass Texas Half Marathon</a> <span class="city">Waco</span></td><td>May 30</td><td>Half, 10K, 5K</td></tr>
+        <tr class="state"><th colspan="3" scope="rowgroup">September</th></tr>
+        <tr><td><a href="https://runsignup.com/Race/TX/Paris/ParisTexasMarathon">Paris Texas Marathon</a> <span class="city">Paris</span></td><td>September 18 and 19</td><td>Marathon, half, 100K, 50K, 10K, 5K</td></tr>
+        <tr class="state"><th colspan="3" scope="rowgroup">December</th></tr>
+        <tr><td><a href="https://dallasmarathon.com/">Dallas Marathon</a> <span class="city">Dallas</span></td><td>December 10 to 12</td><td>Marathon, half, 50K, 10K, 5K</td></tr>
+      </tbody></table></div>
+    <p class="small">Dates are from each race's own site or sign-up page, checked in December 2026 and January 2027. Dates can change, so check with the race before you book travel.</p>
+    <div class="save">
+      <div>
+        <h3>Found a race you like?</h3>
+        <p>Save your races in RaceTracker. You get a countdown, plus reminders for packet pickup and race morning. It's free, with no account to make.</p>
+        <a class="badge" href="https://play.google.com/store/apps/details?id=com.thundergoat.racetracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_content%3Dtexas-dates"><img src="/assets/google-play-badge.png" alt="Get it on Google Play"></a>
+      </div>
+      <img class="shot" loading="lazy" data-shot="upcoming" alt="The next race in RaceTracker, with its date, place and a 7-day countdown">
+    </div>
+  </section>
+
+  <section id="marathons">
+    <h2>Texas marathons in 2027</h2>
+    <p>These 12 races have a full marathon.</p>
+    <div class="table"><table>
+      <thead><tr><th>Marathon</th><th>2027 date</th><th>Where</th></tr></thead>
+      <tbody>
+        <tr><td>McAllen Marathon</td><td>January 16</td><td>McAllen</td></tr>
+        <tr><td>Houston Marathon</td><td>January 16 and 17</td><td>Houston</td></tr>
+        <tr><td>Austin Marathon</td><td>February 14</td><td>Austin</td></tr>
+        <tr><td>Galveston Marathon</td><td>February 21</td><td>Galveston</td></tr>
+        <tr><td>The Woodlands Marathon</td><td>February 27</td><td>The Woodlands</td></tr>
+        <tr><td>Cowtown Marathon</td><td>February 27 and 28</td><td>Fort Worth</td></tr>
+        <tr><td>El Paso Marathon</td><td>February 27 and 28</td><td>El Paso</td></tr>
+        <tr><td>Run the Alamo</td><td>March 6 and 7</td><td>San Antonio</td></tr>
+        <tr><td>Seabrook Lucky Trails</td><td>March 12 to 14</td><td>Seabrook</td></tr>
+        <tr><td>Irving Marathon</td><td>March 20 and 21</td><td>Irving</td></tr>
+        <tr><td>Paris Texas Marathon</td><td>September 18 and 19</td><td>Paris</td></tr>
+        <tr><td>Dallas Marathon</td><td>December 10 to 12</td><td>Dallas</td></tr>
+      </tbody></table></div>
+  </section>
+
+  <section id="areas">
+    <h2>Find races near you</h2>
+    <h3>Houston and Galveston</h3>
+    <p>Houston Marathon (Jan. 16 and 17), Galveston Marathon (Feb. 21), The Woodlands Marathon (Feb. 27), Seabrook Lucky Trails (March 12 to 14).</p>
+    <h3>Dallas and Fort Worth</h3>
+    <p>Cowtown Marathon (Feb. 27 and 28), Irving Marathon (March 20 and 21), McKinney Historic Half (April 3), Paris Texas Marathon (Sept. 18 and 19), Dallas Marathon (Dec. 10 to 12).</p>
+    <h3>Austin, San Antonio and Waco</h3>
+    <p>Austin Marathon (Feb. 14), Rodeo Stampede Waco (Feb. 14), Run the Alamo (March 6 and 7), Rodeo Stampede Austin (March 7), Rodeo Stampede San Antonio (March 14), Statesman Capitol 10,000 (April 11), Badass Texas Half Marathon (May 30).</p>
+    <h3>South and west Texas</h3>
+    <p>McAllen Marathon (Jan. 16), El Paso Marathon (Feb. 27 and 28), Rodeo Stampede Corpus Christi (Feb. 28).</p>
+    <h3>Nearby states</h3>
+    <p>There is a 2027 race calendar for <a href="/arkansas-race-calendar/">Arkansas</a> too, or see <a href="/race-calendars/">all states</a>. The <a href="/plan-your-race-season/">2027 season page</a> has help planning your year.</p>
+  </section>
+ </div>
+</main>
+
+<section class="app">
+  <div class="wrap feature">
+    <div class="text">
+      <div class="kicker">Plan it in RaceTracker</div>
+      <h2>Keep your whole race season in one place</h2>
+      <p class="sub">RaceTracker is a free race calendar and race log for Android. There's no account to make, and your races stay on your phone.</p>
+      <ul class="ticks">
+        <li><span class="tick">✓</span><span><b>Any distance:</b> 5K, 10K, half, marathon, or type your own, such as 8K or 10 miles.</span></li>
+        <li><span class="tick">✓</span><span><b>Considering:</b> save the races you might run, apart from the ones you've entered.</span></li>
+        <li><span class="tick">✓</span><span><b>Month and year calendars:</b> see how your races fit together.</span></li>
+        <li><span class="tick">✓</span><span><b>Notes and reminders:</b> keep parking and gear in the race's notes, and get reminders for race day and packet pickup.</span></li>
+      </ul>
+      <div style="margin-top:34px"><a class="badge" href="https://play.google.com/store/apps/details?id=com.thundergoat.racetracker&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_content%3Dtexas-page"><img src="/assets/google-play-badge.png" alt="Get it on Google Play"></a></div>
+      <p class="more" style="margin:26px 0 0"><a href="/">See everything RaceTracker does</a></p>
+    </div>
+    <div class="shots">
+      <div class="phone"><img loading="lazy" data-shot="considering" alt="The Considering tab with races for January, April and October 2027"></div>
+      <div class="phone"><img loading="lazy" data-shot="calendar-year" alt="The year calendar with a marker for every race"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© 2027 RaceTracker · Made in Ohio</div>
+    <div><a href="/race-calendars/">Race calendars by state</a> · <a href="/plan-your-race-season/">2027 race calendar</a> · <a href="/ultra-race-calendar/">2027 ultra race calendar</a> · <a href="/track-race-results-android/">Track race results on Android</a> · <a href="/printable-pace-band/">Printable pace band</a> · <a href="https://racetracker.run/racetracker-privacy/">Privacy policy</a> · <a href="https://racetracker.run/racetracker-privacy/TERMS">Terms of use</a> · <a href="mailto:racetracker03@gmail.com">racetracker03@gmail.com</a></div>
+    <div style="flex-basis:100%">RaceTracker is not affiliated with or endorsed by Garmin, Strava, any race or any race registration service. Google Play and the Google Play logo are trademarks of Google LLC.</div>
+  </div>
+</footer>
+
+<script>
+  // Light is the brand-blue look with blue light screenshots; dark (the default) has green dark ones. The nav button
+  // switches between them and remembers the choice; ?theme=light or ?theme=dark in a link wins over it.
+  const toggle = document.querySelector('.theme-toggle');
+  function apply(light) {
+    if (light) document.documentElement.dataset.theme = 'light'; else delete document.documentElement.dataset.theme;
+    const mine = light ? 'blue-light' : 'green-dark', other = light ? 'green-dark' : 'blue-light';
+    document.querySelectorAll('img[data-shot]').forEach(img => {
+      const name = img.dataset.shot, phone = img.closest('.phone');
+      if (phone) phone.dataset.name = name + ' (screenshot to come)';
+      if (phone) phone.classList.remove('missing');
+      img.onerror = () => phone && phone.classList.add('missing');
+      img.src = `/screens/${img.hasAttribute('data-other-theme') ? other : mine}/${name}.jpg`;
+    });
+    toggle.setAttribute('aria-pressed', light);
+    toggle.title = toggle.ariaLabel = light ? 'Switch to dark mode' : 'Switch to light mode';
+  }
+  // A visitor who arrived on a tagged link (racetracker.run/?utm_source=instagram&...) keeps that source on the way
+  // to Play, so Play Console still credits the install to it; each button's utm_content still says which one.
+  const params = new URLSearchParams(location.search);
+  if (params.get('utm_source')) {
+    document.querySelectorAll('a.badge, a.play').forEach(a => {
+      const url = new URL(a.href), button = new URLSearchParams(url.searchParams.get('referrer') || '').get('utm_content');
+      const ref = new URLSearchParams();
+      for (const k of ['utm_source', 'utm_medium', 'utm_campaign']) if (params.get(k)) ref.set(k, params.get(k));
+      ref.set('utm_content', params.get('utm_content') || button);
+      url.searchParams.set('referrer', ref.toString());
+      a.href = url.toString();
+    });
+  }
+  const asked = params.get('theme');
+  let saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  apply((asked || saved) === 'light');
+  toggle.addEventListener('click', () => {
+    const light = !document.documentElement.dataset.theme;
+    apply(light);
+    try { localStorage.setItem('theme', light ? 'light' : 'dark'); } catch (e) {}
+    if (asked) history.replaceState(null, '', location.pathname + location.hash);   // drop ?theme, now out of date
+  });
+</script>
+<!-- Cloudflare Web Analytics: counts visits without cookies or personal data; the site's DNS stays grey-cloud for GitHub Pages -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bbf7a8657eec4d408595b7e7a396d481"}'></script>
+</body>
+</html>
