@@ -216,6 +216,20 @@
     .mapgrid figure { grid-column: 1 / -1; order: -1; position: static; width: 100%; max-width: 480px; margin: 0 auto; }
   }
   @media (max-width: 620px) { .racemap h2 { font-size: 29px; } .mapgrid { grid-template-columns: 1fr; gap: 12px; } }
+  /* Short header on phones, so the map and the dates start higher up. */
+  @media (max-width: 620px) {
+    .hero .wrap { padding-top: 20px; padding-bottom: 18px; }
+    .hero .eyebrow { display: none; }
+    .hero h1 { font-size: 28px; margin: 0 0 6px; }
+    .hero p.lead { font-size: 15.5px; line-height: 1.4; }
+    .toc { gap: 6px; margin-top: 12px; }
+    .toc a { font-size: 13px; padding: 8px 10px; white-space: nowrap; }
+    .toc a[href="#areas"] { display: none; }
+    .hero .date { font-size: 12.5px; margin-top: 10px; }
+    .racemap { padding-top: 24px; }
+    .racemap .sub { font-size: 16px; }
+    .mapgrid { margin-top: 14px; }
+  }
 </style>
 </head>
 <body>
