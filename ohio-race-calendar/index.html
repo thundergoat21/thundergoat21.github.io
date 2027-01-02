@@ -211,11 +211,15 @@
   .stop li span { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; font-size: 14px; color: var(--muted); }
   .stop time { color: var(--text); white-space: nowrap; }
   .stop small { font-size: 13px; }
+  /* A wide state: the map across the top, the cities in three columns below. */
+  .mapgrid.wide { grid-template-columns: 1fr 1fr 1fr; }
+  .mapgrid.wide figure { grid-column: 1 / -1; position: static; width: 100%; max-width: 680px; margin: 0 auto; }
   @media (max-width: 1100px) {
-    .mapgrid { grid-template-columns: 1fr 1fr; }
-    .mapgrid figure { grid-column: 1 / -1; order: -1; position: static; width: 100%; max-width: 480px; margin: 0 auto; }
+    .mapgrid:not(.wide) { grid-template-columns: 1fr 1fr; }
+    .mapgrid:not(.wide) figure { grid-column: 1 / -1; order: -1; position: static; width: 100%; max-width: 480px; margin: 0 auto; }
   }
-  @media (max-width: 620px) { .racemap h2 { font-size: 29px; } .mapgrid { grid-template-columns: 1fr; gap: 12px; } }
+  @media (max-width: 820px) { .mapgrid.wide { grid-template-columns: 1fr; gap: 12px; } }
+  @media (max-width: 620px) { .racemap h2 { font-size: 29px; } .mapgrid:not(.wide) { grid-template-columns: 1fr; gap: 12px; } }
   /* Short header on phones, so the map and the dates start higher up. */
   @media (max-width: 620px) {
     .hero .wrap { padding-top: 20px; padding-bottom: 18px; }
@@ -238,7 +242,7 @@
   <div class="wrap">
     <a class="brand" href="/"><img src="/assets/icon.png" alt=""><span>RaceTracker: <span class="tagline">Race Calendar</span></span></a>
     <div class="links">
-      <a href="/#plan">Plan</a><a href="/#results">Results</a><a href="/#history">Race history</a><a href="/#pro">Pro</a><a href="/#faq">FAQ</a>
+      <a href="/race-calendars/">Race calendars</a><a href="/#plan">Plan</a><a href="/#results">Results</a><a href="/#history">Race history</a><a href="/#pro">Pro</a><a href="/#faq">FAQ</a>
     </div>
     <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">
       <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
@@ -431,7 +435,8 @@
     <p>Toledo Mini Marathon (March 20), Glass City Marathon (April 24 and 25).</p>
     <h3>Southeast Ohio</h3>
     <p>Iron Furnace Trail Runs (Feb. 20), Athens Ohio Marathon (April 11).</p>
-    <p>Happy to drive a little? There are 2027 race calendars for <a href="/kentucky-race-calendar/">Kentucky</a>, <a href="/indiana-race-calendar/">Indiana</a>, <a href="/michigan-race-calendar/">Michigan</a> and <a href="/tennessee-race-calendar/">Tennessee</a> too. The <a href="/plan-your-race-season/">2027 race calendar for Ohio and nearby states</a> adds marathons and half marathons in six more states, plus help planning your season.</p>
+    <h3>Nearby states</h3>
+    <p>There are 2027 race calendars for <a href="/indiana-race-calendar/">Indiana</a>, <a href="/pennsylvania-race-calendar/">Pennsylvania</a>, <a href="/west-virginia-race-calendar/">West Virginia</a>, <a href="/kentucky-race-calendar/">Kentucky</a> and <a href="/michigan-race-calendar/">Michigan</a> too, or see <a href="/race-calendars/">all states</a>. The <a href="/plan-your-race-season/">2027 season page</a> has help planning your year.</p>
   </section>
  </div>
 </main>
@@ -460,8 +465,8 @@
 
 <footer>
   <div class="wrap">
-    <div>© 2026 RaceTracker · Made in Ohio</div>
-    <div><a href="/plan-your-race-season/">2027 race calendar</a> · <a href="/ultra-race-calendar/">2027 ultra race calendar</a> · <a href="/track-race-results-android/">Track race results on Android</a> · <a href="/printable-pace-band/">Printable pace band</a> · <a href="https://racetracker.run/racetracker-privacy/">Privacy policy</a> · <a href="https://racetracker.run/racetracker-privacy/TERMS">Terms of use</a> · <a href="mailto:racetracker03@gmail.com">racetracker03@gmail.com</a></div>
+    <div>© 2027 RaceTracker · Made in Ohio</div>
+    <div><a href="/race-calendars/">Race calendars by state</a> · <a href="/plan-your-race-season/">2027 race calendar</a> · <a href="/ultra-race-calendar/">2027 ultra race calendar</a> · <a href="/track-race-results-android/">Track race results on Android</a> · <a href="/printable-pace-band/">Printable pace band</a> · <a href="https://racetracker.run/racetracker-privacy/">Privacy policy</a> · <a href="https://racetracker.run/racetracker-privacy/TERMS">Terms of use</a> · <a href="mailto:racetracker03@gmail.com">racetracker03@gmail.com</a></div>
     <div style="flex-basis:100%">RaceTracker is not affiliated with or endorsed by Garmin, Strava, any race or any race registration service. Google Play and the Google Play logo are trademarks of Google LLC.</div>
   </div>
 </footer>
